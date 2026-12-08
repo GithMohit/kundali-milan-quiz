@@ -1,234 +1,283 @@
-const crypto = require('crypto');
+const fetch = globalThis.fetch;
 
-// Default admin credentials (override via Netlify Environment Variables: ADMIN_USERNAME, ADMIN_PASSWORD)
-const ADMIN_USERNAME = process.env.ADMIN_USERNAME || 'admin';
-const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'kundali@2026';
+const CORS_HEADERS = {
+  'Access-Control-Allow-Origin': '*',
+  'Access-Control-Allow-Headers': 'Content-Type, Authorization',
+  'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
+  'Content-Type': 'application/json; charset=utf-8',
+};
 
-// Optional GitHub repository persistence config (for committing updates to kundali_milan_mcqs.json in git)
-const GITHUB_TOKEN = process.env.GITHUB_TOKEN || '';
-const GITHUB_REPO = process.env.GITHUB_REPO || ''; // format: "owner/repo"
-const GITHUB_BRANCH = process.env.GITHUB_BRANCH || 'main';
-const QUESTIONS_FILE_PATH = process.env.QUESTIONS_FILE_PATH || 'kundali_milan_mcqs.json';
-
-function isAuthorized(username, password) {
-  if (!username || !password) return false;
-  const uMatch = String(username) === String(ADMIN_USERNAME);
-  const pBuf = Buffer.from(String(password));
-  const eBuf = Buffer.from(String(ADMIN_PASSWORD));
-  if (pBuf.length !== eBuf.length) return false;
-  return uMatch && crypto.timingSafeEqual(pBuf, eBuf);
-}
-
-async function fetchGithubFile() {
-  const apiUrl = `https://api.github.com/repos/${GITHUB_REPO}/contents/${encodeURIComponent(QUESTIONS_FILE_PATH)}?ref=${encodeURIComponent(GITHUB_BRANCH)}`;
-  const res = await fetch(apiUrl, {
-    headers: {
-      Authorization: `Bearer ${GITHUB_TOKEN}`,
-      Accept: 'application/vnd.github+json',
-      'User-Agent': 'kundali-milan-quiz-netlify-fn'
-    }
-  });
-  if (!res.ok) {
-    const errText = await res.text();
-    throw new Error(`GitHub GET failed (${res.status}): ${errText}`);
-  }
-  const data = await res.json();
-  const decoded = Buffer.from(data.content, 'base64').toString('utf8');
+function jsonResponse(statusCode, payload) {
   return {
-    json: JSON.parse(decoded),
-    sha: data.sha
+    statusCode,
+    headers: CORS_HEADERS,
+    body: JSON.stringify(payload),
   };
 }
 
-async function putGithubFile(jsonObj, sha, commitMessage) {
-  const apiUrl = `https://api.github.com/repos/${GITHUB_REPO}/contents/${encodeURIComponent(QUESTIONS_FILE_PATH)}`;
-  const encodedContent = Buffer.from(JSON.stringify(jsonObj, null, 2), 'utf8').toString('base64');
-  const res = await fetch(apiUrl, {
-    method: 'PUT',
-    headers: {
-      Authorization: `Bearer ${GITHUB_TOKEN}`,
-      Accept: 'application/vnd.github+json',
-      'Content-Type': 'application/json',
-      'User-Agent': 'kundali-milan-quiz-netlify-fn'
-    },
-    body: JSON.stringify({
-      message: commitMessage,
-      content: encodedContent,
-      sha,
-      branch: GITHUB_BRANCH
-    })
-  });
-  if (!res.ok) {
-    const errText = await res.text();
-    throw new Error(`GitHub PUT failed (${res.status}): ${errText}`);
-  }
-  return await res.json();
+function encodeRepoPath(filePath) {
+  return String(filePath || 'kundali_milan_mcqs.json')
+    .split('/')
+    .filter(Boolean)
+    .map(encodeURIComponent)
+    .join('/');
 }
 
-function normalizeDataset(questionsArray, title = 'कुण्डली मिलान (अष्टकूट विचार) - MCQ बैंक') {
-  const normalized = questionsArray.map((q, idx) => {
-    const opts = {
-      A: String(q.options?.A ?? '').trim(),
-      B: String(q.options?.B ?? '').trim(),
-      C: String(q.options?.C ?? '').trim(),
-      D: String(q.options?.D ?? '').trim()
-    };
-    const corrOpt = ['A', 'B', 'C', 'D'].includes(String(q.correct_option || '').toUpperCase())
-      ? String(q.correct_option).toUpperCase()
-      : 'A';
-    return {
-      id: idx + 1,
-      chapter: String(q.chapter || 'अध्याय-अन्य: विविध प्रश्न').trim(),
-      question: String(q.question || '').trim(),
-      options: opts,
-      correct_option: corrOpt,
-      correct_answer: opts[corrOpt]
-    };
-  });
+function normalizeQuestions(rawList) {
+  if (!Array.isArray(rawList)) return [];
+  return rawList
+    .filter((q) => q && typeof q.question === 'string' && q.question.trim().length > 0)
+    .map((q, idx) => {
+      const opts = q.options || {};
+      const normalizedOpts = {
+        A: String(opts.A ?? ''),
+        B: String(opts.B ?? ''),
+        C: String(opts.C ?? ''),
+        D: String(opts.D ?? ''),
+      };
+      const correctOpt = ['A', 'B', 'C', 'D'].includes(String(q.correct_option || '').toUpperCase())
+        ? String(q.correct_option).toUpperCase()
+        : 'A';
+      return {
+        id: idx + 1,
+        chapter: String(q.chapter || 'अन्य (General)').trim() || 'अन्य (General)',
+        source_file: String(q.source_file || 'admin_sync'),
+        original_q_no: Number.isFinite(Number(q.original_q_no)) ? Number(q.original_q_no) : idx + 1,
+        question: String(q.question).trim(),
+        options: normalizedOpts,
+        correct_option: correctOpt,
+        correct_answer: String(q.correct_answer || normalizedOpts[correctOpt] || ''),
+        answer_source: String(q.answer_source || 'explicit'),
+      };
+    });
+}
 
-  const chapters = Array.from(new Set(normalized.map(q => q.chapter)));
+function buildPayloadFromQuestions(questions, existingMeta = {}) {
+  const normalized = normalizeQuestions(questions);
+  const chapters = [];
+  const seen = new Set();
+  for (const q of normalized) {
+    if (!seen.has(q.chapter)) {
+      seen.add(q.chapter);
+      chapters.push(q.chapter);
+    }
+  }
   return {
     metadata: {
-      title,
+      title: existingMeta.title || 'कुण्डली मिलान (अष्टकूट विचार) - MCQ बैंक',
       total_questions: normalized.length,
+      total_files_processed: existingMeta.total_files_processed || 9,
+      chapters,
+      schema_version: existingMeta.schema_version || '1.0',
       updated_at: new Date().toISOString(),
-      chapters
     },
-    questions: normalized
+    questions: normalized,
   };
 }
 
-function applyMutation(currentData, action, payload) {
-  let list = Array.isArray(currentData?.questions) ? [...currentData.questions] : [];
-  const title = currentData?.metadata?.title || 'कुण्डली मिलान (अष्टकूट विचार) - MCQ बैंक';
+async function getFileFromGitHub({ token, repo, branch, filePath }) {
+  const encodedPath = encodeRepoPath(filePath);
+  const url = `https://api.github.com/repos/${repo}/contents/${encodedPath}?ref=${encodeURIComponent(branch)}`;
+  const res = await fetch(url, {
+    headers: {
+      Authorization: `Bearer ${token}`,
+      Accept: 'application/vnd.github+json',
+      'User-Agent': 'Kundali-Milan-Quiz-Netlify-Fn',
+    },
+  });
 
-  if (action === 'add' || action === 'create') {
-    const incoming = Array.isArray(payload?.questions) ? payload.questions : [payload];
-    list = [...list, ...incoming];
-  } else if (action === 'upload' || action === 'import') {
-    const incoming = Array.isArray(payload?.questions) ? payload.questions : [];
-    const existingSet = new Set(list.map(q => String(q.question || '').trim().toLowerCase()));
-    incoming.forEach(item => {
-      const qText = String(item?.question || '').trim();
-      if (qText && !existingSet.has(qText.toLowerCase())) {
-        existingSet.add(qText.toLowerCase());
-        list.push(item);
-      }
-    });
-  } else if (action === 'update' || action === 'edit') {
-    const targetId = Number(payload?.id);
-    const updatedQ = payload?.questionData || payload;
-    list = list.map(q => (Number(q.id) === targetId ? { ...q, ...updatedQ, id: targetId } : q));
-  } else if (action === 'delete' || action === 'remove') {
-    const targetId = Number(payload?.id);
-    list = list.filter(q => Number(q.id) !== targetId);
-  } else if (action === 'replace_all') {
-    list = Array.isArray(payload?.questions) ? payload.questions : list;
-  } else {
-    throw new Error(`Unsupported action: ${action}`);
+  if (res.status === 404) {
+    return { exists: false, sha: null, data: buildPayloadFromQuestions([]) };
   }
 
-  return normalizeDataset(list, title);
+  if (!res.ok) {
+    const errText = await res.text();
+    const err = new Error(`GitHub GET failed (${res.status}): ${errText}`);
+    err.statusCode = res.status;
+    throw err;
+  }
+
+  const json = await res.json();
+  const decoded = Buffer.from(json.content || '', 'base64').toString('utf8');
+  const parsed = JSON.parse(decoded);
+  const list = Array.isArray(parsed) ? parsed : parsed.questions || [];
+  const meta = Array.isArray(parsed) ? {} : parsed.metadata || {};
+
+  return {
+    exists: true,
+    sha: json.sha,
+    data: buildPayloadFromQuestions(list, meta),
+  };
 }
 
-exports.handler = async (event) => {
-  const headers = {
-    'Content-Type': 'application/json; charset=utf-8',
-    'Access-Control-Allow-Origin': '*',
-    'Access-Control-Allow-Headers': 'Content-Type',
-    'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS'
-  };
+async function putFileToGitHub({ token, repo, branch, filePath, payloadObj, sha, message }) {
+  const encodedPath = encodeRepoPath(filePath);
+  const url = `https://api.github.com/repos/${repo}/contents/${encodedPath}`;
+  const contentBase64 = Buffer.from(JSON.stringify(payloadObj, null, 2), 'utf8').toString('base64');
 
+  const body = {
+    message,
+    content: contentBase64,
+    branch,
+  };
+  if (sha) {
+    body.sha = sha;
+  }
+
+  const res = await fetch(url, {
+    method: 'PUT',
+    headers: {
+      Authorization: `Bearer ${token}`,
+      Accept: 'application/vnd.github+json',
+      'Content-Type': 'application/json',
+      'User-Agent': 'Kundali-Milan-Quiz-Netlify-Fn',
+    },
+    body: JSON.stringify(body),
+  });
+
+  if (!res.ok) {
+    const errText = await res.text();
+    const err = new Error(`GitHub PUT failed (${res.status}): ${errText}`);
+    err.statusCode = res.status;
+    throw err;
+  }
+
+  return res.json();
+}
+
+exports.handler = async function (event) {
   if (event.httpMethod === 'OPTIONS') {
-    return { statusCode: 204, headers, body: '' };
+    return jsonResponse(200, { ok: true });
+  }
+
+  const token = process.env.GITHUB_TOKEN;
+  const repo = process.env.GITHUB_REPO;
+  const branch = process.env.GITHUB_BRANCH || 'main';
+  const filePath = process.env.GITHUB_FILE_PATH || 'kundali_milan_mcqs.json';
+  const expectedUser = process.env.ADMIN_USERNAME;
+  const expectedPass = process.env.ADMIN_PASSWORD;
+
+  if (event.httpMethod === 'GET') {
+    if (!token || !repo) {
+      return jsonResponse(200, {
+        ok: false,
+        fallbackToStatic: true,
+        error: 'GITHUB_TOKEN or GITHUB_REPO not configured; use static JSON fallback.',
+      });
+    }
+    try {
+      const current = await getFileFromGitHub({ token, repo, branch, filePath });
+      return jsonResponse(200, {
+        ok: true,
+        metadata: current.data.metadata,
+        questions: current.data.questions,
+      });
+    } catch (err) {
+      return jsonResponse(err.statusCode || 500, {
+        ok: false,
+        error: err.message || 'Failed to read questions from GitHub.',
+      });
+    }
+  }
+
+  if (event.httpMethod !== 'POST') {
+    return jsonResponse(405, { ok: false, error: 'Method not allowed' });
+  }
+
+  if (!expectedUser || !expectedPass) {
+    return jsonResponse(500, {
+      ok: false,
+      error: 'Server admin credentials (ADMIN_USERNAME / ADMIN_PASSWORD) are not set in Netlify environment variables.',
+    });
+  }
+
+  if (!token || !repo) {
+    return jsonResponse(500, {
+      ok: false,
+      error: 'Server GitHub settings (GITHUB_TOKEN / GITHUB_REPO) are not set in Netlify environment variables.',
+    });
+  }
+
+  let body;
+  try {
+    body = JSON.parse(event.body || '{}');
+  } catch {
+    return jsonResponse(400, { ok: false, error: 'Invalid JSON request body.' });
+  }
+
+  const { username, password, action } = body;
+  if (String(username || '').trim() !== expectedUser || String(password || '') !== expectedPass) {
+    return jsonResponse(401, { ok: false, error: 'Invalid admin username or password.' });
+  }
+
+  if (action === 'verify') {
+    return jsonResponse(200, { ok: true, message: 'Authenticated successfully.' });
   }
 
   try {
-    if (event.httpMethod === 'GET') {
-      if (GITHUB_TOKEN && GITHUB_REPO) {
-        const gh = await fetchGithubFile();
-        return {
-          statusCode: 200,
-          headers,
-          body: JSON.stringify({
-            ok: true,
-            source: 'github',
-            data: gh.json
-          })
-        };
+    const current = await getFileFromGitHub({ token, repo, branch, filePath });
+    let updatedQuestions = [...current.data.questions];
+
+    if (action === 'add') {
+      const incoming = Array.isArray(body.questions) ? body.questions : body.question ? [body.question] : [];
+      if (incoming.length === 0) {
+        return jsonResponse(400, { ok: false, error: 'No valid questions provided to add.' });
       }
-      return {
-        statusCode: 200,
-        headers,
-        body: JSON.stringify({
-          ok: true,
-          source: 'client-fallback',
-          message: 'Configure GITHUB_TOKEN and GITHUB_REPO env vars on Netlify to persist directly to kundali_milan_mcqs.json in your repo.'
-        })
-      };
+      updatedQuestions = [...updatedQuestions, ...incoming];
+    } else if (action === 'update') {
+      const targetId = Number(body.id);
+      const qData = body.question;
+      if (!Number.isFinite(targetId) || !qData) {
+        return jsonResponse(400, { ok: false, error: 'Missing question id or data for update.' });
+      }
+      const idx = updatedQuestions.findIndex((item) => Number(item.id) === targetId);
+      if (idx === -1) {
+        return jsonResponse(404, { ok: false, error: `Question with id ${targetId} not found.` });
+      }
+      updatedQuestions[idx] = { ...updatedQuestions[idx], ...qData, id: targetId };
+    } else if (action === 'delete') {
+      const targetId = Number(body.id);
+      if (!Number.isFinite(targetId)) {
+        return jsonResponse(400, { ok: false, error: 'Missing question id for delete.' });
+      }
+      const beforeLen = updatedQuestions.length;
+      updatedQuestions = updatedQuestions.filter((item) => Number(item.id) !== targetId);
+      if (updatedQuestions.length === beforeLen) {
+        return jsonResponse(404, { ok: false, error: `Question with id ${targetId} not found.` });
+      }
+    } else if (action === 'replace_all') {
+      if (!Array.isArray(body.questions)) {
+        return jsonResponse(400, { ok: false, error: 'Questions array is required for replace_all.' });
+      }
+      updatedQuestions = body.questions;
+    } else {
+      return jsonResponse(400, { ok: false, error: `Unsupported action: ${action}` });
     }
 
-    if (!['POST', 'PUT', 'DELETE'].includes(event.httpMethod)) {
-      return {
-        statusCode: 405,
-        headers,
-        body: JSON.stringify({ ok: false, error: 'Method Not Allowed' })
-      };
-    }
+    const nextPayload = buildPayloadFromQuestions(updatedQuestions, current.data.metadata);
+    const commitMsg = `Quiz MCQ update (${action}) - ${nextPayload.metadata.total_questions} questions`;
 
-    const body = JSON.parse(event.body || '{}');
-    const { username, password, action, payload, dataset } = body;
+    const ghResult = await putFileToGitHub({
+      token,
+      repo,
+      branch,
+      filePath,
+      payloadObj: nextPayload,
+      sha: current.sha,
+      message: commitMsg,
+    });
 
-    if (!isAuthorized(username, password)) {
-      return {
-        statusCode: 401,
-        headers,
-        body: JSON.stringify({ ok: false, error: 'Invalid admin username or password.' })
-      };
-    }
-
-    const effectiveAction = action || (event.httpMethod === 'PUT' ? 'update' : event.httpMethod === 'DELETE' ? 'delete' : 'add');
-
-    if (GITHUB_TOKEN && GITHUB_REPO) {
-      const gh = await fetchGithubFile();
-      const baseDataset = gh.json?.questions?.length ? gh.json : dataset;
-      const updatedDataset = applyMutation(baseDataset, effectiveAction, payload);
-      await putGithubFile(
-        updatedDataset,
-        gh.sha,
-        `Quiz Admin (${username}): ${effectiveAction} (${updatedDataset.questions.length} total MCQs)`
-      );
-
-      return {
-        statusCode: 200,
-        headers,
-        body: JSON.stringify({
-          ok: true,
-          persisted: true,
-          target: `github:${GITHUB_REPO}/${QUESTIONS_FILE_PATH}`,
-          data: updatedDataset
-        })
-      };
-    }
-
-    // Authenticated but GitHub env vars are not configured yet on Netlify
-    const updatedPreview = dataset ? applyMutation(dataset, effectiveAction, payload) : null;
-    return {
-      statusCode: 200,
-      headers,
-      body: JSON.stringify({
-        ok: true,
-        persisted: false,
-        target: 'client-state-and-download',
-        message: 'Authenticated! Set GITHUB_TOKEN and GITHUB_REPO in Netlify Environment Variables to commit changes directly to kundali_milan_mcqs.json, or download the updated JSON anytime.',
-        data: updatedPreview
-      })
-    };
+    return jsonResponse(200, {
+      ok: true,
+      message: `Saved ${nextPayload.metadata.total_questions} questions to ${filePath}.`,
+      commitSha: ghResult?.commit?.sha || null,
+      metadata: nextPayload.metadata,
+      questions: nextPayload.questions,
+    });
   } catch (err) {
-    return {
-      statusCode: 500,
-      headers,
-      body: JSON.stringify({ ok: false, error: err.message || 'Server error' })
-    };
+    return jsonResponse(err.statusCode || 500, {
+      ok: false,
+      error: err.message || 'Failed to update questions in GitHub.',
+    });
   }
 };
