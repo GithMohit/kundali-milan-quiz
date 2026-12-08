@@ -1,0 +1,7062 @@
+{
+  "metadata": {
+    "title": "कुण्डली मिलान (अष्टकूट विचार) - MCQ बैंक",
+    "total_questions": 440,
+    "total_files_processed": 9,
+    "chapters": [
+      "अध्याय-12: कुण्डली मिलान क्या है",
+      "अध्याय-13: वर्णकूट",
+      "अध्याय-14: वश्य कूट",
+      "अध्याय-15: तारा कूट",
+      "अध्याय–13 : वर्णकूट विचार",
+      "अध्याय–14 : वश्य दोष विचार",
+      "अध्याय–15 : तारा कूट विचार",
+      "अध्याय–16 : योनिकूट विचार",
+      "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "अध्याय–20 : नाड़ी कूट"
+    ],
+    "schema_version": "1.0"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "chapter": "अध्याय-12: कुण्डली मिलान क्या है",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 1,
+      "question": "कुण्डली मिलान का आधार क्या है?",
+      "options": {
+        "A": "धन",
+        "B": "ग्रह स्थिति व नक्षत्र",
+        "C": "शिक्षा",
+        "D": "कर्म"
+      },
+      "correct_option": "B",
+      "correct_answer": "ग्रह स्थिति व नक्षत्र",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 2,
+      "chapter": "अध्याय-12: कुण्डली मिलान क्या है",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 2,
+      "question": "कुण्डली मिलान में मुख्यतः कितने कूट होते हैं?",
+      "options": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "9"
+      },
+      "correct_option": "C",
+      "correct_answer": "8",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 3,
+      "chapter": "अध्याय-12: कुण्डली मिलान क्या है",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 3,
+      "question": "अष्टकूट मिलान में सबसे अधिक अंक किसको दिए गए हैं?",
+      "options": {
+        "A": "भकूट",
+        "B": "नाड़ी",
+        "C": "गण",
+        "D": "तारा"
+      },
+      "correct_option": "B",
+      "correct_answer": "नाड़ी",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 4,
+      "chapter": "अध्याय-12: कुण्डली मिलान क्या है",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 4,
+      "question": "नक्षत्र मिलान में मुख्य रूप से क्या देखा जाता है?",
+      "options": {
+        "A": "धन",
+        "B": "ग्रह",
+        "C": "प्रकृति व अभिरुचि",
+        "D": "नौकरी"
+      },
+      "correct_option": "C",
+      "correct_answer": "प्रकृति व अभिरुचि",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 5,
+      "chapter": "अध्याय-12: कुण्डली मिलान क्या है",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 5,
+      "question": "ग्रह मिलान किससे संबंधित है?",
+      "options": {
+        "A": "रोग",
+        "B": "दोष",
+        "C": "अशुभ ग्रह प्रभाव",
+        "D": "विवाह"
+      },
+      "correct_option": "C",
+      "correct_answer": "अशुभ ग्रह प्रभाव",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 6,
+      "chapter": "अध्याय-12: कुण्डली मिलान क्या है",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 6,
+      "question": "नाड़ी किसका प्रतिनिधित्व करती है?",
+      "options": {
+        "A": "धन",
+        "B": "स्वास्थ्य",
+        "C": "भाग्य",
+        "D": "विवाह"
+      },
+      "correct_option": "B",
+      "correct_answer": "स्वास्थ्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 7,
+      "chapter": "अध्याय-12: कुण्डली मिलान क्या है",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 7,
+      "question": "भकूट किसको दर्शाता है?",
+      "options": {
+        "A": "आयु",
+        "B": "आकर्षण व स्वभाव",
+        "C": "धन",
+        "D": "कर्म"
+      },
+      "correct_option": "B",
+      "correct_answer": "आकर्षण व स्वभाव",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 8,
+      "chapter": "अध्याय-12: कुण्डली मिलान क्या है",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 8,
+      "question": "अष्टकूट मिलान में कुल अंक होते हैं?",
+      "options": {
+        "A": "30",
+        "B": "36",
+        "C": "40",
+        "D": "27"
+      },
+      "correct_option": "B",
+      "correct_answer": "36",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 9,
+      "chapter": "अध्याय-12: कुण्डली मिलान क्या है",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 9,
+      "question": "ग्रह मिलान के बाद क्या किया जाता है?",
+      "options": {
+        "A": "शिक्षा",
+        "B": "नक्षत्र मिलान",
+        "C": "नौकरी",
+        "D": "धन विचार"
+      },
+      "correct_option": "B",
+      "correct_answer": "नक्षत्र मिलान",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 10,
+      "chapter": "अध्याय-12: कुण्डली मिलान क्या है",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 10,
+      "question": "दक्षिण भारत में कितने कूटों का विचार होता है?",
+      "options": {
+        "A": "8",
+        "B": "10",
+        "C": "12",
+        "D": "14"
+      },
+      "correct_option": "B",
+      "correct_answer": "10",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 11,
+      "chapter": "अध्याय-12: कुण्डली मिलान क्या है",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 11,
+      "question": "विवाह में सबसे पहले क्या देखा जाता है?",
+      "options": {
+        "A": "धन",
+        "B": "दशा साम्य",
+        "C": "रंग",
+        "D": "नाम"
+      },
+      "correct_option": "B",
+      "correct_answer": "दशा साम्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 12,
+      "chapter": "अध्याय-12: कुण्डली मिलान क्या है",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 12,
+      "question": "कुण्डली मिलान का उद्देश्य क्या है?",
+      "options": {
+        "A": "विवाद",
+        "B": "सुखी जीवन",
+        "C": "व्यापार",
+        "D": "युद्ध"
+      },
+      "correct_option": "B",
+      "correct_answer": "सुखी जीवन",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 13,
+      "chapter": "अध्याय-13: वर्णकूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 13,
+      "question": "वर्णकूट किस पर आधारित है?",
+      "options": {
+        "A": "लग्न",
+        "B": "चंद्र राशि",
+        "C": "सूर्य",
+        "D": "नवांश"
+      },
+      "correct_option": "B",
+      "correct_answer": "चंद्र राशि",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 14,
+      "chapter": "अध्याय-13: वर्णकूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 14,
+      "question": "ब्राह्मण वर्ण की राशियाँ कौनसी हैं?",
+      "options": {
+        "A": "मेष-वृष",
+        "B": "कर्क-वृश्चिक-मीन",
+        "C": "मिथुन-कन्या",
+        "D": "सिंह-धनु"
+      },
+      "correct_option": "B",
+      "correct_answer": "कर्क-वृश्चिक-मीन",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 15,
+      "chapter": "अध्याय-13: वर्णकूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 15,
+      "question": "क्षत्रिय वर्ण का ग्रह कौन है?",
+      "options": {
+        "A": "बुध",
+        "B": "शुक्र",
+        "C": "सूर्य-मंगल",
+        "D": "शनि"
+      },
+      "correct_option": "C",
+      "correct_answer": "सूर्य-मंगल",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 16,
+      "chapter": "अध्याय-13: वर्णकूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 16,
+      "question": "शूद्र वर्ण का ग्रह कौन है?",
+      "options": {
+        "A": "बुध-शनि",
+        "B": "सूर्य",
+        "C": "गुरु",
+        "D": "चंद्र"
+      },
+      "correct_option": "A",
+      "correct_answer": "बुध-शनि",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 17,
+      "chapter": "अध्याय-13: वर्णकूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 17,
+      "question": "वर्णकूट का अधिकतम अंक कितना है?",
+      "options": {
+        "A": "2",
+        "B": "5",
+        "C": "1",
+        "D": "3"
+      },
+      "correct_option": "C",
+      "correct_answer": "1",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 18,
+      "chapter": "अध्याय-13: वर्णकूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 18,
+      "question": "वर्णकूट जातक की किस क्षमता को दर्शाता है?",
+      "options": {
+        "A": "धन",
+        "B": "कार्य क्षमता",
+        "C": "विवाह",
+        "D": "आयु"
+      },
+      "correct_option": "B",
+      "correct_answer": "कार्य क्षमता",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 19,
+      "chapter": "अध्याय-13: वर्णकूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 19,
+      "question": "यदि लड़की का वर्ण उच्च हो तो क्या होता है?",
+      "options": {
+        "A": "0 अंक",
+        "B": "1 अंक",
+        "C": "2 अंक",
+        "D": "3 अंक"
+      },
+      "correct_option": "A",
+      "correct_answer": "0 अंक",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 20,
+      "chapter": "अध्याय-13: वर्णकूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 20,
+      "question": "वर्णकूट का संबंध किससे है?",
+      "options": {
+        "A": "मानसिक शक्ति",
+        "B": "शारीरिक क्षमता",
+        "C": "शिक्षा",
+        "D": "धन"
+      },
+      "correct_option": "B",
+      "correct_answer": "शारीरिक क्षमता",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 21,
+      "chapter": "अध्याय-13: वर्णकूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 21,
+      "question": "सूर्य का वर्ण क्या है?",
+      "options": {
+        "A": "ब्राह्मण",
+        "B": "क्षत्रिय",
+        "C": "वैश्य",
+        "D": "शूद्र"
+      },
+      "correct_option": "B",
+      "correct_answer": "क्षत्रिय",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 22,
+      "chapter": "अध्याय-13: वर्णकूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 22,
+      "question": "गुरु का वर्ण क्या है?",
+      "options": {
+        "A": "क्षत्रिय",
+        "B": "ब्राह्मण",
+        "C": "शूद्र",
+        "D": "वैश्य"
+      },
+      "correct_option": "B",
+      "correct_answer": "ब्राह्मण",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 23,
+      "chapter": "अध्याय-13: वर्णकूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 23,
+      "question": "शुक्र का वर्ण क्या है?",
+      "options": {
+        "A": "ब्राह्मण",
+        "B": "क्षत्रिय",
+        "C": "शूद्र",
+        "D": "वैश्य"
+      },
+      "correct_option": "A",
+      "correct_answer": "ब्राह्मण",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 24,
+      "chapter": "अध्याय-13: वर्णकूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 24,
+      "question": "वर्ण दोष किससे दूर होता है?",
+      "options": {
+        "A": "धन",
+        "B": "नवांशेश मैत्री",
+        "C": "शिक्षा",
+        "D": "नौकरी"
+      },
+      "correct_option": "B",
+      "correct_answer": "नवांशेश मैत्री",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 25,
+      "chapter": "अध्याय-13: वर्णकूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 25,
+      "question": "वर्णकूट का उपयोग किसमें होता है?",
+      "options": {
+        "A": "विवाह",
+        "B": "व्यापार",
+        "C": "शिक्षा",
+        "D": "रोग"
+      },
+      "correct_option": "A",
+      "correct_answer": "विवाह",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 26,
+      "chapter": "अध्याय-14: वश्य कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 26,
+      "question": "वश्य कूट क्या दर्शाता है?",
+      "options": {
+        "A": "आयु",
+        "B": "प्रकृति",
+        "C": "धन",
+        "D": "रोग"
+      },
+      "correct_option": "B",
+      "correct_answer": "प्रकृति",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 27,
+      "chapter": "अध्याय-14: वश्य कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 27,
+      "question": "कितने प्रकार की राशियाँ मानी गई हैं?",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "correct_option": "C",
+      "correct_answer": "5",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 28,
+      "chapter": "अध्याय-14: वश्य कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 28,
+      "question": "द्विपद का अर्थ क्या है?",
+      "options": {
+        "A": "जानवर",
+        "B": "मानव",
+        "C": "जलचर",
+        "D": "कीट"
+      },
+      "correct_option": "B",
+      "correct_answer": "मानव",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 29,
+      "chapter": "अध्याय-14: वश्य कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 29,
+      "question": "कीट राशि का स्वभाव कैसा होता है?",
+      "options": {
+        "A": "खुला",
+        "B": "छुपा हुआ",
+        "C": "साहसी",
+        "D": "क्रोधी"
+      },
+      "correct_option": "B",
+      "correct_answer": "छुपा हुआ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 30,
+      "chapter": "अध्याय-14: वश्य कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 30,
+      "question": "चतुष्पाद में कौनसी राशि आती है?",
+      "options": {
+        "A": "सिंह",
+        "B": "कर्क",
+        "C": "मेष",
+        "D": "वृश्चिक"
+      },
+      "correct_option": "C",
+      "correct_answer": "मेष",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 31,
+      "chapter": "अध्याय-14: वश्य कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 31,
+      "question": "वश्य कूट का अधिकतम अंक?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_option": "C",
+      "correct_answer": "4",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 32,
+      "chapter": "अध्याय-14: वश्य कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 32,
+      "question": "जलचर राशि कौनसी है?",
+      "options": {
+        "A": "कर्क",
+        "B": "मेष",
+        "C": "सिंह",
+        "D": "कन्या"
+      },
+      "correct_option": "A",
+      "correct_answer": "कर्क",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 33,
+      "chapter": "अध्याय-14: वश्य कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 33,
+      "question": "वनचर कौनसी राशि है?",
+      "options": {
+        "A": "सिंह",
+        "B": "वृष",
+        "C": "कर्क",
+        "D": "मिथुन"
+      },
+      "correct_option": "A",
+      "correct_answer": "सिंह",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 34,
+      "chapter": "अध्याय-14: वश्य कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 34,
+      "question": "वश्य मिलान किसको बढ़ाता है?",
+      "options": {
+        "A": "शत्रुता",
+        "B": "आकर्षण",
+        "C": "रोग",
+        "D": "धन"
+      },
+      "correct_option": "B",
+      "correct_answer": "आकर्षण",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 35,
+      "chapter": "अध्याय-14: वश्य कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 35,
+      "question": "कीट राशि का गुण क्या है?",
+      "options": {
+        "A": "चालाकी",
+        "B": "आलस्य",
+        "C": "शक्ति",
+        "D": "दया"
+      },
+      "correct_option": "A",
+      "correct_answer": "चालाकी",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 36,
+      "chapter": "अध्याय-14: वश्य कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 36,
+      "question": "मानव राशि कौनसी है?",
+      "options": {
+        "A": "मिथुन",
+        "B": "वृश्चिक",
+        "C": "मकर",
+        "D": "सिंह"
+      },
+      "correct_option": "A",
+      "correct_answer": "मिथुन",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 37,
+      "chapter": "अध्याय-14: वश्य कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 37,
+      "question": "वश्य दोष का परिहार किससे होता है?",
+      "options": {
+        "A": "नवांश",
+        "B": "राशीश मैत्री",
+        "C": "धन",
+        "D": "शिक्षा"
+      },
+      "correct_option": "B",
+      "correct_answer": "राशीश मैत्री",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 38,
+      "chapter": "अध्याय-14: वश्य कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 38,
+      "question": "वश्य कूट का संबंध किससे है?",
+      "options": {
+        "A": "स्वभाव",
+        "B": "आय",
+        "C": "रोग",
+        "D": "मृत्यु"
+      },
+      "correct_option": "A",
+      "correct_answer": "स्वभाव",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 39,
+      "chapter": "अध्याय-15: तारा कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 39,
+      "question": "कुल ताराएँ कितनी होती हैं?",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "10"
+      },
+      "correct_option": "C",
+      "correct_answer": "9",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 40,
+      "chapter": "अध्याय-15: तारा कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 40,
+      "question": "अशुभ तारा कौनसी है?",
+      "options": {
+        "A": "मित्र",
+        "B": "क्षेम",
+        "C": "विपत",
+        "D": "सम्पत"
+      },
+      "correct_option": "C",
+      "correct_answer": "विपत",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 41,
+      "chapter": "अध्याय-15: तारा कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 41,
+      "question": "तारा कूट का अधिकतम अंक?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_option": "B",
+      "correct_answer": "3",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 42,
+      "chapter": "अध्याय-15: तारा कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 42,
+      "question": "विपत तारा का अंक?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "correct_option": "A",
+      "correct_answer": "0",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 43,
+      "chapter": "अध्याय-15: तारा कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 43,
+      "question": "शुभ तारा होने पर कितने अंक मिलते हैं?",
+      "options": {
+        "A": "3",
+        "B": "2",
+        "C": "1.5",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "correct_answer": "3",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 44,
+      "chapter": "अध्याय-15: तारा कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 44,
+      "question": "तारा का निर्धारण किससे होता है?",
+      "options": {
+        "A": "राशि",
+        "B": "नक्षत्र",
+        "C": "ग्रह",
+        "D": "लग्न"
+      },
+      "correct_option": "B",
+      "correct_answer": "नक्षत्र",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 45,
+      "chapter": "अध्याय-15: तारा कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 45,
+      "question": "वध तारा कितनी है?",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "7",
+        "D": "9"
+      },
+      "correct_option": "C",
+      "correct_answer": "7",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 46,
+      "chapter": "अध्याय-15: तारा कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 46,
+      "question": "तारा दोष किससे जुड़ा है?",
+      "options": {
+        "A": "विवाह",
+        "B": "स्वास्थ्य",
+        "C": "धन",
+        "D": "शिक्षा"
+      },
+      "correct_option": "A",
+      "correct_answer": "विवाह",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 47,
+      "chapter": "अध्याय-15: तारा कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 47,
+      "question": "सम्पत तारा क्या है?",
+      "options": {
+        "A": "शुभ",
+        "B": "अशुभ",
+        "C": "मृत्यु",
+        "D": "रोग"
+      },
+      "correct_option": "A",
+      "correct_answer": "शुभ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 48,
+      "chapter": "अध्याय-15: तारा कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 48,
+      "question": "प्रत्यरि तारा क्या है?",
+      "options": {
+        "A": "शुभ",
+        "B": "अशुभ",
+        "C": "मित्र",
+        "D": "योग"
+      },
+      "correct_option": "B",
+      "correct_answer": "अशुभ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 49,
+      "chapter": "अध्याय-15: तारा कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 49,
+      "question": "तारा कूट किससे गणना होता है?",
+      "options": {
+        "A": "राशि",
+        "B": "नक्षत्र क्रम",
+        "C": "ग्रह",
+        "D": "दशा"
+      },
+      "correct_option": "B",
+      "correct_answer": "नक्षत्र क्रम",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 50,
+      "chapter": "अध्याय-15: तारा कूट",
+      "source_file": "Questionaire 2.docx",
+      "original_q_no": 50,
+      "question": "दोनों की तारा शुभ होने पर अंक?",
+      "options": {
+        "A": "0",
+        "B": "1.5",
+        "C": "3",
+        "D": "2"
+      },
+      "correct_option": "C",
+      "correct_answer": "3",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 51,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 1,
+      "question": "वर्णकूट का अधिकतम गुणांक कितना होता है?",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "1",
+        "D": "8"
+      },
+      "correct_option": "C",
+      "correct_answer": "1",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 52,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 2,
+      "question": "वर्ण का निर्धारण किस आधार पर किया जाता है?",
+      "options": {
+        "A": "लग्न",
+        "B": "सूर्य राशि",
+        "C": "जन्म राशि",
+        "D": "नवांश"
+      },
+      "correct_option": "C",
+      "correct_answer": "जन्म राशि",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 53,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 3,
+      "question": "ज्योतिष में राशियों को कितने वर्णों में बाँटा गया है?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_option": "C",
+      "correct_answer": "4",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 54,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 4,
+      "question": "निम्न में से कौन-सा वर्ण नहीं है?",
+      "options": {
+        "A": "ब्राह्मण",
+        "B": "क्षत्रिय",
+        "C": "वैश्य",
+        "D": "साधु"
+      },
+      "correct_option": "D",
+      "correct_answer": "साधु",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 55,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 5,
+      "question": "कर्क राशि का वर्ण क्या माना गया है?",
+      "options": {
+        "A": "वैश्य",
+        "B": "शूद्र",
+        "C": "ब्राह्मण",
+        "D": "क्षत्रिय"
+      },
+      "correct_option": "C",
+      "correct_answer": "ब्राह्मण",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 56,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 6,
+      "question": "वृश्चिक राशि किस वर्ण में आती है?",
+      "options": {
+        "A": "ब्राह्मण",
+        "B": "क्षत्रिय",
+        "C": "वैश्य",
+        "D": "शूद्र"
+      },
+      "correct_option": "A",
+      "correct_answer": "ब्राह्मण",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 57,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 7,
+      "question": "मीन राशि का वर्ण क्या है?",
+      "options": {
+        "A": "क्षत्रिय",
+        "B": "ब्राह्मण",
+        "C": "वैश्य",
+        "D": "शूद्र"
+      },
+      "correct_option": "B",
+      "correct_answer": "ब्राह्मण",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 58,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 8,
+      "question": "मेष राशि किस वर्ण की है?",
+      "options": {
+        "A": "वैश्य",
+        "B": "ब्राह्मण",
+        "C": "शूद्र",
+        "D": "क्षत्रिय"
+      },
+      "correct_option": "D",
+      "correct_answer": "क्षत्रिय",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 59,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 9,
+      "question": "सिंह राशि का वर्ण क्या है?",
+      "options": {
+        "A": "क्षत्रिय",
+        "B": "शूद्र",
+        "C": "वैश्य",
+        "D": "ब्राह्मण"
+      },
+      "correct_option": "D",
+      "correct_answer": "ब्राह्मण",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 60,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 10,
+      "question": "धनु राशि किस वर्ण में आती है?",
+      "options": {
+        "A": "क्षत्रिय",
+        "B": "शूद्र",
+        "C": "ब्राह्मण",
+        "D": "वैश्य"
+      },
+      "correct_option": "D",
+      "correct_answer": "वैश्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 61,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 11,
+      "question": "वृषभ राशि का वर्ण क्या है?",
+      "options": {
+        "A": "शूद्र",
+        "B": "वैश्य",
+        "C": "ब्राह्मण",
+        "D": "क्षत्रिय"
+      },
+      "correct_option": "A",
+      "correct_answer": "शूद्र",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 62,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 12,
+      "question": "कन्या राशि किस वर्ण की है?",
+      "options": {
+        "A": "शूद्र",
+        "B": "वैश्य",
+        "C": "ब्राह्मण",
+        "D": "क्षत्रिय"
+      },
+      "correct_option": "A",
+      "correct_answer": "शूद्र",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 63,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 13,
+      "question": "मिथुन राशि का वर्ण क्या माना गया है?",
+      "options": {
+        "A": "ब्राह्मण",
+        "B": "क्षत्रिय",
+        "C": "वैश्य",
+        "D": "शूद्र"
+      },
+      "correct_option": "C",
+      "correct_answer": "वैश्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 64,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 14,
+      "question": "कुम्भ राशि किस वर्ण में आती है?",
+      "options": {
+        "A": "ब्राह्मण",
+        "B": "वैश्य",
+        "C": "शूद्र",
+        "D": "क्षत्रिय"
+      },
+      "correct_option": "B",
+      "correct_answer": "वैश्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 65,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 15,
+      "question": "तुला राशि का वर्ण क्या है?",
+      "options": {
+        "A": "वैश्य",
+        "B": "ब्राह्मण",
+        "C": "शूद्र",
+        "D": "क्षत्रिय"
+      },
+      "correct_option": "A",
+      "correct_answer": "वैश्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 66,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 16,
+      "question": "मकर राशि किस वर्ण की राशि है?",
+      "options": {
+        "A": "शूद्र",
+        "B": "ब्राह्मण",
+        "C": "वैश्य",
+        "D": "क्षत्रिय"
+      },
+      "correct_option": "C",
+      "correct_answer": "वैश्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 67,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 17,
+      "question": "यदि वर का वर्ण कन्या के वर्ण से उच्च हो तो कितने अंक मिलते हैं?",
+      "options": {
+        "A": "0",
+        "B": "0.5",
+        "C": "1",
+        "D": "2"
+      },
+      "correct_option": "C",
+      "correct_answer": "1",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 68,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 18,
+      "question": "यदि वर और कन्या का वर्ण समान हो तो सामान्यतः कितने अंक माने जाते हैं?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "4"
+      },
+      "correct_option": "B",
+      "correct_answer": "1",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 69,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 19,
+      "question": "यदि कन्या का वर्ण वर के वर्ण से उच्च हो तो कितने अंक मिलते हैं?",
+      "options": {
+        "A": "1",
+        "B": "0.5",
+        "C": "2",
+        "D": "0"
+      },
+      "correct_option": "D",
+      "correct_answer": "0",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 70,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 20,
+      "question": "वर्ण जातक की किस बात को दर्शाता है?",
+      "options": {
+        "A": "आयु",
+        "B": "कार्यक्षमता",
+        "C": "धन",
+        "D": "भाग्य"
+      },
+      "correct_option": "B",
+      "correct_answer": "कार्यक्षमता",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 71,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 21,
+      "question": "लेखक के अनुसार परिवार में कलह कब रहती है?",
+      "options": {
+        "A": "जब वर का वर्ण उच्च हो",
+        "B": "जब दोनों का वर्ण समान हो",
+        "C": "जब कन्या की कार्यक्षमता अधिक हो",
+        "D": "जब दोनों ब्राह्मण हों"
+      },
+      "correct_option": "C",
+      "correct_answer": "जब कन्या की कार्यक्षमता अधिक हो",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 72,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 22,
+      "question": "कन्या की कार्यक्षमता अधिक होने पर वर में क्या उत्पन्न हो सकता है?",
+      "options": {
+        "A": "उत्साह",
+        "B": "हीनभावना",
+        "C": "प्रसन्नता",
+        "D": "सम्मान"
+      },
+      "correct_option": "B",
+      "correct_answer": "हीनभावना",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 73,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 23,
+      "question": "वर्ण गुण किस प्रकार के साम्य से सम्बन्धित माना गया है?",
+      "options": {
+        "A": "आयु साम्य",
+        "B": "दशा साम्य",
+        "C": "वित्त साम्य",
+        "D": "नाड़ी साम्य"
+      },
+      "correct_option": "C",
+      "correct_answer": "वित्त साम्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 74,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 24,
+      "question": "पुराने समय में वर्ण मुख्यतः किस पर आधारित था?",
+      "options": {
+        "A": "शिक्षा",
+        "B": "शारीरिक क्षमता",
+        "C": "धन",
+        "D": "वंश"
+      },
+      "correct_option": "B",
+      "correct_answer": "शारीरिक क्षमता",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 75,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 25,
+      "question": "वर्तमान समय में किस साम्य को अधिक आवश्यक बताया गया है?",
+      "options": {
+        "A": "वर्ण साम्य",
+        "B": "वित्त साम्य",
+        "C": "नाड़ी साम्य",
+        "D": "गण साम्य"
+      },
+      "correct_option": "B",
+      "correct_answer": "वित्त साम्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 76,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 26,
+      "question": "वर्ण गुणांक तालिका में ब्राह्मण वर और ब्राह्मण कन्या को कितने अंक मिलते हैं?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "4"
+      },
+      "correct_option": "B",
+      "correct_answer": "1",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 77,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 27,
+      "question": "क्षत्रिय वर और वैश्य कन्या को कितने अंक प्राप्त होते हैं?",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "0.5",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "correct_answer": "1",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 78,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 28,
+      "question": "वैश्य वर और शूद्र कन्या को कितने अंक मिलते हैं?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "4"
+      },
+      "correct_option": "B",
+      "correct_answer": "1",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 79,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 29,
+      "question": "शूद्र वर और ब्राह्मण कन्या को कितने अंक प्राप्त होते हैं?",
+      "options": {
+        "A": "1",
+        "B": "0.5",
+        "C": "0",
+        "D": "2"
+      },
+      "correct_option": "C",
+      "correct_answer": "0",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 80,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 30,
+      "question": "उदाहरण में लड़के का चन्द्रमा किस राशि में था?",
+      "options": {
+        "A": "मेष",
+        "B": "सिंह",
+        "C": "वृषभ",
+        "D": "कर्क"
+      },
+      "correct_option": "B",
+      "correct_answer": "सिंह",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 81,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 31,
+      "question": "उदाहरण में लड़के का वर्ण क्या था?",
+      "options": {
+        "A": "ब्राह्मण",
+        "B": "वैश्य",
+        "C": "शूद्र",
+        "D": "क्षत्रिय"
+      },
+      "correct_option": "D",
+      "correct_answer": "क्षत्रिय",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 82,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 32,
+      "question": "उदाहरण में लड़की का चन्द्रमा किस राशि में था?",
+      "options": {
+        "A": "वृषभ",
+        "B": "सिंह",
+        "C": "मीन",
+        "D": "तुला"
+      },
+      "correct_option": "A",
+      "correct_answer": "वृषभ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 83,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 33,
+      "question": "उदाहरण में लड़की का वर्ण क्या था?",
+      "options": {
+        "A": "ब्राह्मण",
+        "B": "वैश्य",
+        "C": "क्षत्रिय",
+        "D": "शूद्र"
+      },
+      "correct_option": "B",
+      "correct_answer": "वैश्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 84,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 34,
+      "question": "उदाहरण में वर्ण कूट के कितने अंक प्राप्त हुए?",
+      "options": {
+        "A": "0",
+        "B": "0.5",
+        "C": "1",
+        "D": "2"
+      },
+      "correct_option": "C",
+      "correct_answer": "1",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 85,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 35,
+      "question": "वर्ण दोष परिहार का प्रथम नियम क्या है?",
+      "options": {
+        "A": "नवांशेश समान हो",
+        "B": "राशीश मित्र-मित्र या मित्र-सम हों",
+        "C": "वर्ण समान हो",
+        "D": "नाड़ी समान हो"
+      },
+      "correct_option": "B",
+      "correct_answer": "राशीश मित्र-मित्र या मित्र-सम हों",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 86,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 36,
+      "question": "वर्ण दोष परिहार का दूसरा नियम क्या है?",
+      "options": {
+        "A": "राशीश एक ही ग्रह हो",
+        "B": "नवांशेश एक हो",
+        "C": "गण समान हो",
+        "D": "भकूट समान हो"
+      },
+      "correct_option": "A",
+      "correct_answer": "राशीश एक ही ग्रह हो",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 87,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 37,
+      "question": "वर्ण दोष परिहार में नवांशेशों के सम्बन्ध कैसे होने चाहिए?",
+      "options": {
+        "A": "शत्रु",
+        "B": "सम-शत्रु",
+        "C": "मित्र-मित्र या मित्र-सम",
+        "D": "कोई सम्बन्ध नहीं"
+      },
+      "correct_option": "C",
+      "correct_answer": "मित्र-मित्र या मित्र-सम",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 88,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 38,
+      "question": "सूर्य का वर्ण क्या माना गया है?",
+      "options": {
+        "A": "ब्राह्मण",
+        "B": "वैश्य",
+        "C": "शूद्र",
+        "D": "क्षत्रिय"
+      },
+      "correct_option": "D",
+      "correct_answer": "क्षत्रिय",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 89,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 39,
+      "question": "चन्द्रमा का वर्ण क्या माना गया है?",
+      "options": {
+        "A": "वैश्य",
+        "B": "ब्राह्मण",
+        "C": "क्षत्रिय",
+        "D": "शूद्र"
+      },
+      "correct_option": "A",
+      "correct_answer": "वैश्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 90,
+      "chapter": "अध्याय–13 : वर्णकूट विचार",
+      "source_file": "Questionaire 4.docx",
+      "original_q_no": 40,
+      "question": "गुरु और शुक्र का वर्ण क्या माना गया है?",
+      "options": {
+        "A": "शूद्र",
+        "B": "वैश्य",
+        "C": "ब्राह्मण",
+        "D": "क्षत्रिय"
+      },
+      "correct_option": "C",
+      "correct_answer": "ब्राह्मण",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 91,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 1,
+      "question": "वश्य के द्वारा मुख्यतः किसका ज्ञान प्राप्त किया जाता है?",
+      "options": {
+        "A": "आयु",
+        "B": "धन",
+        "C": "प्रकृति",
+        "D": "स्वास्थ्य"
+      },
+      "correct_option": "C",
+      "correct_answer": "प्रकृति",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 92,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 2,
+      "question": "वश्य विचार में लड़के-लड़की की किस बात का अध्ययन किया जाता है?",
+      "options": {
+        "A": "प्रकृति एवं व्यवहार",
+        "B": "आयु",
+        "C": "भाग्य",
+        "D": "व्यवसाय"
+      },
+      "correct_option": "A",
+      "correct_answer": "प्रकृति एवं व्यवहार",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 93,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 3,
+      "question": "ज्योतिष में मनुष्य की प्रकृति को कितने भागों में विभाजित किया गया है?",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "correct_option": "C",
+      "correct_answer": "5",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 94,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 4,
+      "question": "निम्न में से कौन वश्य वर्ग नहीं है?",
+      "options": {
+        "A": "चतुष्पाद",
+        "B": "द्विपाद",
+        "C": "जलचर",
+        "D": "देवचर"
+      },
+      "correct_option": "D",
+      "correct_answer": "देवचर",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 95,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 5,
+      "question": "चतुष्पाद का अर्थ क्या है?",
+      "options": {
+        "A": "मानव",
+        "B": "पक्षी",
+        "C": "जानवर",
+        "D": "कीट"
+      },
+      "correct_option": "C",
+      "correct_answer": "जानवर",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 96,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 6,
+      "question": "चतुष्पाद प्रकृति वाला व्यक्ति सामान्यतः किसके बारे में सोचता है?",
+      "options": {
+        "A": "समाज",
+        "B": "राष्ट्र",
+        "C": "केवल अपने बारे में",
+        "D": "परिवार"
+      },
+      "correct_option": "C",
+      "correct_answer": "केवल अपने बारे में",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 97,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 7,
+      "question": "द्विपाद किसका प्रतीक है?",
+      "options": {
+        "A": "पशु",
+        "B": "मानव",
+        "C": "पक्षी",
+        "D": "कीट"
+      },
+      "correct_option": "B",
+      "correct_answer": "मानव",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 98,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 8,
+      "question": "द्विपाद प्रकृति वाला व्यक्ति किसके बारे में सोचता है?",
+      "options": {
+        "A": "केवल अपने बारे में",
+        "B": "केवल धन के बारे में",
+        "C": "समाज एवं दूसरों के बारे में",
+        "D": "केवल परिवार के बारे में"
+      },
+      "correct_option": "C",
+      "correct_answer": "समाज एवं दूसरों के बारे में",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 99,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 9,
+      "question": "जलचर प्रकृति का मुख्य गुण क्या है?",
+      "options": {
+        "A": "शान्त",
+        "B": "हिंसक",
+        "C": "बेचैन",
+        "D": "आलसी"
+      },
+      "correct_option": "C",
+      "correct_answer": "बेचैन",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 100,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 10,
+      "question": "वनचर प्रकृति वाला व्यक्ति कैसा होता है?",
+      "options": {
+        "A": "समूहप्रिय",
+        "B": "अकेला रहना पसंद करता है",
+        "C": "अत्यन्त सामाजिक",
+        "D": "अत्यन्त भावुक"
+      },
+      "correct_option": "B",
+      "correct_answer": "अकेला रहना पसंद करता है",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 101,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 11,
+      "question": "वनचर व्यक्ति आवश्यकता पड़ने पर कैसा हो सकता है?",
+      "options": {
+        "A": "दयालु",
+        "B": "हिंसक",
+        "C": "कमजोर",
+        "D": "निष्क्रिय"
+      },
+      "correct_option": "B",
+      "correct_answer": "हिंसक",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 102,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 12,
+      "question": "कीट प्रकृति वाला व्यक्ति अपनी भावनाओं को कैसे रखता है?",
+      "options": {
+        "A": "खुलकर व्यक्त करता है",
+        "B": "छिपाकर रखता है",
+        "C": "लिखकर बताता है",
+        "D": "दूसरों को सौंप देता है"
+      },
+      "correct_option": "B",
+      "correct_answer": "छिपाकर रखता है",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 103,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 13,
+      "question": "अवसर मिलने पर कीट प्रकृति वाला व्यक्ति क्या करता है?",
+      "options": {
+        "A": "सहायता करता है",
+        "B": "त्याग करता है",
+        "C": "डंक मार देता है",
+        "D": "दूर भाग जाता है"
+      },
+      "correct_option": "C",
+      "correct_answer": "डंक मार देता है",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 104,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 14,
+      "question": "मेष राशि किस वश्य वर्ग में आती है?",
+      "options": {
+        "A": "जलचर",
+        "B": "मानव",
+        "C": "चतुष्पाद",
+        "D": "कीट"
+      },
+      "correct_option": "C",
+      "correct_answer": "चतुष्पाद",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 105,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 15,
+      "question": "वृषभ राशि का वश्य क्या है?",
+      "options": {
+        "A": "चतुष्पाद",
+        "B": "मानव",
+        "C": "जलचर",
+        "D": "वनचर"
+      },
+      "correct_option": "A",
+      "correct_answer": "चतुष्पाद",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 106,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 16,
+      "question": "सिंह राशि को किस वश्य में रखा गया है?",
+      "options": {
+        "A": "मानव",
+        "B": "वनचर",
+        "C": "जलचर",
+        "D": "कीट"
+      },
+      "correct_option": "B",
+      "correct_answer": "वनचर",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 107,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 17,
+      "question": "धनु राशि का उत्तरार्ध किस वश्य में माना गया है?",
+      "options": {
+        "A": "मानव",
+        "B": "जलचर",
+        "C": "चतुष्पाद",
+        "D": "कीट"
+      },
+      "correct_option": "C",
+      "correct_answer": "चतुष्पाद",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 108,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 18,
+      "question": "मकर राशि का पूर्वार्ध किस वश्य में आता है?",
+      "options": {
+        "A": "चतुष्पाद",
+        "B": "मानव",
+        "C": "जलचर",
+        "D": "वनचर"
+      },
+      "correct_option": "A",
+      "correct_answer": "चतुष्पाद",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 109,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 19,
+      "question": "मिथुन राशि का वश्य क्या है?",
+      "options": {
+        "A": "चतुष्पाद",
+        "B": "मानव",
+        "C": "जलचर",
+        "D": "कीट"
+      },
+      "correct_option": "B",
+      "correct_answer": "मानव",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 110,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 20,
+      "question": "कन्या राशि किस वश्य वर्ग में आती है?",
+      "options": {
+        "A": "मानव",
+        "B": "जलचर",
+        "C": "वनचर",
+        "D": "कीट"
+      },
+      "correct_option": "A",
+      "correct_answer": "मानव",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 111,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 21,
+      "question": "तुला राशि का वश्य क्या है?",
+      "options": {
+        "A": "चतुष्पाद",
+        "B": "मानव",
+        "C": "जलचर",
+        "D": "वनचर"
+      },
+      "correct_option": "B",
+      "correct_answer": "मानव",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 112,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 22,
+      "question": "धनु राशि का पूर्वार्ध किस वश्य में आता है?",
+      "options": {
+        "A": "मानव",
+        "B": "चतुष्पाद",
+        "C": "कीट",
+        "D": "वनचर"
+      },
+      "correct_option": "A",
+      "correct_answer": "मानव",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 113,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 23,
+      "question": "कुम्भ राशि का वश्य क्या है?",
+      "options": {
+        "A": "जलचर",
+        "B": "चतुष्पाद",
+        "C": "मानव",
+        "D": "वनचर"
+      },
+      "correct_option": "C",
+      "correct_answer": "मानव",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 114,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 24,
+      "question": "कर्क राशि किस वश्य में आती है?",
+      "options": {
+        "A": "मानव",
+        "B": "जलचर",
+        "C": "चतुष्पाद",
+        "D": "वनचर"
+      },
+      "correct_option": "B",
+      "correct_answer": "जलचर",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 115,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 25,
+      "question": "मकर राशि का उत्तरार्ध किस वश्य में आता है?",
+      "options": {
+        "A": "जलचर",
+        "B": "मानव",
+        "C": "चतुष्पाद",
+        "D": "कीट"
+      },
+      "correct_option": "A",
+      "correct_answer": "जलचर",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 116,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 26,
+      "question": "वृश्चिक राशि को किस वश्य में रखा गया है?",
+      "options": {
+        "A": "वनचर",
+        "B": "मानव",
+        "C": "जलचर",
+        "D": "कीट"
+      },
+      "correct_option": "D",
+      "correct_answer": "कीट",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 117,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 27,
+      "question": "मीन राशि का वश्य क्या है?",
+      "options": {
+        "A": "मानव",
+        "B": "जलचर",
+        "C": "चतुष्पाद",
+        "D": "वनचर"
+      },
+      "correct_option": "B",
+      "correct_answer": "जलचर",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 118,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 28,
+      "question": "वश्यों को स्वभाव एवं व्यवहार के आधार पर कितने वर्गों में विभाजित किया गया है?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_option": "C",
+      "correct_answer": "4",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 119,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 29,
+      "question": "निम्न में से कौन-सा वर्ग वश्य विभाजन में सम्मिलित है?",
+      "options": {
+        "A": "मित्र",
+        "B": "शत्रु",
+        "C": "भक्ष्य",
+        "D": "उपरोक्त सभी"
+      },
+      "correct_option": "D",
+      "correct_answer": "उपरोक्त सभी",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 120,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 30,
+      "question": "वृश्चिक राशि सिंह के वश में क्यों नहीं मानी गई?",
+      "options": {
+        "A": "वह शक्तिशाली है",
+        "B": "वह जलचर है",
+        "C": "वह बिल में रहती है",
+        "D": "वह मानव है"
+      },
+      "correct_option": "C",
+      "correct_answer": "वह बिल में रहती है",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 121,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 31,
+      "question": "ज्योतिष में सिंह को छोड़कर अन्य पशु किसके वश में माने गए हैं?",
+      "options": {
+        "A": "जलचर",
+        "B": "मानव",
+        "C": "कीट",
+        "D": "वनचर"
+      },
+      "correct_option": "B",
+      "correct_answer": "मानव",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 122,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 32,
+      "question": "मानव सामान्यतः किसे भक्ष्य करता है?",
+      "options": {
+        "A": "वनचर",
+        "B": "चतुष्पाद",
+        "C": "जलचर",
+        "D": "कीट"
+      },
+      "correct_option": "C",
+      "correct_answer": "जलचर",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 123,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 33,
+      "question": "यदि दोनों में मित्रता हो तो कितने गुण मिलते हैं?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "4"
+      },
+      "correct_option": "C",
+      "correct_answer": "2",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 124,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 34,
+      "question": "यदि दोनों में शत्रुता हो तो कितने गुण मिलते हैं?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "4"
+      },
+      "correct_option": "B",
+      "correct_answer": "1",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 125,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 35,
+      "question": "यदि एक वश्य और दूसरा भक्ष्य हो तो कितने गुण मिलते हैं?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "4"
+      },
+      "correct_option": "A",
+      "correct_answer": "0",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 126,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 36,
+      "question": "परम्परागत वश्य गुणों का अधिकतम अंक कितना है?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "4",
+        "D": "8"
+      },
+      "correct_option": "B",
+      "correct_answer": "2",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 127,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 37,
+      "question": "उदाहरण में लड़के का चन्द्रमा किस राशि में स्थित था?",
+      "options": {
+        "A": "मेष",
+        "B": "सिंह",
+        "C": "कर्क",
+        "D": "वृश्चिक"
+      },
+      "correct_option": "B",
+      "correct_answer": "सिंह",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 128,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 38,
+      "question": "उदाहरण में लड़के का वश्य क्या था?",
+      "options": {
+        "A": "मानव",
+        "B": "चतुष्पाद",
+        "C": "वनचर",
+        "D": "जलचर"
+      },
+      "correct_option": "C",
+      "correct_answer": "वनचर",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 129,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 39,
+      "question": "उदाहरण में लड़की का चन्द्रमा किस राशि में स्थित था?",
+      "options": {
+        "A": "सिंह",
+        "B": "कर्क",
+        "C": "वृषभ",
+        "D": "तुला"
+      },
+      "correct_option": "C",
+      "correct_answer": "वृषभ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 130,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 40,
+      "question": "उदाहरण में लड़की का वश्य क्या था?",
+      "options": {
+        "A": "मानव",
+        "B": "चतुष्पाद",
+        "C": "वनचर",
+        "D": "जलचर"
+      },
+      "correct_option": "B",
+      "correct_answer": "चतुष्पाद",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 131,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 41,
+      "question": "उदाहरण में वनचर वर और चतुष्पाद कन्या के लिए कितने गुण प्राप्त हुए?",
+      "options": {
+        "A": "0",
+        "B": "1/2",
+        "C": "1",
+        "D": "2"
+      },
+      "correct_option": "B",
+      "correct_answer": "1/2",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 132,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 42,
+      "question": "वश्य गुण मुख्यतः किसे दर्शाता है?",
+      "options": {
+        "A": "स्वास्थ्य",
+        "B": "प्रकृति एवं अभिरुचि",
+        "C": "आयु",
+        "D": "भाग्य"
+      },
+      "correct_option": "B",
+      "correct_answer": "प्रकृति एवं अभिरुचि",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 133,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 43,
+      "question": "आधुनिक समय में वश्य गुण का महत्व क्यों बढ़ गया है?",
+      "options": {
+        "A": "शिक्षा बढ़ने से",
+        "B": "लड़का-लड़की की स्वतंत्रता के कारण",
+        "C": "विज्ञान के कारण",
+        "D": "परम्परा के कारण"
+      },
+      "correct_option": "B",
+      "correct_answer": "लड़का-लड़की की स्वतंत्रता के कारण",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 134,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 44,
+      "question": "आधुनिक वश्य गुण बोधक चक्र में अधिकतम अंक कितने हैं?",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "6",
+        "D": "8"
+      },
+      "correct_option": "B",
+      "correct_answer": "4",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 135,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 45,
+      "question": "आधुनिक चक्र में समान वश्य होने पर कितने अंक मिलते हैं?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_option": "C",
+      "correct_answer": "4",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 136,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 46,
+      "question": "वश्य गुण मिलने से क्या बढ़ता है?",
+      "options": {
+        "A": "दूरी",
+        "B": "आकर्षण",
+        "C": "विरोध",
+        "D": "भय"
+      },
+      "correct_option": "B",
+      "correct_answer": "आकर्षण",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 137,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 47,
+      "question": "वश्य गुण मिलने से लड़के-लड़की का क्या समान हो जाता है?",
+      "options": {
+        "A": "व्यवसाय",
+        "B": "धन",
+        "C": "सोचने एवं चाहने का तरीका",
+        "D": "परिवार"
+      },
+      "correct_option": "C",
+      "correct_answer": "सोचने एवं चाहने का तरीका",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 138,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 48,
+      "question": "वश्य दोष परिहार का प्रथम नियम क्या है?",
+      "options": {
+        "A": "योनि मैत्री",
+        "B": "राशीश मित्र-मित्र या मित्र-सम हों",
+        "C": "नवांश समान हो",
+        "D": "गण समान हो"
+      },
+      "correct_option": "B",
+      "correct_answer": "राशीश मित्र-मित्र या मित्र-सम हों",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 139,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 49,
+      "question": "वश्य दोष परिहार का दूसरा नियम क्या है?",
+      "options": {
+        "A": "राशीश एक ही ग्रह हो",
+        "B": "योनि समान हो",
+        "C": "नाड़ी समान हो",
+        "D": "गण समान हो"
+      },
+      "correct_option": "A",
+      "correct_answer": "राशीश एक ही ग्रह हो",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 140,
+      "chapter": "अध्याय–14 : वश्य दोष विचार",
+      "source_file": "Questionaire-1.docx",
+      "original_q_no": 50,
+      "question": "वश्य दोष परिहार का पाँचवाँ नियम क्या है?",
+      "options": {
+        "A": "नाड़ी साम्य",
+        "B": "गण साम्य",
+        "C": "भकूट साम्य",
+        "D": "योनि मैत्री"
+      },
+      "correct_option": "D",
+      "correct_answer": "योनि मैत्री",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 141,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 1,
+      "question": "तारा कूट में कुल कितनी ताराएँ मानी गई हैं?",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "10"
+      },
+      "correct_option": "B",
+      "correct_answer": "8",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 142,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 2,
+      "question": "प्रथम तारा कौन-सी है?",
+      "options": {
+        "A": "सम्पत्",
+        "B": "जन्म",
+        "C": "मित्र",
+        "D": "साधक"
+      },
+      "correct_option": "A",
+      "correct_answer": "सम्पत्",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 143,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 3,
+      "question": "दूसरी तारा कौन-सी है?",
+      "options": {
+        "A": "सम्पत्",
+        "B": "विपत्",
+        "C": "क्षेम",
+        "D": "मित्र"
+      },
+      "correct_option": "A",
+      "correct_answer": "सम्पत्",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 144,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 4,
+      "question": "तीसरी तारा कौन-सी है?",
+      "options": {
+        "A": "वध",
+        "B": "विपत्",
+        "C": "साधक",
+        "D": "जन्म"
+      },
+      "correct_option": "B",
+      "correct_answer": "विपत्",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 145,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 5,
+      "question": "चौथी तारा कौन-सी है?",
+      "options": {
+        "A": "प्रत्यरि",
+        "B": "मित्र",
+        "C": "क्षेम",
+        "D": "वध"
+      },
+      "correct_option": "C",
+      "correct_answer": "क्षेम",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 146,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 6,
+      "question": "पाँचवीं तारा कौन-सी है?",
+      "options": {
+        "A": "प्रत्यरि",
+        "B": "सम्पत्",
+        "C": "मित्र",
+        "D": "जन्म"
+      },
+      "correct_option": "A",
+      "correct_answer": "प्रत्यरि",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 147,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 7,
+      "question": "छठी तारा कौन-सी है?",
+      "options": {
+        "A": "वध",
+        "B": "साधक",
+        "C": "मित्र",
+        "D": "क्षेम"
+      },
+      "correct_option": "B",
+      "correct_answer": "साधक",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 148,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 8,
+      "question": "सातवीं तारा कौन-सी है?",
+      "options": {
+        "A": "वध",
+        "B": "मित्र",
+        "C": "अधिमित्र",
+        "D": "जन्म"
+      },
+      "correct_option": "A",
+      "correct_answer": "वध",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 149,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 9,
+      "question": "आठवीं तारा कौन-सी है?",
+      "options": {
+        "A": "सम्पत्",
+        "B": "मित्र",
+        "C": "साधक",
+        "D": "क्षेम"
+      },
+      "correct_option": "B",
+      "correct_answer": "मित्र",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 150,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 10,
+      "question": "नवमी तारा कौन-सी है?",
+      "options": {
+        "A": "अधिमित्र",
+        "B": "वध",
+        "C": "मित्र",
+        "D": "जन्म"
+      },
+      "correct_option": "A",
+      "correct_answer": "अधिमित्र",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 151,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 11,
+      "question": "कौन-सी ताराएँ अशुभ मानी गई हैं?",
+      "options": {
+        "A": "1, 2, 3",
+        "B": "3, 5, 7",
+        "C": "2, 4, 6",
+        "D": "5, 7, 9"
+      },
+      "correct_option": "B",
+      "correct_answer": "3, 5, 7",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 152,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 12,
+      "question": "विपत् तारा का क्रमांक क्या है?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "5",
+        "D": "7"
+      },
+      "correct_option": "B",
+      "correct_answer": "3",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 153,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 13,
+      "question": "प्रत्यरि तारा का क्रमांक क्या है?",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "correct_option": "C",
+      "correct_answer": "5",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 154,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 14,
+      "question": "वध तारा का क्रमांक क्या है?",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8"
+      },
+      "correct_option": "C",
+      "correct_answer": "7",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 155,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 15,
+      "question": "तारा कूट का अधिकतम गुणांक कितना है?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "correct_option": "C",
+      "correct_answer": "3",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 156,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 16,
+      "question": "तारा ज्ञात करने के लिए प्राप्त संख्या को किससे भाग दिया जाता है?",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "12"
+      },
+      "correct_option": "C",
+      "correct_answer": "9",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 157,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 17,
+      "question": "नक्षत्र गिनते समय किन्हें शामिल किया जाता है?",
+      "options": {
+        "A": "केवल प्रारम्भिक नक्षत्र",
+        "B": "केवल अंतिम नक्षत्र",
+        "C": "दोनों नक्षत्र",
+        "D": "कोई नहीं"
+      },
+      "correct_option": "C",
+      "correct_answer": "दोनों नक्षत्र",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 158,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 18,
+      "question": "यदि शेष 1 आए तो कौन-सी तारा होगी?",
+      "options": {
+        "A": "जन्म",
+        "B": "सम्पत्",
+        "C": "विपत्",
+        "D": "मित्र"
+      },
+      "correct_option": "A",
+      "correct_answer": "जन्म",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 159,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 19,
+      "question": "यदि शेष 2 आए तो कौन-सी तारा होगी?",
+      "options": {
+        "A": "जन्म",
+        "B": "सम्पत्",
+        "C": "वध",
+        "D": "साधक"
+      },
+      "correct_option": "B",
+      "correct_answer": "सम्पत्",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 160,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 20,
+      "question": "यदि शेष 3 आए तो कौन-सी तारा होगी?",
+      "options": {
+        "A": "विपत्",
+        "B": "मित्र",
+        "C": "क्षेम",
+        "D": "जन्म"
+      },
+      "correct_option": "A",
+      "correct_answer": "विपत्",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 161,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 21,
+      "question": "यदि दोनों की तारा शुभ हो तो कितने अंक मिलते हैं?",
+      "options": {
+        "A": "0",
+        "B": "1.5",
+        "C": "2",
+        "D": "3"
+      },
+      "correct_option": "D",
+      "correct_answer": "3",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 162,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 22,
+      "question": "यदि दोनों की तारा अशुभ हो तो कितने अंक मिलते हैं?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "1.5",
+        "D": "3"
+      },
+      "correct_option": "A",
+      "correct_answer": "0",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 163,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 23,
+      "question": "यदि एक तारा शुभ और दूसरी अशुभ हो तो कितने अंक मिलते हैं?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "1.5",
+        "D": "3"
+      },
+      "correct_option": "C",
+      "correct_answer": "1.5",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 164,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 24,
+      "question": "दक्षिण भारत में तारा कूट को क्या कहते हैं?",
+      "options": {
+        "A": "गण कूट",
+        "B": "दीनकूट",
+        "C": "नाड़ी कूट",
+        "D": "वर्ण कूट"
+      },
+      "correct_option": "B",
+      "correct_answer": "दीनकूट",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 165,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 25,
+      "question": "27 नक्षत्रों को दक्षिण भारत में कितने पर्यायों में बाँटा जाता है?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "9"
+      },
+      "correct_option": "B",
+      "correct_answer": "3",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 166,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 26,
+      "question": "एक पर्याय में कितने नक्षत्र होते हैं?",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "10"
+      },
+      "correct_option": "C",
+      "correct_answer": "9",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 167,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 27,
+      "question": "प्रथम पर्याय क्या कहलाता है?",
+      "options": {
+        "A": "अनुजन्म",
+        "B": "त्रिजन्म",
+        "C": "जन्म पर्याय",
+        "D": "वध पर्याय"
+      },
+      "correct_option": "C",
+      "correct_answer": "जन्म पर्याय",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 168,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 28,
+      "question": "द्वितीय पर्याय क्या कहलाता है?",
+      "options": {
+        "A": "अनुजन्म",
+        "B": "जन्म",
+        "C": "मित्र",
+        "D": "साधक"
+      },
+      "correct_option": "A",
+      "correct_answer": "अनुजन्म",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 169,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 29,
+      "question": "तृतीय पर्याय क्या कहलाता है?",
+      "options": {
+        "A": "जन्म",
+        "B": "अनुजन्म",
+        "C": "त्रिजन्म",
+        "D": "वध"
+      },
+      "correct_option": "C",
+      "correct_answer": "त्रिजन्म",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 170,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 30,
+      "question": "रोहिणी का अनुजन्म नक्षत्र कौन-सा है?",
+      "options": {
+        "A": "चित्रा",
+        "B": "हस्त",
+        "C": "स्वाति",
+        "D": "विशाखा"
+      },
+      "correct_option": "B",
+      "correct_answer": "हस्त",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 171,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 31,
+      "question": "रोहिणी का त्रिजन्म नक्षत्र कौन-सा है?",
+      "options": {
+        "A": "श्रवण",
+        "B": "धनिष्ठा",
+        "C": "शतभिषा",
+        "D": "पूर्वाभाद्र"
+      },
+      "correct_option": "A",
+      "correct_answer": "श्रवण",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 172,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 32,
+      "question": "उत्तर भारत में सामान्यतः कौन-सी ताराएँ अशुभ मानी जाती हैं?",
+      "options": {
+        "A": "1, 2, 3",
+        "B": "3, 5, 7",
+        "C": "2, 4, 6",
+        "D": "5, 7, 9"
+      },
+      "correct_option": "B",
+      "correct_answer": "3, 5, 7",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 173,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 33,
+      "question": "अनुजन्म पर्याय में तीसरे नक्षत्र का कौन-सा पद अशुभ है?",
+      "options": {
+        "A": "प्रथम",
+        "B": "द्वितीय",
+        "C": "तृतीय",
+        "D": "चतुर्थ"
+      },
+      "correct_option": "A",
+      "correct_answer": "प्रथम",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 174,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 34,
+      "question": "अनुजन्म पर्याय में पाँचवें नक्षत्र का कौन-सा पद अशुभ है?",
+      "options": {
+        "A": "प्रथम",
+        "B": "द्वितीय",
+        "C": "तृतीय",
+        "D": "चतुर्थ"
+      },
+      "correct_option": "D",
+      "correct_answer": "चतुर्थ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 175,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 35,
+      "question": "अनुजन्म पर्याय में सातवें नक्षत्र का कौन-सा पद अशुभ है?",
+      "options": {
+        "A": "प्रथम",
+        "B": "द्वितीय",
+        "C": "तृतीय",
+        "D": "चतुर्थ"
+      },
+      "correct_option": "C",
+      "correct_answer": "तृतीय",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 176,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 36,
+      "question": "त्रिजन्म पर्याय में विपत्, प्रत्यरि और वध तारा का दोष होता है?",
+      "options": {
+        "A": "हाँ",
+        "B": "नहीं",
+        "C": "कभी-कभी",
+        "D": "केवल दक्षिण भारत में"
+      },
+      "correct_option": "B",
+      "correct_answer": "नहीं",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 177,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 37,
+      "question": "वध तारा का क्रमांक क्या है?",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "7",
+        "D": "9"
+      },
+      "correct_option": "C",
+      "correct_answer": "7",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 178,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 38,
+      "question": "महर्षि कश्यप ने किस तारा के लिए विशेष तालिका दी है?",
+      "options": {
+        "A": "जन्म",
+        "B": "सम्पत्",
+        "C": "मित्र",
+        "D": "वध"
+      },
+      "correct_option": "D",
+      "correct_answer": "वध",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 179,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 39,
+      "question": "अश्विनी कन्या और पुनर्वसु वर का परिणाम क्या बताया गया है?",
+      "options": {
+        "A": "मृत्यु",
+        "B": "सुख",
+        "C": "लड़कियाँ अधिक",
+        "D": "पृथकता"
+      },
+      "correct_option": "C",
+      "correct_answer": "लड़कियाँ अधिक",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 180,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 40,
+      "question": "भरणी कन्या और पुष्य वर का परिणाम क्या है?",
+      "options": {
+        "A": "मृत्यु",
+        "B": "सौभाग्य",
+        "C": "शत्रुता",
+        "D": "पृथकता"
+      },
+      "correct_option": "B",
+      "correct_answer": "सौभाग्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 181,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 41,
+      "question": "रोहिणी कन्या और मघा वर का परिणाम क्या बताया गया है?",
+      "options": {
+        "A": "प्रेम",
+        "B": "मृत्यु",
+        "C": "लड़के अधिक",
+        "D": "शत्रुता"
+      },
+      "correct_option": "C",
+      "correct_answer": "लड़के अधिक",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 182,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 42,
+      "question": "पूर्वाषाढ़ा कन्या और उत्तराभाद्र वर का परिणाम क्या है?",
+      "options": {
+        "A": "प्रेम",
+        "B": "मृत्यु",
+        "C": "पृथकता",
+        "D": "शत्रुता"
+      },
+      "correct_option": "A",
+      "correct_answer": "प्रेम",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 183,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 43,
+      "question": "हस्त एवं तीनों उत्तरा नक्षत्रों में किस दोष को नहीं माना जाता?",
+      "options": {
+        "A": "जन्म",
+        "B": "सम्पत्",
+        "C": "3 एवं 5 तारा दोष",
+        "D": "मित्र"
+      },
+      "correct_option": "C",
+      "correct_answer": "3 एवं 5 तारा दोष",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 184,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 44,
+      "question": "किन नक्षत्रों में तारा दोष नहीं माना जाता?",
+      "options": {
+        "A": "मृगशिरा",
+        "B": "मघा",
+        "C": "स्वाति एवं अनुराधा",
+        "D": "उपरोक्त सभी"
+      },
+      "correct_option": "D",
+      "correct_answer": "उपरोक्त सभी",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 185,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 45,
+      "question": "एक नक्षत्र होने पर कितने नक्षत्र विवाह के लिए अशुभ माने गए हैं?",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "10",
+        "D": "12"
+      },
+      "correct_option": "B",
+      "correct_answer": "8",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 186,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 46,
+      "question": "एक नक्षत्र होने पर कौन-सा नक्षत्र अशुभ माना गया है?",
+      "options": {
+        "A": "रोहिणी",
+        "B": "हस्त",
+        "C": "भरणी",
+        "D": "रेवती"
+      },
+      "correct_option": "C",
+      "correct_answer": "भरणी",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 187,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 47,
+      "question": "एक नक्षत्र होने पर कौन-सा नक्षत्र शुभ माना गया है?",
+      "options": {
+        "A": "अश्लेषा",
+        "B": "मूला",
+        "C": "शतभिषा",
+        "D": "रोहिणी"
+      },
+      "correct_option": "D",
+      "correct_answer": "रोहिणी",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 188,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 48,
+      "question": "एक नक्षत्र होने पर लड़के का पद कैसा होना चाहिए?",
+      "options": {
+        "A": "लड़की से बाद का",
+        "B": "लड़की के समान",
+        "C": "लड़की से पहले का",
+        "D": "कोई भी"
+      },
+      "correct_option": "C",
+      "correct_answer": "लड़की से पहले का",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 189,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 49,
+      "question": "तारा दोष का प्रथम परिहार क्या है?",
+      "options": {
+        "A": "गण मैत्री",
+        "B": "राशीश मैत्री",
+        "C": "नाड़ी शुद्धि",
+        "D": "वश्य मिलान"
+      },
+      "correct_option": "B",
+      "correct_answer": "राशीश मैत्री",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 190,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 5.docx",
+      "original_q_no": 50,
+      "question": "तारा दोष का दूसरा परिहार क्या है?",
+      "options": {
+        "A": "राशीश एक ही ग्रह हो",
+        "B": "वर्ण समान हो",
+        "C": "गण समान हो",
+        "D": "वश्य समान हो"
+      },
+      "correct_option": "A",
+      "correct_answer": "राशीश एक ही ग्रह हो",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 191,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 51,
+      "question": "यदि लड़का और लड़की दोनों का नक्षत्र एक हो तो कुल कितने नक्षत्र विवाह हेतु अशुभ माने गए हैं?",
+      "options": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "9"
+      },
+      "correct_option": "C",
+      "correct_answer": "8",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 192,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 52,
+      "question": "एक नक्षत्र होने पर निम्न में से कौन-सा अशुभ माना गया है?",
+      "options": {
+        "A": "रोहिणी",
+        "B": "भरणी",
+        "C": "हस्त",
+        "D": "रेवती"
+      },
+      "correct_option": "B",
+      "correct_answer": "भरणी",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 193,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 53,
+      "question": "एक नक्षत्र होने पर अशुभ नक्षत्रों में अश्लेषा का स्थान है?",
+      "options": {
+        "A": "प्रथम",
+        "B": "द्वितीय",
+        "C": "तृतीय",
+        "D": "चतुर्थ"
+      },
+      "correct_option": "B",
+      "correct_answer": "द्वितीय",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 194,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 54,
+      "question": "एक नक्षत्र होने पर कौन-सा नक्षत्र शुभ माना गया है?",
+      "options": {
+        "A": "शतभिषा",
+        "B": "मूला",
+        "C": "रोहिणी",
+        "D": "भरणी"
+      },
+      "correct_option": "C",
+      "correct_answer": "रोहिणी",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 195,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 55,
+      "question": "एक नक्षत्र होने पर कौन-सा नक्षत्र शुभ श्रेणी में आता है?",
+      "options": {
+        "A": "विशाखा",
+        "B": "स्वाति",
+        "C": "ज्येष्ठा",
+        "D": "धनिष्ठा"
+      },
+      "correct_option": "A",
+      "correct_answer": "विशाखा",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 196,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 56,
+      "question": "एक नक्षत्र होने पर कौन-सा नक्षत्र शुभ माना गया है?",
+      "options": {
+        "A": "श्रवण",
+        "B": "पूर्वाभाद्र",
+        "C": "अश्लेषा",
+        "D": "मूला"
+      },
+      "correct_option": "A",
+      "correct_answer": "श्रवण",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 197,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 57,
+      "question": "एक नक्षत्र होने पर लड़के का नक्षत्र पद कैसा होना चाहिए?",
+      "options": {
+        "A": "लड़की के बाद",
+        "B": "लड़की के समान",
+        "C": "लड़की से पहले",
+        "D": "कोई भी"
+      },
+      "correct_option": "C",
+      "correct_answer": "लड़की से पहले",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 198,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 58,
+      "question": "यदि दोनों का नक्षत्र एक हो तो दोनों का पद कैसा नहीं होना चाहिए?",
+      "options": {
+        "A": "अलग",
+        "B": "समान",
+        "C": "विषम",
+        "D": "सम"
+      },
+      "correct_option": "B",
+      "correct_answer": "समान",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 199,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 59,
+      "question": "कृतिका नक्षत्र का प्रथम पद किस राशि में होता है?",
+      "options": {
+        "A": "वृषभ",
+        "B": "मिथुन",
+        "C": "मेष",
+        "D": "कर्क"
+      },
+      "correct_option": "C",
+      "correct_answer": "मेष",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 200,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 60,
+      "question": "कृतिका के 2, 3, 4 पद किस राशि में होते हैं?",
+      "options": {
+        "A": "मेष",
+        "B": "वृषभ",
+        "C": "मिथुन",
+        "D": "सिंह"
+      },
+      "correct_option": "B",
+      "correct_answer": "वृषभ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 201,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 61,
+      "question": "कृतिका नक्षत्र में उचित मिलान के लिए लड़का किस राशि का होना चाहिए?",
+      "options": {
+        "A": "मेष",
+        "B": "कर्क",
+        "C": "वृषभ",
+        "D": "मिथुन"
+      },
+      "correct_option": "C",
+      "correct_answer": "वृषभ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 202,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 62,
+      "question": "उत्तर फाल्गुनी नक्षत्र में लड़का किस राशि का होना चाहिए?",
+      "options": {
+        "A": "सिंह",
+        "B": "कन्या",
+        "C": "तुला",
+        "D": "कर्क"
+      },
+      "correct_option": "B",
+      "correct_answer": "कन्या",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 203,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 63,
+      "question": "उत्तराषाढ़ा नक्षत्र में लड़का किस राशि का होना चाहिए?",
+      "options": {
+        "A": "धनु",
+        "B": "मकर",
+        "C": "कुम्भ",
+        "D": "मीन"
+      },
+      "correct_option": "B",
+      "correct_answer": "मकर",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 204,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 64,
+      "question": "पुनर्वसु नक्षत्र में लड़का किस राशि का होना चाहिए?",
+      "options": {
+        "A": "मिथुन",
+        "B": "कर्क",
+        "C": "सिंह",
+        "D": "कन्या"
+      },
+      "correct_option": "A",
+      "correct_answer": "मिथुन",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 205,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 65,
+      "question": "विशाखा नक्षत्र में लड़का किस राशि का होना चाहिए?",
+      "options": {
+        "A": "वृश्चिक",
+        "B": "तुला",
+        "C": "धनु",
+        "D": "कन्या"
+      },
+      "correct_option": "B",
+      "correct_answer": "तुला",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 206,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 66,
+      "question": "पूर्वाभाद्र नक्षत्र में लड़का किस राशि का होना चाहिए?",
+      "options": {
+        "A": "मीन",
+        "B": "मेष",
+        "C": "कुम्भ",
+        "D": "वृषभ"
+      },
+      "correct_option": "C",
+      "correct_answer": "कुम्भ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 207,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 67,
+      "question": "मृगशिरा नक्षत्र के कितने पद एक राशि में तथा कितने पद दूसरी राशि में होते हैं?",
+      "options": {
+        "A": "1-3",
+        "B": "3-1",
+        "C": "2-2",
+        "D": "4-0"
+      },
+      "correct_option": "C",
+      "correct_answer": "2-2",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 208,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 68,
+      "question": "मृगशिरा नक्षत्र में लड़का किस राशि का होना चाहिए?",
+      "options": {
+        "A": "मिथुन",
+        "B": "वृषभ",
+        "C": "कर्क",
+        "D": "सिंह"
+      },
+      "correct_option": "B",
+      "correct_answer": "वृषभ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 209,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 69,
+      "question": "चित्रा नक्षत्र में लड़का किस राशि का होना चाहिए?",
+      "options": {
+        "A": "तुला",
+        "B": "कन्या",
+        "C": "वृश्चिक",
+        "D": "सिंह"
+      },
+      "correct_option": "B",
+      "correct_answer": "कन्या",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 210,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 70,
+      "question": "धनिष्ठा नक्षत्र में लड़का किस राशि का होना चाहिए?",
+      "options": {
+        "A": "कुम्भ",
+        "B": "मीन",
+        "C": "मकर",
+        "D": "धनु"
+      },
+      "correct_option": "C",
+      "correct_answer": "मकर",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 211,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 71,
+      "question": "सामान्यतः 27वें नक्षत्र का मिलान कैसा माना गया है?",
+      "options": {
+        "A": "शुभ",
+        "B": "अशुभ",
+        "C": "उत्तम",
+        "D": "सामान्य"
+      },
+      "correct_option": "B",
+      "correct_answer": "अशुभ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 212,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 72,
+      "question": "27वें नक्षत्र के नियम में कौन-सा विशेष अपवाद है?",
+      "options": {
+        "A": "रोहिणी",
+        "B": "स्वाति",
+        "C": "रेवती",
+        "D": "अनुराधा"
+      },
+      "correct_option": "C",
+      "correct_answer": "रेवती",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 213,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 73,
+      "question": "अश्विनी का 27वाँ नक्षत्र कौन-सा है?",
+      "options": {
+        "A": "भरणी",
+        "B": "कृतिका",
+        "C": "रेवती",
+        "D": "अश्लेषा"
+      },
+      "correct_option": "C",
+      "correct_answer": "रेवती",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 214,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 74,
+      "question": "यदि दोनों की राशि एक हो तो 27वें नक्षत्र का मिलान सामान्यतः",
+      "options": {
+        "A": "निषिद्ध",
+        "B": "स्वीकार्य",
+        "C": "मध्यम",
+        "D": "अशुभ"
+      },
+      "correct_option": "B",
+      "correct_answer": "स्वीकार्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 215,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 75,
+      "question": "लड़का भरणी तथा लड़की कृतिका होने पर मिलान",
+      "options": {
+        "A": "किया जाता है",
+        "B": "नहीं किया जाता",
+        "C": "श्रेष्ठ माना जाता है",
+        "D": "विशेष शुभ"
+      },
+      "correct_option": "B",
+      "correct_answer": "नहीं किया जाता",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 216,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 76,
+      "question": "लड़का पुष्य तथा लड़की अश्लेषा होने पर मिलान",
+      "options": {
+        "A": "उत्तम",
+        "B": "सामान्य",
+        "C": "नहीं किया जाता",
+        "D": "विशेष शुभ"
+      },
+      "correct_option": "C",
+      "correct_answer": "नहीं किया जाता",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 217,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 77,
+      "question": "लड़का धनिष्ठा तथा लड़की शतभिषा होने पर मिलान",
+      "options": {
+        "A": "नहीं किया जाता",
+        "B": "शुभ",
+        "C": "सामान्य",
+        "D": "उत्तम"
+      },
+      "correct_option": "A",
+      "correct_answer": "नहीं किया जाता",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 218,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 78,
+      "question": "मूल नक्षत्र वाली कन्या किसके लिए अशुभ मानी गई है?",
+      "options": {
+        "A": "सास",
+        "B": "पति",
+        "C": "ससुर",
+        "D": "देवर"
+      },
+      "correct_option": "C",
+      "correct_answer": "ससुर",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 219,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 79,
+      "question": "अश्लेषा नक्षत्र वाली कन्या किसके लिए अशुभ मानी गई है?",
+      "options": {
+        "A": "सास",
+        "B": "ससुर",
+        "C": "पति",
+        "D": "जेठ"
+      },
+      "correct_option": "A",
+      "correct_answer": "सास",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 220,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 80,
+      "question": "ज्येष्ठा नक्षत्र वाली कन्या किसके लिए अशुभ मानी गई है?",
+      "options": {
+        "A": "छोटे भाई",
+        "B": "बड़े भाई",
+        "C": "माता",
+        "D": "पिता"
+      },
+      "correct_option": "B",
+      "correct_answer": "बड़े भाई",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 221,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 81,
+      "question": "विशाखा नक्षत्र वाली कन्या किसके लिए अशुभ मानी गई है?",
+      "options": {
+        "A": "छोटे भाई",
+        "B": "बड़े भाई",
+        "C": "माता",
+        "D": "सास"
+      },
+      "correct_option": "A",
+      "correct_answer": "छोटे भाई",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 222,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 82,
+      "question": "कुछ विद्वानों के अनुसार मूल नक्षत्र का कौन-सा पद विशेष अशुभ माना गया है?",
+      "options": {
+        "A": "प्रथम",
+        "B": "द्वितीय",
+        "C": "तृतीय",
+        "D": "चतुर्थ"
+      },
+      "correct_option": "A",
+      "correct_answer": "प्रथम",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 223,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 83,
+      "question": "मूल नक्षत्र का चतुर्थ पद कैसा माना गया है?",
+      "options": {
+        "A": "अशुभ",
+        "B": "मध्यम",
+        "C": "शुभ",
+        "D": "निषिद्ध"
+      },
+      "correct_option": "C",
+      "correct_answer": "शुभ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 224,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 84,
+      "question": "अश्लेषा नक्षत्र का कौन-सा पद सास के लिए अशुभ माना गया है?",
+      "options": {
+        "A": "प्रथम",
+        "B": "द्वितीय",
+        "C": "तृतीय",
+        "D": "चतुर्थ"
+      },
+      "correct_option": "A",
+      "correct_answer": "प्रथम",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 225,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 85,
+      "question": "विशाखा नक्षत्र का कौन-सा पद छोटे भाई के लिए अशुभ माना गया है?",
+      "options": {
+        "A": "प्रथम",
+        "B": "द्वितीय",
+        "C": "तृतीय",
+        "D": "चतुर्थ"
+      },
+      "correct_option": "D",
+      "correct_answer": "चतुर्थ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 226,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 86,
+      "question": "लेखक के अनुसार परिवार की तुलना किससे की गई है?",
+      "options": {
+        "A": "वृक्ष",
+        "B": "नाव",
+        "C": "भवन",
+        "D": "पर्वत"
+      },
+      "correct_option": "B",
+      "correct_answer": "नाव",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 227,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 87,
+      "question": "लेखक के अनुसार मृत्यु का कारण किसे माना जाना चाहिए?",
+      "options": {
+        "A": "पुत्रवधू",
+        "B": "नक्षत्र दोष",
+        "C": "कुण्डली के योग, दशा व गोचर",
+        "D": "केवल ग्रह"
+      },
+      "correct_option": "C",
+      "correct_answer": "कुण्डली के योग, दशा व गोचर",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 228,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 88,
+      "question": "एक नक्षत्र होने पर स्वास्थ्य पर प्रभाव का कारण क्या है?",
+      "options": {
+        "A": "वर्ण दोष",
+        "B": "वश्य दोष",
+        "C": "नाड़ी समान होना",
+        "D": "गण दोष"
+      },
+      "correct_option": "C",
+      "correct_answer": "नाड़ी समान होना",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 229,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 89,
+      "question": "दक्षिण भारत में तारा गणना मुख्यतः किसके जन्म नक्षत्र से की जाती है?",
+      "options": {
+        "A": "वर",
+        "B": "कन्या",
+        "C": "दोनों",
+        "D": "परिवार"
+      },
+      "correct_option": "B",
+      "correct_answer": "कन्या",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 230,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 90,
+      "question": "उत्तर भारत में तारा गणना किस प्रकार की जाती है?",
+      "options": {
+        "A": "केवल वर से",
+        "B": "केवल कन्या से",
+        "C": "दोनों ओर से",
+        "D": "किसी से नहीं"
+      },
+      "correct_option": "C",
+      "correct_answer": "दोनों ओर से",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 231,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 91,
+      "question": "जन्म पर्याय में कौन-सी ताराएँ अशुभ मानी जाती हैं?",
+      "options": {
+        "A": "1,2,3",
+        "B": "2,4,6",
+        "C": "3,5,7",
+        "D": "7,8,9"
+      },
+      "correct_option": "C",
+      "correct_answer": "3,5,7",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 232,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 92,
+      "question": "त्रिजन्म पर्याय में तारा दोष",
+      "options": {
+        "A": "रहता है",
+        "B": "नहीं रहता",
+        "C": "आधा रहता है",
+        "D": "विशेष रहता है"
+      },
+      "correct_option": "B",
+      "correct_answer": "नहीं रहता",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 233,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 93,
+      "question": "हस्त नक्षत्र में कौन-सा दोष नहीं माना जाता?",
+      "options": {
+        "A": "3 और 5 तारा दोष",
+        "B": "नाड़ी दोष",
+        "C": "वर्ण दोष",
+        "D": "गण दोष"
+      },
+      "correct_option": "A",
+      "correct_answer": "3 और 5 तारा दोष",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 234,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 94,
+      "question": "किस नक्षत्र में तारा दोष नहीं माना जाता?",
+      "options": {
+        "A": "मृगशिरा",
+        "B": "मघा",
+        "C": "स्वाति",
+        "D": "उपरोक्त सभी"
+      },
+      "correct_option": "D",
+      "correct_answer": "उपरोक्त सभी",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 235,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 95,
+      "question": "वध तारा किस क्रम की तारा है?",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8"
+      },
+      "correct_option": "C",
+      "correct_answer": "7",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 236,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 96,
+      "question": "तारा दोष के परिहार में प्रथम स्थान किसका है?",
+      "options": {
+        "A": "राशीश मैत्री",
+        "B": "गण",
+        "C": "वर्ण",
+        "D": "नाड़ी"
+      },
+      "correct_option": "A",
+      "correct_answer": "राशीश मैत्री",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 237,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 97,
+      "question": "तारा दोष का दूसरा परिहार क्या है?",
+      "options": {
+        "A": "वर्ण साम्य",
+        "B": "राशीश एक ग्रह हो",
+        "C": "गण मैत्री",
+        "D": "वश्य साम्य"
+      },
+      "correct_option": "B",
+      "correct_answer": "राशीश एक ग्रह हो",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 238,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 98,
+      "question": "तारा दोष का तीसरा परिहार क्या है?",
+      "options": {
+        "A": "नवांशेश मैत्री",
+        "B": "नाड़ी",
+        "C": "गण",
+        "D": "भकूट"
+      },
+      "correct_option": "A",
+      "correct_answer": "नवांशेश मैत्री",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 239,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 99,
+      "question": "तारा दोष का चौथा परिहार क्या है?",
+      "options": {
+        "A": "वश्य",
+        "B": "गण",
+        "C": "नवांशेश एक ही ग्रह हो",
+        "D": "वर्ण"
+      },
+      "correct_option": "C",
+      "correct_answer": "नवांशेश एक ही ग्रह हो",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 240,
+      "chapter": "अध्याय–15 : तारा कूट विचार",
+      "source_file": "Questionaire 6.docx",
+      "original_q_no": 100,
+      "question": "तारा कूट का मुख्य सम्बन्ध किससे है?",
+      "options": {
+        "A": "नक्षत्र आधारित शुभाशुभ विचार",
+        "B": "धन",
+        "C": "व्यवसाय",
+        "D": "भूमि"
+      },
+      "correct_option": "A",
+      "correct_answer": "नक्षत्र आधारित शुभाशुभ विचार",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 241,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 1,
+      "question": "योनिकूट मुख्य रूप से किसका द्योतक है?",
+      "options": {
+        "A": "आयु",
+        "B": "मानसिक अभिरुचि एवं स्वभाव",
+        "C": "धन",
+        "D": "स्वास्थ्य"
+      },
+      "correct_option": "B",
+      "correct_answer": "मानसिक अभिरुचि एवं स्वभाव",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 242,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 2,
+      "question": "योनि से जातक के किस पक्ष का ज्ञान होता है?",
+      "options": {
+        "A": "व्यवसाय",
+        "B": "भाग्य",
+        "C": "सोच, व्यवहार एवं व्यक्तित्व",
+        "D": "आयु"
+      },
+      "correct_option": "C",
+      "correct_answer": "सोच, व्यवहार एवं व्यक्तित्व",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 243,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 3,
+      "question": "विद्वान योनि का उपयोग किनके विचार में भी करते हैं?",
+      "options": {
+        "A": "केवल विवाह",
+        "B": "साझेदारी एवं मालिक-नौकर",
+        "C": "केवल संतान",
+        "D": "केवल स्वास्थ्य"
+      },
+      "correct_option": "B",
+      "correct_answer": "साझेदारी एवं मालिक-नौकर",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 244,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 4,
+      "question": "कुल कितनी प्रकार की योनियाँ मानी गई हैं?",
+      "options": {
+        "A": "12",
+        "B": "13",
+        "C": "14",
+        "D": "16"
+      },
+      "correct_option": "C",
+      "correct_answer": "14",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 245,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 5,
+      "question": "योनि विचार में कुल कितने नक्षत्र लिए गए हैं?",
+      "options": {
+        "A": "27",
+        "B": "28",
+        "C": "29",
+        "D": "30"
+      },
+      "correct_option": "B",
+      "correct_answer": "28",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 246,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 6,
+      "question": "अतिरिक्त रूप से कौन-सा नक्षत्र सम्मिलित किया गया है?",
+      "options": {
+        "A": "रेवती",
+        "B": "अभिजित",
+        "C": "श्रवण",
+        "D": "रोहिणी"
+      },
+      "correct_option": "B",
+      "correct_answer": "अभिजित",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 247,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 7,
+      "question": "निम्न में से कौन-सी योनि है?",
+      "options": {
+        "A": "अश्व",
+        "B": "गज",
+        "C": "सिंह",
+        "D": "उपरोक्त सभी"
+      },
+      "correct_option": "D",
+      "correct_answer": "उपरोक्त सभी",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 248,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 8,
+      "question": "अश्विनी नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "गज",
+        "B": "अश्व",
+        "C": "मेष",
+        "D": "सिंह"
+      },
+      "correct_option": "B",
+      "correct_answer": "अश्व",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 249,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 9,
+      "question": "भरणी नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "गज",
+        "B": "मेष",
+        "C": "सर्प",
+        "D": "अश्व"
+      },
+      "correct_option": "A",
+      "correct_answer": "गज",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 250,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 10,
+      "question": "कृत्तिका नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "मेष",
+        "B": "गज",
+        "C": "सर्प",
+        "D": "श्वान"
+      },
+      "correct_option": "A",
+      "correct_answer": "मेष",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 251,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 11,
+      "question": "रोहिणी नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "सर्प",
+        "B": "गौ",
+        "C": "महिष",
+        "D": "मृग"
+      },
+      "correct_option": "A",
+      "correct_answer": "सर्प",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 252,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 12,
+      "question": "मृगशिरा नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "श्वान",
+        "B": "सर्प",
+        "C": "मार्जार",
+        "D": "अश्व"
+      },
+      "correct_option": "B",
+      "correct_answer": "सर्प",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 253,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 13,
+      "question": "आर्द्रा नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "श्वान",
+        "B": "सर्प",
+        "C": "गज",
+        "D": "वानर"
+      },
+      "correct_option": "A",
+      "correct_answer": "श्वान",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 254,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 14,
+      "question": "पुनर्वसु नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "मूषक",
+        "B": "मार्जार",
+        "C": "गौ",
+        "D": "मृग"
+      },
+      "correct_option": "B",
+      "correct_answer": "मार्जार",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 255,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 15,
+      "question": "पुष्य नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "मेष",
+        "B": "गज",
+        "C": "अश्व",
+        "D": "सिंह"
+      },
+      "correct_option": "A",
+      "correct_answer": "मेष",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 256,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 16,
+      "question": "आश्लेषा नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "श्वान",
+        "B": "मार्जार",
+        "C": "सर्प",
+        "D": "मूषक"
+      },
+      "correct_option": "B",
+      "correct_answer": "मार्जार",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 257,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 17,
+      "question": "मघा नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "मूषक",
+        "B": "महिष",
+        "C": "गौ",
+        "D": "सिंह"
+      },
+      "correct_option": "A",
+      "correct_answer": "मूषक",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 258,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 18,
+      "question": "पूर्व फाल्गुनी नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "मूषक",
+        "B": "गौ",
+        "C": "व्याघ्र",
+        "D": "मृग"
+      },
+      "correct_option": "A",
+      "correct_answer": "मूषक",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 259,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 19,
+      "question": "उत्तर फाल्गुनी नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "गौ",
+        "B": "महिष",
+        "C": "व्याघ्र",
+        "D": "वानर"
+      },
+      "correct_option": "A",
+      "correct_answer": "गौ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 260,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 20,
+      "question": "हस्त नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "व्याघ्र",
+        "B": "गौ",
+        "C": "महिष",
+        "D": "सिंह"
+      },
+      "correct_option": "C",
+      "correct_answer": "महिष",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 261,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 21,
+      "question": "चित्रा नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "मृग",
+        "B": "व्याघ्र",
+        "C": "सिंह",
+        "D": "वानर"
+      },
+      "correct_option": "B",
+      "correct_answer": "व्याघ्र",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 262,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 22,
+      "question": "स्वाति नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "महिष",
+        "B": "मृग",
+        "C": "व्याघ्र",
+        "D": "सिंह"
+      },
+      "correct_option": "A",
+      "correct_answer": "महिष",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 263,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 23,
+      "question": "विशाखा नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "व्याघ्र",
+        "B": "मृग",
+        "C": "सिंह",
+        "D": "नकुल"
+      },
+      "correct_option": "A",
+      "correct_answer": "व्याघ्र",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 264,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 24,
+      "question": "अनुराधा नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "व्याघ्र",
+        "B": "मृग",
+        "C": "सिंह",
+        "D": "गौ"
+      },
+      "correct_option": "B",
+      "correct_answer": "मृग",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 265,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 25,
+      "question": "ज्येष्ठा नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "मृग",
+        "B": "वानर",
+        "C": "सिंह",
+        "D": "महिष"
+      },
+      "correct_option": "A",
+      "correct_answer": "मृग",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 266,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 26,
+      "question": "मूल नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "श्वान",
+        "B": "सिंह",
+        "C": "वानर",
+        "D": "नकुल"
+      },
+      "correct_option": "A",
+      "correct_answer": "श्वान",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 267,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 27,
+      "question": "पूर्वाषाढ़ा नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "नकुल",
+        "B": "वानर",
+        "C": "सिंह",
+        "D": "मृग"
+      },
+      "correct_option": "B",
+      "correct_answer": "वानर",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 268,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 28,
+      "question": "उत्तराषाढ़ा नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "नकुल",
+        "B": "सिंह",
+        "C": "गौ",
+        "D": "महिष"
+      },
+      "correct_option": "A",
+      "correct_answer": "नकुल",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 269,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 29,
+      "question": "श्रवण नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "वानर",
+        "B": "सिंह",
+        "C": "नकुल",
+        "D": "गौ"
+      },
+      "correct_option": "B",
+      "correct_answer": "सिंह",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 270,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 30,
+      "question": "धनिष्ठा नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "वानर",
+        "B": "सिंह",
+        "C": "गौ",
+        "D": "अश्व"
+      },
+      "correct_option": "A",
+      "correct_answer": "वानर",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 271,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 31,
+      "question": "शतभिषा नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "गज",
+        "B": "सिंह",
+        "C": "अश्व",
+        "D": "वानर"
+      },
+      "correct_option": "C",
+      "correct_answer": "अश्व",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 272,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 32,
+      "question": "पूर्वाभाद्र नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "सिंह",
+        "B": "गौ",
+        "C": "महिष",
+        "D": "अश्व"
+      },
+      "correct_option": "A",
+      "correct_answer": "सिंह",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 273,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 33,
+      "question": "उत्तराभाद्र नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "गज",
+        "B": "गौ",
+        "C": "सिंह",
+        "D": "अश्व"
+      },
+      "correct_option": "B",
+      "correct_answer": "गौ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 274,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 34,
+      "question": "रेवती नक्षत्र की योनि क्या है?",
+      "options": {
+        "A": "गज",
+        "B": "अश्व",
+        "C": "सिंह",
+        "D": "गौ"
+      },
+      "correct_option": "A",
+      "correct_answer": "गज",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 275,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 35,
+      "question": "यदि लड़के-लड़की की योनि एक हो तो कितने अंक मिलते हैं?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "correct_option": "D",
+      "correct_answer": "4",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 276,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 36,
+      "question": "मित्र योनि होने पर कितने अंक मिलते हैं?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "correct_option": "C",
+      "correct_answer": "3",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 277,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 37,
+      "question": "सम योनि होने पर कितने अंक मिलते हैं?",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "4"
+      },
+      "correct_option": "A",
+      "correct_answer": "2",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 278,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 38,
+      "question": "सामान्य वैर होने पर कितने अंक मिलते हैं?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "correct_option": "B",
+      "correct_answer": "1",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 279,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 39,
+      "question": "शत्रु योनि होने पर कितने अंक मिलते हैं?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "4"
+      },
+      "correct_option": "A",
+      "correct_answer": "0",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 280,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 40,
+      "question": "योनिकूट का अधिकतम अंक कितना है?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_option": "C",
+      "correct_answer": "4",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 281,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 41,
+      "question": "अश्व योनि की शत्रु योनि कौन है?",
+      "options": {
+        "A": "सिंह",
+        "B": "महिष",
+        "C": "गौ",
+        "D": "मृग"
+      },
+      "correct_option": "B",
+      "correct_answer": "महिष",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 282,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 42,
+      "question": "गज योनि की शत्रु योनि कौन है?",
+      "options": {
+        "A": "सिंह",
+        "B": "व्याघ्र",
+        "C": "वानर",
+        "D": "नकुल"
+      },
+      "correct_option": "A",
+      "correct_answer": "सिंह",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 283,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 43,
+      "question": "मेष योनि की शत्रु योनि कौन है?",
+      "options": {
+        "A": "वानर",
+        "B": "सिंह",
+        "C": "महिष",
+        "D": "मृग"
+      },
+      "correct_option": "A",
+      "correct_answer": "वानर",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 284,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 44,
+      "question": "सर्प योनि की शत्रु योनि कौन है?",
+      "options": {
+        "A": "नकुल",
+        "B": "सिंह",
+        "C": "व्याघ्र",
+        "D": "गौ"
+      },
+      "correct_option": "A",
+      "correct_answer": "नकुल",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 285,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 45,
+      "question": "श्वान योनि की शत्रु योनि कौन है?",
+      "options": {
+        "A": "व्याघ्र",
+        "B": "नकुल",
+        "C": "सिंह",
+        "D": "गौ"
+      },
+      "correct_option": "B",
+      "correct_answer": "नकुल",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 286,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 46,
+      "question": "मार्जार (बिडाल) योनि की शत्रु योनि कौन है?",
+      "options": {
+        "A": "मृग",
+        "B": "वानर",
+        "C": "सिंह",
+        "D": "गौ"
+      },
+      "correct_option": "A",
+      "correct_answer": "मृग",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 287,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 47,
+      "question": "मूषक योनि की शत्रु योनि कौन है?",
+      "options": {
+        "A": "मार्जार",
+        "B": "सिंह",
+        "C": "व्याघ्र",
+        "D": "गौ"
+      },
+      "correct_option": "A",
+      "correct_answer": "मार्जार",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 288,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 48,
+      "question": "गौ योनि की शत्रु योनि कौन है?",
+      "options": {
+        "A": "व्याघ्र",
+        "B": "सिंह",
+        "C": "वानर",
+        "D": "नकुल"
+      },
+      "correct_option": "A",
+      "correct_answer": "व्याघ्र",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 289,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 49,
+      "question": "महिष योनि की शत्रु योनि कौन है?",
+      "options": {
+        "A": "अश्व",
+        "B": "सिंह",
+        "C": "व्याघ्र",
+        "D": "मृग"
+      },
+      "correct_option": "A",
+      "correct_answer": "अश्व",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 290,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 7.docx",
+      "original_q_no": 50,
+      "question": "योनि का सही अर्थ क्या माना गया है?",
+      "options": {
+        "A": "केवल यौन संबंध",
+        "B": "स्वभाव एवं मानसिक प्रवृत्ति",
+        "C": "धन",
+        "D": "संतान"
+      },
+      "correct_option": "B",
+      "correct_answer": "स्वभाव एवं मानसिक प्रवृत्ति",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 291,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 51,
+      "question": "अश्व योनि की प्रमुख मनोवृत्ति क्या मानी गई है?",
+      "options": {
+        "A": "आलस्य",
+        "B": "फुर्ती",
+        "C": "क्रोध",
+        "D": "दयालुता"
+      },
+      "correct_option": "B",
+      "correct_answer": "फुर्ती",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 292,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 52,
+      "question": "गज योनि की मनोवृत्ति क्या है?",
+      "options": {
+        "A": "लापरवाही",
+        "B": "पराक्रम",
+        "C": "चालाकी",
+        "D": "दब्बूपन"
+      },
+      "correct_option": "A",
+      "correct_answer": "लापरवाही",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 293,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 53,
+      "question": "मेष योनि की मनोवृत्ति क्या है?",
+      "options": {
+        "A": "असहिष्णुता",
+        "B": "सीधापन",
+        "C": "क्रोध",
+        "D": "आलस्य"
+      },
+      "correct_option": "B",
+      "correct_answer": "सीधापन",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 294,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 54,
+      "question": "सर्प योनि की मनोवृत्ति क्या मानी गई है?",
+      "options": {
+        "A": "सीधापन",
+        "B": "पराक्रम",
+        "C": "असहिष्णुता",
+        "D": "दयालुता"
+      },
+      "correct_option": "C",
+      "correct_answer": "असहिष्णुता",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 295,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 55,
+      "question": "श्वान योनि का स्वभाव कैसा माना गया है?",
+      "options": {
+        "A": "पिछलग्गूपन",
+        "B": "पराक्रम",
+        "C": "चालाकी",
+        "D": "उन्मुक्तता"
+      },
+      "correct_option": "A",
+      "correct_answer": "पिछलग्गूपन",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 296,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 56,
+      "question": "मार्जार (बिडाल) योनि की मनोवृत्ति क्या है?",
+      "options": {
+        "A": "दब्बूपन",
+        "B": "आक्रामकता",
+        "C": "दयालुता",
+        "D": "लापरवाही"
+      },
+      "correct_option": "B",
+      "correct_answer": "आक्रामकता",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 297,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 57,
+      "question": "मूषक योनि की मनोवृत्ति क्या है?",
+      "options": {
+        "A": "दब्बूपन",
+        "B": "चालाकी",
+        "C": "क्रोध",
+        "D": "पराक्रम"
+      },
+      "correct_option": "A",
+      "correct_answer": "दब्बूपन",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 298,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 58,
+      "question": "गौ योनि का प्रमुख गुण क्या है?",
+      "options": {
+        "A": "दयालुता",
+        "B": "क्रोध",
+        "C": "उन्मुक्तता",
+        "D": "आक्रामकता"
+      },
+      "correct_option": "A",
+      "correct_answer": "दयालुता",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 299,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 59,
+      "question": "महिष योनि की मनोवृत्ति क्या है?",
+      "options": {
+        "A": "फुर्ती",
+        "B": "आलस्य",
+        "C": "चालाकी",
+        "D": "दयालुता"
+      },
+      "correct_option": "B",
+      "correct_answer": "आलस्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 300,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 60,
+      "question": "व्याघ्र योनि का स्वभाव कैसा माना गया है?",
+      "options": {
+        "A": "दयालु",
+        "B": "आलसी",
+        "C": "क्रोधी",
+        "D": "दब्बू"
+      },
+      "correct_option": "C",
+      "correct_answer": "क्रोधी",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 301,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 61,
+      "question": "मृग योनि की मनोवृत्ति क्या है?",
+      "options": {
+        "A": "उन्मुक्तता",
+        "B": "पराक्रम",
+        "C": "आलस्य",
+        "D": "क्रोध"
+      },
+      "correct_option": "A",
+      "correct_answer": "उन्मुक्तता",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 302,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 62,
+      "question": "वानर योनि का प्रमुख गुण क्या है?",
+      "options": {
+        "A": "दयालुता",
+        "B": "चालाकी",
+        "C": "उन्मुक्तता",
+        "D": "दब्बूपन"
+      },
+      "correct_option": "C",
+      "correct_answer": "उन्मुक्तता",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 303,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 63,
+      "question": "नकुल योनि की मनोवृत्ति क्या मानी गई है?",
+      "options": {
+        "A": "पराक्रम",
+        "B": "व्यावहारिकता",
+        "C": "फुर्ती",
+        "D": "आलस्य"
+      },
+      "correct_option": "B",
+      "correct_answer": "व्यावहारिकता",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 304,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 64,
+      "question": "सिंह योनि का प्रमुख गुण क्या है?",
+      "options": {
+        "A": "पराक्रम",
+        "B": "दयालुता",
+        "C": "उन्मुक्तता",
+        "D": "लापरवाही"
+      },
+      "correct_option": "A",
+      "correct_answer": "पराक्रम",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 305,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 65,
+      "question": "जो योनियाँ एक-दूसरे के प्रति आकर्षण रखती हैं, उन्हें क्या माना जाता है?",
+      "options": {
+        "A": "शत्रु",
+        "B": "सम",
+        "C": "मित्र",
+        "D": "भक्ष्य"
+      },
+      "correct_option": "C",
+      "correct_answer": "मित्र",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 306,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 66,
+      "question": "जो पशु साथ-साथ रहते हैं और एक प्रकार का भोजन करते हैं, वे क्या कहलाते हैं?",
+      "options": {
+        "A": "शत्रु",
+        "B": "मित्र",
+        "C": "सम",
+        "D": "विरोधी"
+      },
+      "correct_option": "B",
+      "correct_answer": "मित्र",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 307,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 67,
+      "question": "जो पशु साथ रहते हैं लेकिन विशेष सम्बन्ध नहीं रखते, वे क्या कहलाते हैं?",
+      "options": {
+        "A": "सम",
+        "B": "मित्र",
+        "C": "शत्रु",
+        "D": "भक्ष्य"
+      },
+      "correct_option": "A",
+      "correct_answer": "सम",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 308,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 68,
+      "question": "जो पशु एक-दूसरे को देखकर आक्रमण कर देते हैं, वे क्या कहलाते हैं?",
+      "options": {
+        "A": "सम",
+        "B": "मित्र",
+        "C": "शत्रु",
+        "D": "सहायक"
+      },
+      "correct_option": "C",
+      "correct_answer": "शत्रु",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 309,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 69,
+      "question": "शत्रु योनि वाले विवाह को क्या माना गया है?",
+      "options": {
+        "A": "श्रेष्ठ",
+        "B": "मध्यम",
+        "C": "त्याज्य",
+        "D": "अनिवार्य"
+      },
+      "correct_option": "C",
+      "correct_answer": "त्याज्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 310,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 70,
+      "question": "शत्रु योनि को कितने अंक दिए जाते हैं?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "4"
+      },
+      "correct_option": "A",
+      "correct_answer": "0",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 311,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 71,
+      "question": "योनि मिलान में समान योनि का क्या परिणाम होता है?",
+      "options": {
+        "A": "विरोध",
+        "B": "आकर्षण",
+        "C": "दूरी",
+        "D": "उदासीनता"
+      },
+      "correct_option": "B",
+      "correct_answer": "आकर्षण",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 312,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 72,
+      "question": "कई विद्वान योनि का गलत अर्थ किस रूप में लेते हैं?",
+      "options": {
+        "A": "ग्रह",
+        "B": "राशि",
+        "C": "योनि-लिंग",
+        "D": "नाड़ी"
+      },
+      "correct_option": "C",
+      "correct_answer": "योनि-लिंग",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 313,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 73,
+      "question": "लेखक के अनुसार योनि मुख्यतः किसे दर्शाती है?",
+      "options": {
+        "A": "धन",
+        "B": "स्वभाव",
+        "C": "आयु",
+        "D": "स्वास्थ्य"
+      },
+      "correct_option": "B",
+      "correct_answer": "स्वभाव",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 314,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 74,
+      "question": "उदाहरण में वर का जन्म नक्षत्र कौन-सा था?",
+      "options": {
+        "A": "रोहिणी",
+        "B": "उत्तर फाल्गुनी",
+        "C": "मघा",
+        "D": "चित्रा"
+      },
+      "correct_option": "B",
+      "correct_answer": "उत्तर फाल्गुनी",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 315,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 75,
+      "question": "उदाहरण में कन्या का जन्म नक्षत्र कौन-सा था?",
+      "options": {
+        "A": "रोहिणी",
+        "B": "मघा",
+        "C": "हस्त",
+        "D": "स्वाति"
+      },
+      "correct_option": "A",
+      "correct_answer": "रोहिणी",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 316,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 76,
+      "question": "उत्तर फाल्गुनी की योनि क्या है?",
+      "options": {
+        "A": "महिष",
+        "B": "गौ",
+        "C": "व्याघ्र",
+        "D": "मृग"
+      },
+      "correct_option": "B",
+      "correct_answer": "गौ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 317,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 77,
+      "question": "रोहिणी की योनि क्या है?",
+      "options": {
+        "A": "गौ",
+        "B": "महिष",
+        "C": "सर्प",
+        "D": "सिंह"
+      },
+      "correct_option": "C",
+      "correct_answer": "सर्प",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 318,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 78,
+      "question": "उदाहरण में वर एवं कन्या को कितने योनि अंक प्राप्त हुए?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "4"
+      },
+      "correct_option": "B",
+      "correct_answer": "1",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 319,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 79,
+      "question": "उदाहरण के अनुसार दोनों में क्या अधिक थी?",
+      "options": {
+        "A": "समानता",
+        "B": "मित्रता",
+        "C": "व्यक्तित्व भिन्नता",
+        "D": "शत्रुता"
+      },
+      "correct_option": "C",
+      "correct_answer": "व्यक्तित्व भिन्नता",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 320,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 80,
+      "question": "आधुनिक समय में किसका महत्व अधिक माना गया है?",
+      "options": {
+        "A": "धन",
+        "B": "रूप",
+        "C": "विचारों की समानता",
+        "D": "जाति"
+      },
+      "correct_option": "C",
+      "correct_answer": "विचारों की समानता",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 321,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 81,
+      "question": "योनिकूट परिहार का प्रथम नियम क्या है?",
+      "options": {
+        "A": "नाड़ी मिलान",
+        "B": "राशीश मैत्री",
+        "C": "गण मिलान",
+        "D": "तारा मिलान"
+      },
+      "correct_option": "B",
+      "correct_answer": "राशीश मैत्री",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 322,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 82,
+      "question": "यदि वर-कन्या के राशीश मित्र हों तो क्या माना जाता है?",
+      "options": {
+        "A": "दोष बढ़ता है",
+        "B": "परिहार होता है",
+        "C": "विवाह निषिद्ध होता है",
+        "D": "कोई प्रभाव नहीं"
+      },
+      "correct_option": "B",
+      "correct_answer": "परिहार होता है",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 323,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 83,
+      "question": "योनिकूट परिहार का दूसरा नियम क्या है?",
+      "options": {
+        "A": "राशीश एक ही ग्रह हो",
+        "B": "गण समान हो",
+        "C": "वर्ण समान हो",
+        "D": "तारा समान हो"
+      },
+      "correct_option": "A",
+      "correct_answer": "राशीश एक ही ग्रह हो",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 324,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 84,
+      "question": "योनिकूट परिहार का तीसरा नियम क्या है?",
+      "options": {
+        "A": "नाड़ी समान हो",
+        "B": "नवांशेश मैत्री",
+        "C": "भकूट समान हो",
+        "D": "गण समान हो"
+      },
+      "correct_option": "B",
+      "correct_answer": "नवांशेश मैत्री",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 325,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 85,
+      "question": "योनिकूट परिहार का चौथा नियम क्या है?",
+      "options": {
+        "A": "राशीश मैत्री",
+        "B": "नवांशेश एक ही ग्रह हो",
+        "C": "वर्ण समान हो",
+        "D": "नाड़ी समान हो"
+      },
+      "correct_option": "B",
+      "correct_answer": "नवांशेश एक ही ग्रह हो",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 326,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 86,
+      "question": "योनिकूट परिहार का पाँचवाँ नियम क्या है?",
+      "options": {
+        "A": "सद्भकूट",
+        "B": "वर्ण",
+        "C": "गण",
+        "D": "तारा"
+      },
+      "correct_option": "A",
+      "correct_answer": "सद्भकूट",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 327,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 87,
+      "question": "योनिकूट परिहार का छठा नियम क्या है?",
+      "options": {
+        "A": "नाड़ी शुद्धि",
+        "B": "वश्य गुण एक या दो होना",
+        "C": "गण मिलान",
+        "D": "वर्ण समानता"
+      },
+      "correct_option": "B",
+      "correct_answer": "वश्य गुण एक या दो होना",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 328,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 88,
+      "question": "योनि मिलान मुख्यतः किससे संबंधित है?",
+      "options": {
+        "A": "मानसिक सामंजस्य",
+        "B": "आयु",
+        "C": "धन",
+        "D": "संतान"
+      },
+      "correct_option": "A",
+      "correct_answer": "मानसिक सामंजस्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 329,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 89,
+      "question": "साझेदारी के विचार में योनि का उपयोग क्यों किया जाता है?",
+      "options": {
+        "A": "धन देखने हेतु",
+        "B": "स्वभाव एवं व्यवहार जानने हेतु",
+        "C": "आयु जानने हेतु",
+        "D": "रोग जानने हेतु"
+      },
+      "correct_option": "B",
+      "correct_answer": "स्वभाव एवं व्यवहार जानने हेतु",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 330,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 90,
+      "question": "मालिक-नौकर संबंध में योनि किसका संकेत देती है?",
+      "options": {
+        "A": "वेतन",
+        "B": "व्यक्तित्व और व्यवहार",
+        "C": "पद",
+        "D": "शिक्षा"
+      },
+      "correct_option": "B",
+      "correct_answer": "व्यक्तित्व और व्यवहार",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 331,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 91,
+      "question": "योनि मिलान में अधिकतम अंक कितने हैं?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "8"
+      },
+      "correct_option": "C",
+      "correct_answer": "4",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 332,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 92,
+      "question": "मित्र योनि को कितने अंक प्राप्त होते हैं?",
+      "options": {
+        "A": "4",
+        "B": "3",
+        "C": "2",
+        "D": "1"
+      },
+      "correct_option": "B",
+      "correct_answer": "3",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 333,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 93,
+      "question": "सम योनि को कितने अंक प्राप्त होते हैं?",
+      "options": {
+        "A": "4",
+        "B": "3",
+        "C": "2",
+        "D": "1"
+      },
+      "correct_option": "C",
+      "correct_answer": "2",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 334,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 94,
+      "question": "सामान्य वैर होने पर कितने अंक प्राप्त होते हैं?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "correct_option": "B",
+      "correct_answer": "1",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 335,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 95,
+      "question": "गौ योनि की शत्रु योनि कौन-सी है?",
+      "options": {
+        "A": "सिंह",
+        "B": "व्याघ्र",
+        "C": "महिष",
+        "D": "मृग"
+      },
+      "correct_option": "B",
+      "correct_answer": "व्याघ्र",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 336,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 96,
+      "question": "व्याघ्र योनि की शत्रु योनि कौन-सी है?",
+      "options": {
+        "A": "गौ",
+        "B": "महिष",
+        "C": "सिंह",
+        "D": "मृग"
+      },
+      "correct_option": "A",
+      "correct_answer": "गौ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 337,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 97,
+      "question": "मृग योनि की शत्रु योनि कौन-सी है?",
+      "options": {
+        "A": "व्याघ्र",
+        "B": "श्वान",
+        "C": "सिंह",
+        "D": "गौ"
+      },
+      "correct_option": "B",
+      "correct_answer": "श्वान",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 338,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 98,
+      "question": "वानर योनि की शत्रु योनि कौन-सी है?",
+      "options": {
+        "A": "सिंह",
+        "B": "मेष",
+        "C": "गौ",
+        "D": "महिष"
+      },
+      "correct_option": "B",
+      "correct_answer": "मेष",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 339,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 99,
+      "question": "नकुल योनि की शत्रु योनि कौन-सी है?",
+      "options": {
+        "A": "श्वान",
+        "B": "सर्प",
+        "C": "व्याघ्र",
+        "D": "गौ"
+      },
+      "correct_option": "B",
+      "correct_answer": "सर्प",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 340,
+      "chapter": "अध्याय–16 : योनिकूट विचार",
+      "source_file": "Questionaire 8.docx",
+      "original_q_no": 100,
+      "question": "सिंह योनि की शत्रु योनि कौन-सी है?",
+      "options": {
+        "A": "अश्व",
+        "B": "गज",
+        "C": "व्याघ्र",
+        "D": "मृग"
+      },
+      "correct_option": "B",
+      "correct_answer": "गज",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 341,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 101,
+      "question": "राशीश ग्रह मैत्री का संबंध मुख्यतः किससे है?",
+      "options": {
+        "A": "शरीर",
+        "B": "मनोवृत्ति/स्वभाव",
+        "C": "धन",
+        "D": "आयु"
+      },
+      "correct_option": "B",
+      "correct_answer": "मनोवृत्ति/स्वभाव",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 342,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 102,
+      "question": "मन का प्रतिनिधि ग्रह कौन है?",
+      "options": {
+        "A": "सूर्य",
+        "B": "मंगल",
+        "C": "चंद्रमा",
+        "D": "बुध"
+      },
+      "correct_option": "C",
+      "correct_answer": "चंद्रमा",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 343,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 103,
+      "question": "जन्म कुंडली में चंद्रमा किसका प्रतिनिधित्व करता है?",
+      "options": {
+        "A": "आत्मा",
+        "B": "मन",
+        "C": "धन",
+        "D": "कर्म"
+      },
+      "correct_option": "B",
+      "correct_answer": "मन",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 344,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 104,
+      "question": "चंद्रमा जिस राशि में होता है, वह क्या दर्शाता है?",
+      "options": {
+        "A": "भाग्य",
+        "B": "जातक का स्वभाव",
+        "C": "मृत्यु",
+        "D": "रोग"
+      },
+      "correct_option": "B",
+      "correct_answer": "जातक का स्वभाव",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 345,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 105,
+      "question": "राशियां मुख्यतः कितने प्रकार की होती हैं?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_option": "C",
+      "correct_answer": "4",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 346,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 106,
+      "question": "सम राशियों का स्वभाव कैसा होता है?",
+      "options": {
+        "A": "क्रूर",
+        "B": "सौम्य",
+        "C": "उग्र",
+        "D": "अस्थिर"
+      },
+      "correct_option": "B",
+      "correct_answer": "सौम्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 347,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 107,
+      "question": "विषम राशियों का स्वभाव कैसा होता है?",
+      "options": {
+        "A": "सौम्य",
+        "B": "क्रूर",
+        "C": "स्थिर",
+        "D": "शांत"
+      },
+      "correct_option": "B",
+      "correct_answer": "क्रूर",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 348,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 108,
+      "question": "मेष राशि का स्वामी कौन है?",
+      "options": {
+        "A": "बुध",
+        "B": "मंगल",
+        "C": "गुरु",
+        "D": "शुक्र"
+      },
+      "correct_option": "B",
+      "correct_answer": "मंगल",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 349,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 109,
+      "question": "मेष राशि को कैसा माना गया है?",
+      "options": {
+        "A": "सौम्य",
+        "B": "क्रूर व साहसी",
+        "C": "शांत",
+        "D": "आलसी"
+      },
+      "correct_option": "B",
+      "correct_answer": "क्रूर व साहसी",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 350,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 110,
+      "question": "ग्रह मैत्री का उपयोग मुख्यतः किसमें होता है?",
+      "options": {
+        "A": "व्यापार",
+        "B": "विवाह मिलान",
+        "C": "यात्रा",
+        "D": "रोग"
+      },
+      "correct_option": "B",
+      "correct_answer": "विवाह मिलान",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 351,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 111,
+      "question": "ग्रह मैत्री मिलान का महत्व क्यों है?",
+      "options": {
+        "A": "धन के लिए",
+        "B": "स्वभाव सामंजस्य के लिए",
+        "C": "आयु के लिए",
+        "D": "भवन के लिए"
+      },
+      "correct_option": "B",
+      "correct_answer": "स्वभाव सामंजस्य के लिए",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 352,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 112,
+      "question": "यदि राशियों के स्वामी मित्र हों तो विवाह कैसा माना जाता है?",
+      "options": {
+        "A": "अशुभ",
+        "B": "शुभ",
+        "C": "असफल",
+        "D": "निषिद्ध"
+      },
+      "correct_option": "B",
+      "correct_answer": "शुभ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 353,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 113,
+      "question": "यदि राशीश शत्रु हों तो परिणाम क्या होता है?",
+      "options": {
+        "A": "सुख",
+        "B": "झगड़ा",
+        "C": "धन वृद्धि",
+        "D": "आयु वृद्धि"
+      },
+      "correct_option": "B",
+      "correct_answer": "झगड़ा",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 354,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 114,
+      "question": "ग्रह मैत्री में अधिकतम अंक कितने हैं?",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "8"
+      },
+      "correct_option": "C",
+      "correct_answer": "5",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 355,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 115,
+      "question": "परस्पर मित्र होने पर अंक कितने मिलते हैं?",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "0"
+      },
+      "correct_option": "C",
+      "correct_answer": "5",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 356,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 116,
+      "question": "परस्पर शत्रु होने पर अंक कितने मिलते हैं?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "5"
+      },
+      "correct_option": "A",
+      "correct_answer": "0",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 357,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 117,
+      "question": "परस्पर सम होने पर अंक कितने मिलते हैं?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "5"
+      },
+      "correct_option": "C",
+      "correct_answer": "3",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 358,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 118,
+      "question": "एक मित्र दूसरा शत्रु होने पर अंक कितने मिलते हैं?",
+      "options": {
+        "A": "5",
+        "B": "4",
+        "C": "2",
+        "D": "0"
+      },
+      "correct_option": "C",
+      "correct_answer": "2",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 359,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 119,
+      "question": "एक सम दूसरा मित्र होने पर अंक कितने मिलते हैं?",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "0"
+      },
+      "correct_option": "B",
+      "correct_answer": "4",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 360,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 120,
+      "question": "एक सम दूसरा शत्रु होने पर अंक कितने मिलते हैं?",
+      "options": {
+        "A": "5",
+        "B": "3",
+        "C": "0.5",
+        "D": "2"
+      },
+      "correct_option": "C",
+      "correct_answer": "0.5",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 361,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 121,
+      "question": "दोनों का एकाधिपति होने पर अंक कितने मिलते हैं?",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "0"
+      },
+      "correct_option": "C",
+      "correct_answer": "5",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 362,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 122,
+      "question": "सूर्य का सामान्य संबंध चंद्रमा से कैसा माना गया है?",
+      "options": {
+        "A": "मित्र",
+        "B": "शत्रु",
+        "C": "सम",
+        "D": "उच्च"
+      },
+      "correct_option": "C",
+      "correct_answer": "सम",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 363,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 123,
+      "question": "शुक्र और मंगल का संबंध सामान्यतः कैसा है?",
+      "options": {
+        "A": "मित्र",
+        "B": "शत्रु",
+        "C": "सम",
+        "D": "एकाधिपति"
+      },
+      "correct_option": "A",
+      "correct_answer": "मित्र",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 364,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 124,
+      "question": "बुध के सभी ग्रहों के साथ संबंध कैसा माना गया है (एक को छोड़कर)?",
+      "options": {
+        "A": "शत्रु",
+        "B": "मित्र",
+        "C": "सम",
+        "D": "उच्च"
+      },
+      "correct_option": "B",
+      "correct_answer": "मित्र",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 365,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 125,
+      "question": "बुध का शत्रु कौन माना गया है?",
+      "options": {
+        "A": "सूर्य",
+        "B": "चंद्रमा",
+        "C": "मंगल",
+        "D": "शुक्र"
+      },
+      "correct_option": "B",
+      "correct_answer": "चंद्रमा",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 366,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 126,
+      "question": "शनि का गुरु के साथ संबंध कैसा माना गया है?",
+      "options": {
+        "A": "शत्रु",
+        "B": "मित्र",
+        "C": "सम",
+        "D": "उच्च"
+      },
+      "correct_option": "B",
+      "correct_answer": "मित्र",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 367,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 127,
+      "question": "सूर्य और मंगल शनि के लिए कैसे माने गए हैं?",
+      "options": {
+        "A": "मित्र",
+        "B": "शत्रु",
+        "C": "सम",
+        "D": "उच्च"
+      },
+      "correct_option": "C",
+      "correct_answer": "सम",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 368,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 128,
+      "question": "यदि दोनों राशीश एक ही हों तो अंक कितने मिलते हैं?",
+      "options": {
+        "A": "0",
+        "B": "3",
+        "C": "5",
+        "D": "1"
+      },
+      "correct_option": "C",
+      "correct_answer": "5",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 369,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 129,
+      "question": "ग्रह मैत्री का मुख्य उद्देश्य क्या है?",
+      "options": {
+        "A": "धन",
+        "B": "स्वभाव मिलान",
+        "C": "रोग",
+        "D": "भवन"
+      },
+      "correct_option": "B",
+      "correct_answer": "स्वभाव मिलान",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 370,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 130,
+      "question": "उदाहरण में लड़के का राशीश क्या था?",
+      "options": {
+        "A": "मंगल",
+        "B": "सूर्य",
+        "C": "शुक्र",
+        "D": "बुध"
+      },
+      "correct_option": "B",
+      "correct_answer": "सूर्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 371,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 131,
+      "question": "उदाहरण में लड़की का राशीश क्या था?",
+      "options": {
+        "A": "शुक्र",
+        "B": "मंगल",
+        "C": "गुरु",
+        "D": "शनि"
+      },
+      "correct_option": "A",
+      "correct_answer": "शुक्र",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 372,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 132,
+      "question": "उदाहरण में दोनों राशीशों का संबंध कैसा था?",
+      "options": {
+        "A": "मित्र",
+        "B": "सम",
+        "C": "शत्रु",
+        "D": "उच्च"
+      },
+      "correct_option": "C",
+      "correct_answer": "शत्रु",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 373,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 133,
+      "question": "उदाहरण में ग्रह मैत्री अंक कितना था?",
+      "options": {
+        "A": "5",
+        "B": "4",
+        "C": "2",
+        "D": "0"
+      },
+      "correct_option": "D",
+      "correct_answer": "0",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 374,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 134,
+      "question": "ग्रह मैत्री का महत्व किससे बढ़ता है?",
+      "options": {
+        "A": "आधुनिक शिक्षा",
+        "B": "स्वतंत्र व्यवहार",
+        "C": "धन",
+        "D": "जाति"
+      },
+      "correct_option": "B",
+      "correct_answer": "स्वतंत्र व्यवहार",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 375,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 135,
+      "question": "आज के समय में विवाह में सबसे महत्वपूर्ण क्या माना गया है?",
+      "options": {
+        "A": "धन",
+        "B": "स्वभाव सामंजस्य",
+        "C": "आयु",
+        "D": "भवन"
+      },
+      "correct_option": "B",
+      "correct_answer": "स्वभाव सामंजस्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 376,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 136,
+      "question": "यदि ग्रह मैत्री नहीं हो तो क्या परिणाम होता है?",
+      "options": {
+        "A": "सुख",
+        "B": "शांति",
+        "C": "झगड़ा व मतभेद",
+        "D": "सफलता"
+      },
+      "correct_option": "C",
+      "correct_answer": "झगड़ा व मतभेद",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 377,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 137,
+      "question": "नवांशेश मिलान का ग्रह मैत्री में क्या महत्व है?",
+      "options": {
+        "A": "कोई नहीं",
+        "B": "परिहार",
+        "C": "धन वृद्धि",
+        "D": "रोग"
+      },
+      "correct_option": "B",
+      "correct_answer": "परिहार",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 378,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 138,
+      "question": "गर्ग संहिता के अनुसार सूर्य का उच्च राशि स्वामी कौन है?",
+      "options": {
+        "A": "शुक्र",
+        "B": "मंगल",
+        "C": "गुरु",
+        "D": "शनि"
+      },
+      "correct_option": "B",
+      "correct_answer": "मंगल",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 379,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 139,
+      "question": "सूर्य की दूसरी मित्र राशि कौन-सी मानी गई है?",
+      "options": {
+        "A": "वृश्चिक",
+        "B": "मीन",
+        "C": "कर्क",
+        "D": "कन्या"
+      },
+      "correct_option": "B",
+      "correct_answer": "मीन",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 380,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 140,
+      "question": "चंद्रमा उच्च किस राशि में होता है?",
+      "options": {
+        "A": "मेष",
+        "B": "वृषभ",
+        "C": "सिंह",
+        "D": "कन्या"
+      },
+      "correct_option": "B",
+      "correct_answer": "वृषभ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 381,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 141,
+      "question": "वृषभ राशि का स्वामी कौन है?",
+      "options": {
+        "A": "मंगल",
+        "B": "शुक्र",
+        "C": "बुध",
+        "D": "गुरु"
+      },
+      "correct_option": "B",
+      "correct_answer": "शुक्र",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 382,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 142,
+      "question": "शुक्र की दूसरी मित्र राशि कौन-सी मानी गई है?",
+      "options": {
+        "A": "सिंह",
+        "B": "तुला",
+        "C": "कर्क",
+        "D": "मकर"
+      },
+      "correct_option": "B",
+      "correct_answer": "तुला",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 383,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 143,
+      "question": "शुक्र उच्च किस राशि में होता है?",
+      "options": {
+        "A": "मेष",
+        "B": "मीन",
+        "C": "कर्क",
+        "D": "सिंह"
+      },
+      "correct_option": "B",
+      "correct_answer": "मीन",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 384,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 144,
+      "question": "गुरु उच्च किस राशि में होता है?",
+      "options": {
+        "A": "कर्क",
+        "B": "मीन",
+        "C": "मकर",
+        "D": "तुला"
+      },
+      "correct_option": "A",
+      "correct_answer": "कर्क",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 385,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 145,
+      "question": "गुरु की दूसरी मित्र राशि कौन-सी मानी गई है?",
+      "options": {
+        "A": "मीन",
+        "B": "धनु",
+        "C": "कर्क",
+        "D": "वृश्चिक"
+      },
+      "correct_option": "B",
+      "correct_answer": "धनु",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 386,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 146,
+      "question": "राशीश मैत्री में दोष का परिहार किससे होता है?",
+      "options": {
+        "A": "नाड़ी",
+        "B": "नवांशेश मैत्री",
+        "C": "तारा",
+        "D": "योनि"
+      },
+      "correct_option": "B",
+      "correct_answer": "नवांशेश मैत्री",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 387,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 147,
+      "question": "यदि नवांशेश एक ही ग्रह हो तो क्या होता है?",
+      "options": {
+        "A": "दोष बढ़ता है",
+        "B": "परिहार होता है",
+        "C": "विवाह रुकता है",
+        "D": "कोई प्रभाव नहीं"
+      },
+      "correct_option": "B",
+      "correct_answer": "परिहार होता है",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 388,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 148,
+      "question": "यदि दोनों राशियाँ भिन्न हों पर नक्षत्र एक हो तो क्या होता है?",
+      "options": {
+        "A": "दोष समाप्त होता है",
+        "B": "दोष बढ़ता है",
+        "C": "विवाह निषिद्ध होता है",
+        "D": "कोई संबंध नहीं"
+      },
+      "correct_option": "A",
+      "correct_answer": "दोष समाप्त होता है",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 389,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 149,
+      "question": "सद्भकूट होने पर क्या होता है?",
+      "options": {
+        "A": "दोष समाप्त",
+        "B": "दोष बढ़ता है",
+        "C": "कोई प्रभाव नहीं",
+        "D": "आयु घटती है"
+      },
+      "correct_option": "A",
+      "correct_answer": "दोष समाप्त",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 390,
+      "chapter": "अध्याय–17 : राशीश ग्रह मैत्री विचार",
+      "source_file": "Questionaire 9.docx",
+      "original_q_no": 150,
+      "question": "ग्रह मैत्री का मुख्य निष्कर्ष क्या है?",
+      "options": {
+        "A": "केवल धन",
+        "B": "केवल भाग्य",
+        "C": "स्वभाव एवं संबंध सामंजस्य",
+        "D": "केवल आयु"
+      },
+      "correct_option": "C",
+      "correct_answer": "स्वभाव एवं संबंध सामंजस्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 391,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 1,
+      "question": "नाड़ी कूट किस पर आधारित है?",
+      "options": {
+        "A": "ग्रह",
+        "B": "नक्षत्र",
+        "C": "लग्न",
+        "D": "दशा"
+      },
+      "correct_option": "B",
+      "correct_answer": "नक्षत्र",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 392,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 2,
+      "question": "कुल नाड़ियाँ कितनी हैं?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_option": "B",
+      "correct_answer": "3",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 393,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 3,
+      "question": "नाड़ी के प्रकार हैं?",
+      "options": {
+        "A": "आदि, मध्य, अन्त",
+        "B": "वायु, जल, अग्नि",
+        "C": "देव, राक्षस",
+        "D": "चर, स्थिर"
+      },
+      "correct_option": "A",
+      "correct_answer": "आदि, मध्य, अन्त",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 394,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 4,
+      "question": "आदि नाड़ी में कौन नक्षत्र आते हैं?",
+      "options": {
+        "A": "अश्विनी, आर्द्रा",
+        "B": "मघा",
+        "C": "हस्त",
+        "D": "रेवती"
+      },
+      "correct_option": "A",
+      "correct_answer": "अश्विनी, आर्द्रा",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 395,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 5,
+      "question": "मध्य नाड़ी में कौन है?",
+      "options": {
+        "A": "भरणी, मृगशिरा",
+        "B": "अश्विनी",
+        "C": "श्रवण",
+        "D": "धनिष्ठा"
+      },
+      "correct_option": "A",
+      "correct_answer": "भरणी, मृगशिरा",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 396,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 6,
+      "question": "अन्त नाड़ी में कौन है?",
+      "options": {
+        "A": "कृतिका, रोहिणी",
+        "B": "अश्विनी",
+        "C": "पुनर्वसु",
+        "D": "स्वाति"
+      },
+      "correct_option": "A",
+      "correct_answer": "कृतिका, रोहिणी",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 397,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 7,
+      "question": "नाड़ी कूट का अधिकतम अंक?",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8"
+      },
+      "correct_option": "D",
+      "correct_answer": "8",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 398,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 8,
+      "question": "समान नाड़ी होने पर अंक?",
+      "options": {
+        "A": "8",
+        "B": "0",
+        "C": "5",
+        "D": "6"
+      },
+      "correct_option": "B",
+      "correct_answer": "0",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 399,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 9,
+      "question": "भिन्न नाड़ी होने पर अंक?",
+      "options": {
+        "A": "0",
+        "B": "4",
+        "C": "8",
+        "D": "2"
+      },
+      "correct_option": "C",
+      "correct_answer": "8",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 400,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 10,
+      "question": "नाड़ी दोष किससे संबंधित है?",
+      "options": {
+        "A": "धन",
+        "B": "स्वास्थ्य",
+        "C": "विवाह",
+        "D": "आयु"
+      },
+      "correct_option": "B",
+      "correct_answer": "स्वास्थ्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 401,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 11,
+      "question": "नाड़ी दोष अधिकतम अंक?",
+      "options": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "5"
+      },
+      "correct_option": "C",
+      "correct_answer": "8",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 402,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 12,
+      "question": "आदि नाड़ी का स्वभाव?",
+      "options": {
+        "A": "पित्त",
+        "B": "वात",
+        "C": "कफ",
+        "D": "अग्नि"
+      },
+      "correct_option": "B",
+      "correct_answer": "वात",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 403,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 13,
+      "question": "नाड़ी का मुख्य प्रभाव?",
+      "options": {
+        "A": "धन",
+        "B": "शरीर व मन",
+        "C": "भवन",
+        "D": "शिक्षा"
+      },
+      "correct_option": "B",
+      "correct_answer": "शरीर व मन",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 404,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 14,
+      "question": "नाड़ी दोष का प्रभाव किस पर?",
+      "options": {
+        "A": "व्यापार",
+        "B": "स्वास्थ्य",
+        "C": "राजनीति",
+        "D": "यात्रा"
+      },
+      "correct_option": "B",
+      "correct_answer": "स्वास्थ्य",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 405,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 15,
+      "question": "समान नाड़ी में विवाह?",
+      "options": {
+        "A": "शुभ",
+        "B": "अशुभ",
+        "C": "मध्यम",
+        "D": "निष्फल"
+      },
+      "correct_option": "A",
+      "correct_answer": "शुभ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 406,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 16,
+      "question": "भिन्न नाड़ी का परिणाम?",
+      "options": {
+        "A": "शुभ",
+        "B": "अशुभ",
+        "C": "मृत्यु",
+        "D": "रोग"
+      },
+      "correct_option": "B",
+      "correct_answer": "अशुभ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 407,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 17,
+      "question": "नाड़ी दोष किस दोष से बड़ा है?",
+      "options": {
+        "A": "भकूट",
+        "B": "गण",
+        "C": "योनि",
+        "D": "कोई नहीं"
+      },
+      "correct_option": "A",
+      "correct_answer": "भकूट",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 408,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 18,
+      "question": "नाड़ी कूट कितने अंकों का है?",
+      "options": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "9"
+      },
+      "correct_option": "C",
+      "correct_answer": "8",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 409,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 19,
+      "question": "नाड़ी का आधार?",
+      "options": {
+        "A": "राशि",
+        "B": "नक्षत्र",
+        "C": "लग्न",
+        "D": "ग्रह"
+      },
+      "correct_option": "B",
+      "correct_answer": "नक्षत्र",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 410,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 20,
+      "question": "आदि नाड़ी में कितने नक्षत्र?",
+      "options": {
+        "A": "9",
+        "B": "8",
+        "C": "10",
+        "D": "7"
+      },
+      "correct_option": "A",
+      "correct_answer": "9",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 411,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 21,
+      "question": "मध्य नाड़ी में कितने नक्षत्र?",
+      "options": {
+        "A": "9",
+        "B": "10",
+        "C": "8",
+        "D": "7"
+      },
+      "correct_option": "A",
+      "correct_answer": "9",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 412,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 22,
+      "question": "अन्त नाड़ी में कितने नक्षत्र?",
+      "options": {
+        "A": "9",
+        "B": "10",
+        "C": "8",
+        "D": "6"
+      },
+      "correct_option": "A",
+      "correct_answer": "9",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 413,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 23,
+      "question": "नाड़ी दोष का मुख्य कारण?",
+      "options": {
+        "A": "धन",
+        "B": "शारीरिक असमानता",
+        "C": "ग्रह",
+        "D": "योग"
+      },
+      "correct_option": "B",
+      "correct_answer": "शारीरिक असमानता",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 414,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 24,
+      "question": "समान नाड़ी होने पर समस्या?",
+      "options": {
+        "A": "धन",
+        "B": "स्वास्थ्य समस्या",
+        "C": "विवाह",
+        "D": "योग"
+      },
+      "correct_option": "B",
+      "correct_answer": "स्वास्थ्य समस्या",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 415,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 25,
+      "question": "नाड़ी दोष का परिहार है?",
+      "options": {
+        "A": "नहीं",
+        "B": "हाँ",
+        "C": "कभी नहीं",
+        "D": "अनिश्चित"
+      },
+      "correct_option": "B",
+      "correct_answer": "हाँ",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 416,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 26,
+      "question": "नाड़ी दोष किसमें सबसे महत्वपूर्ण है?",
+      "options": {
+        "A": "धन",
+        "B": "विवाह",
+        "C": "शिक्षा",
+        "D": "नौकरी"
+      },
+      "correct_option": "B",
+      "correct_answer": "विवाह",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 417,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 27,
+      "question": "आदि नाड़ी का दूसरा नाम?",
+      "options": {
+        "A": "वात",
+        "B": "पित्त",
+        "C": "कफ",
+        "D": "अग्नि"
+      },
+      "correct_option": "A",
+      "correct_answer": "वात",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 418,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 28,
+      "question": "नाड़ी कूट का उपयोग?",
+      "options": {
+        "A": "व्यापार",
+        "B": "विवाह मिलान",
+        "C": "युद्ध",
+        "D": "यात्रा"
+      },
+      "correct_option": "B",
+      "correct_answer": "विवाह मिलान",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 419,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 29,
+      "question": "नाड़ी दोष का प्रभाव?",
+      "options": {
+        "A": "मानसिक रोग",
+        "B": "धन लाभ",
+        "C": "पद",
+        "D": "सुख"
+      },
+      "correct_option": "A",
+      "correct_answer": "मानसिक रोग",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 420,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 30,
+      "question": "नाड़ी कूट का उद्देश्य?",
+      "options": {
+        "A": "स्वास्थ्य",
+        "B": "विवाह संगति",
+        "C": "धन",
+        "D": "आयु"
+      },
+      "correct_option": "B",
+      "correct_answer": "विवाह संगति",
+      "answer_source": "explicit"
+    },
+    {
+      "id": 421,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 51,
+      "question": "नाड़ी कितने प्रकार की होती है?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_option": "B",
+      "correct_answer": "3",
+      "answer_source": "inferred"
+    },
+    {
+      "id": 422,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 52,
+      "question": "मध्य नाड़ी का स्वभाव?",
+      "options": {
+        "A": "वात",
+        "B": "पित्त",
+        "C": "कफ",
+        "D": "जल"
+      },
+      "correct_option": "B",
+      "correct_answer": "पित्त",
+      "answer_source": "inferred"
+    },
+    {
+      "id": 423,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 53,
+      "question": "अन्त नाड़ी का स्वभाव?",
+      "options": {
+        "A": "कफ",
+        "B": "वात",
+        "C": "अग्नि",
+        "D": "वायु"
+      },
+      "correct_option": "A",
+      "correct_answer": "कफ",
+      "answer_source": "inferred"
+    },
+    {
+      "id": 424,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 54,
+      "question": "आदि नाड़ी दर्शाती है?",
+      "options": {
+        "A": "स्वास्थ्य",
+        "B": "क्रोध",
+        "C": "धन",
+        "D": "सुख"
+      },
+      "correct_option": "A",
+      "correct_answer": "स्वास्थ्य",
+      "answer_source": "inferred"
+    },
+    {
+      "id": 425,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 55,
+      "question": "नाड़ी दोष अधिक होने पर?",
+      "options": {
+        "A": "विवाह निषेध",
+        "B": "धन लाभ",
+        "C": "यात्रा",
+        "D": "पद"
+      },
+      "correct_option": "A",
+      "correct_answer": "विवाह निषेध",
+      "answer_source": "inferred"
+    },
+    {
+      "id": 426,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 56,
+      "question": "नाड़ी मिलान में सबसे बड़ा दोष?",
+      "options": {
+        "A": "समान नाड़ी",
+        "B": "भिन्न",
+        "C": "मिश्र",
+        "D": "कोई नहीं"
+      },
+      "correct_option": "A",
+      "correct_answer": "समान नाड़ी",
+      "answer_source": "inferred"
+    },
+    {
+      "id": 427,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 57,
+      "question": "नाड़ी किससे संबंधित है?",
+      "options": {
+        "A": "शरीर",
+        "B": "आत्मा",
+        "C": "धन",
+        "D": "ग्रह"
+      },
+      "correct_option": "A",
+      "correct_answer": "शरीर",
+      "answer_source": "inferred"
+    },
+    {
+      "id": 428,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 58,
+      "question": "नाड़ी दोष का उपाय?",
+      "options": {
+        "A": "पूजा",
+        "B": "मंत्र",
+        "C": "दान",
+        "D": "सभी"
+      },
+      "correct_option": "D",
+      "correct_answer": "सभी",
+      "answer_source": "inferred"
+    },
+    {
+      "id": 429,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 59,
+      "question": "नाड़ी कूट का मुख्य सिद्धांत?",
+      "options": {
+        "A": "समानता",
+        "B": "भिन्नता",
+        "C": "दूरी",
+        "D": "योग"
+      },
+      "correct_option": "B",
+      "correct_answer": "भिन्नता",
+      "answer_source": "inferred"
+    },
+    {
+      "id": 430,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 60,
+      "question": "नाड़ी दोष में क्या प्रभावित होता है?",
+      "options": {
+        "A": "स्वास्थ्य",
+        "B": "संपत्ति",
+        "C": "राजनीति",
+        "D": "पद"
+      },
+      "correct_option": "A",
+      "correct_answer": "स्वास्थ्य",
+      "answer_source": "inferred"
+    },
+    {
+      "id": 431,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 101,
+      "question": "नाड़ी कूट का महत्व?",
+      "options": {
+        "A": "कम",
+        "B": "अधिक",
+        "C": "नहीं",
+        "D": "मध्यम"
+      },
+      "correct_option": "B",
+      "correct_answer": "अधिक",
+      "answer_source": "inferred"
+    },
+    {
+      "id": 432,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 102,
+      "question": "नाड़ी मिलान में श्रेष्ठ स्थिति?",
+      "options": {
+        "A": "भिन्न नाड़ी",
+        "B": "समान नाड़ी",
+        "C": "मिश्र",
+        "D": "कोई नहीं"
+      },
+      "correct_option": "A",
+      "correct_answer": "भिन्न नाड़ी",
+      "answer_source": "inferred"
+    },
+    {
+      "id": 433,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 103,
+      "question": "नाड़ी दोष किससे जुड़ा है?",
+      "options": {
+        "A": "रोग",
+        "B": "धन",
+        "C": "पद",
+        "D": "भाग्य"
+      },
+      "correct_option": "A",
+      "correct_answer": "रोग",
+      "answer_source": "inferred"
+    },
+    {
+      "id": 434,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 104,
+      "question": "नाड़ी दोष का प्रभाव?",
+      "options": {
+        "A": "स्वास्थ्य खराब",
+        "B": "धन",
+        "C": "सुख",
+        "D": "सफलता"
+      },
+      "correct_option": "A",
+      "correct_answer": "स्वास्थ्य खराब",
+      "answer_source": "inferred"
+    },
+    {
+      "id": 435,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 105,
+      "question": "नाड़ी मिलान आवश्यक क्यों?",
+      "options": {
+        "A": "धन",
+        "B": "स्वास्थ्य",
+        "C": "शिक्षा",
+        "D": "यात्रा"
+      },
+      "correct_option": "B",
+      "correct_answer": "स्वास्थ्य",
+      "answer_source": "inferred"
+    },
+    {
+      "id": 436,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 151,
+      "question": "नाड़ी दोष विवाह में क्या करता है?",
+      "options": {
+        "A": "सुधार",
+        "B": "बाधा",
+        "C": "धन",
+        "D": "सुख"
+      },
+      "correct_option": "B",
+      "correct_answer": "बाधा",
+      "answer_source": "inferred"
+    },
+    {
+      "id": 437,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 152,
+      "question": "नाड़ी कूट का अंक अधिकतम?",
+      "options": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "9"
+      },
+      "correct_option": "C",
+      "correct_answer": "8",
+      "answer_source": "inferred"
+    },
+    {
+      "id": 438,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 153,
+      "question": "समान नाड़ी का परिणाम?",
+      "options": {
+        "A": "अशुभ",
+        "B": "शुभ",
+        "C": "मध्यम",
+        "D": "निष्फल"
+      },
+      "correct_option": "A",
+      "correct_answer": "अशुभ",
+      "answer_source": "inferred"
+    },
+    {
+      "id": 439,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 154,
+      "question": "नाड़ी दोष किससे संबंधित है?",
+      "options": {
+        "A": "शरीर",
+        "B": "मन",
+        "C": "दोनों",
+        "D": "आत्मा"
+      },
+      "correct_option": "C",
+      "correct_answer": "दोनों",
+      "answer_source": "inferred"
+    },
+    {
+      "id": 440,
+      "chapter": "अध्याय–20 : नाड़ी कूट",
+      "source_file": "Questionaire 3.docx",
+      "original_q_no": 155,
+      "question": "नाड़ी कूट का उपयोग किसमें?",
+      "options": {
+        "A": "विवाह",
+        "B": "व्यापार",
+        "C": "राजनीति",
+        "D": "शिक्षा"
+      },
+      "correct_option": "A",
+      "correct_answer": "विवाह",
+      "answer_source": "inferred"
+    }
+  ]
+}
