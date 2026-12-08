@@ -1,583 +1,1349 @@
-<!-- ... existing code ... -->
-        <button id="nav-manage-btn" onclick="app.openManageView()" class="px-3.5 py-2 rounded-xl text-sm font-semibold transition flex items-center gap-1.5 bg-white/10 hover:bg-white/20 text-amber-100">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
-          <span id="nav-manage-label">+ Admin / Manage</span>
-        </button>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>कुण्डली मिलान (अष्टकूट विचार) - MCQ बैंक</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --surface-alt: #fbf9f5;
+      --ink: #191c2f;
+      --muted: #5a607a;
+      --primary: #262b5c;
+      --primary-dark: #171a3b;
+      --accent: #c86414;
+      --accent-soft: #fff2e6;
+      --gold: #a97c1e;
+      --success: #16794c;
+      --success-bg: #e7f6ee;
+      --danger: #b8292f;
+      --danger-bg: #fdecec;
+      --border: #e3dfd4;
+      --shadow: 0 8px 24px rgba(25, 28, 47, 0.06);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Noto Sans Devanagari', 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .topbar {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+      color: #fff;
+      padding: 14px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      box-shadow: 0 4px 16px rgba(15, 18, 40, 0.18);
+    }
+
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 215, 130, 0.45);
+      display: grid;
+      place-items: center;
+      font-size: 18px;
+      color: #ffd982;
+    }
+
+    .brand h1 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+
+    .brand small {
+      display: block;
+      font-size: 0.76rem;
+      color: #d6daf5;
+    }
+
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .nav-btn {
+      background: rgba(255, 255, 255, 0.1);
+      color: #f3f5ff;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 8px 14px;
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.18s ease;
+    }
+
+    .nav-btn:hover { background: rgba(255, 255, 255, 0.2); }
+    .nav-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 24px auto;
+      padding: 0 16px 48px;
+    }
+
+    .view { display: none; }
+    .view.active { display: block; }
+
+    .status-banner {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-bottom: 18px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .status-banner.error {
+      border-left-color: var(--danger);
+      background: var(--danger-bg);
+      color: var(--danger);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .stat-card .label { font-size: 0.84rem; color: var(--muted); }
+    .stat-card .value { font-size: 1.65rem; font-weight: 700; color: var(--primary); margin-top: 2px; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+
+    .card h2 {
+      font-size: 1.15rem;
+      margin-bottom: 14px;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+
+    select, input[type="text"], input[type="password"], input[type="number"], textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid #cfc9ba;
+      background: #fff;
+      font-family: inherit;
+      font-size: 0.92rem;
+      color: var(--ink);
+    }
+
+    select:focus, input:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(200, 100, 20, 0.14);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.16s ease;
+    }
+
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: #ab520d; }
+    .btn-secondary { background: var(--primary); color: #fff; }
+    .btn-secondary:hover { background: var(--primary-dark); }
+    .btn-outline { background: transparent; border-color: #c8c2b3; color: var(--ink); }
+    .btn-outline:hover { background: var(--surface-alt); }
+    .btn-danger { background: var(--danger); color: #fff; }
+    .btn-sm { padding: 6px 11px; font-size: 0.82rem; border-radius: 8px; }
+
+    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+
+    .quiz-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .progress-bar {
+      height: 8px;
+      background: #ece8de;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--accent), #e08a2e);
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+
+    .question-text {
+      font-size: 1.12rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .options-list {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      padding: 12px 14px;
+      border-radius: 11px;
+      border: 1.5px solid var(--border);
+      background: var(--surface-alt);
+      font-family: inherit;
+      font-size: 0.96rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transition: 0.15s ease;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .option-btn.selected {
+      border-color: var(--primary);
+      background: #e9ecf9;
+      font-weight: 600;
+    }
+
+    .option-btn.correct {
+      border-color: var(--success);
+      background: var(--success-bg);
+      color: var(--success);
+      font-weight: 600;
+    }
+
+    .option-btn.wrong {
+      border-color: var(--danger);
+      background: var(--danger-bg);
+      color: var(--danger);
+      font-weight: 600;
+    }
+
+    .opt-key {
+      width: 26px;
+      height: 26px;
+      border-radius: 7px;
+      display: grid;
+      place-items: center;
+      background: rgba(25, 28, 47, 0.08);
+      font-size: 0.82rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .feedback-box {
+      padding: 12px 14px;
+      border-radius: 10px;
+      margin-bottom: 16px;
+      font-size: 0.92rem;
+      display: none;
+    }
+
+    .feedback-box.show { display: block; }
+    .feedback-box.ok { background: var(--success-bg); color: var(--success); border: 1px solid #b5e3c9; }
+    .feedback-box.bad { background: var(--danger-bg); color: var(--danger); border: 1px solid #f4c2c5; }
+
+    .bank-item {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 12px;
+      background: var(--surface-alt);
+    }
+
+    .bank-item-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .bank-opts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 6px;
+      margin: 8px 0;
+      font-size: 0.9rem;
+    }
+
+    .bank-opts .is-correct {
+      color: var(--success);
+      font-weight: 700;
+    }
+
+    .dropzone {
+      border: 2px dashed #c8c1b0;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      background: var(--surface-alt);
+      cursor: pointer;
+      margin-bottom: 14px;
+    }
+
+    .dropzone.dragover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .admin-badge {
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .admin-badge.locked { background: var(--danger-bg); color: var(--danger); }
+    .admin-badge.unlocked { background: var(--success-bg); color: var(--success); }
+
+    .hidden { display: none !important; }
+
+    @media (max-width: 640px) {
+      .brand h1 { font-size: 0.96rem; }
+      .nav-btn { padding: 7px 11px; font-size: 0.82rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-badge">ॐ</div>
+        <div>
+          <h1 id="app-title">कुण्डली मिलान (अष्टकूट विचार) - MCQ बैंक</h1>
+          <small id="app-subtitle">अष्टकूट • नक्षत्र • वर्ण • वश्य • तारा • योनि • ग्रह मैत्री • नाड़ी</small>
+        </div>
+      </div>
+      <nav class="nav-tabs" aria-label="Primary Navigation">
+        <button class="nav-btn active" data-view="dashboard-view" type="button">डैशबोर्ड (Setup)</button>
+        <button class="nav-btn" data-view="quiz-view" type="button">क्विज़ (Quiz)</button>
+        <button class="nav-btn" data-view="bank-view" type="button">प्रश्न बैंक (Bank)</button>
+        <button class="nav-btn" data-view="manage-view" type="button">प्रबंधन / JSON (Admin)</button>
       </nav>
     </div>
   </header>
-<!-- ... existing code ... -->
-      <!-- Top Header & Export Backup Card -->
-      <div class="bg-gradient-to-r from-vedic-deep via-vedic-indigo to-vedic-royal rounded-2xl p-6 text-white shadow-lg border border-amber-500/30 flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <div class="space-y-1">
-          <span class="inline-block px-3 py-0.5 rounded-full text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-400/30">
-            डेटा प्रबंधन एवं विस्तार (Netlify JSON Sync &amp; Admin)
-          </span>
-          <h2 class="text-xl sm:text-2xl font-extrabold text-white">प्रश्न एवं अध्याय प्रबंधक (Upload, Edit &amp; Delete JSON)</h2>
-          <p id="data-source-status-text" class="text-xs sm:text-sm text-indigo-200">
-            डेटा स्रोत: ./kundali_milan_mcqs.json (फ़ॉलबैक सक्रिय) • एडमिन लॉगिन के बाद बदलाव सिंक होते हैं।
-          </p>
+
+  <main class="container">
+    <div id="data-status-banner" class="status-banner">
+      <span id="data-status-text">प्रश्न डेटा लोड किया जा रहा है...</span>
+      <button class="btn btn-outline btn-sm" id="reload-data-btn" type="button">डेटा रीफ्रेश करें</button>
+    </div>
+
+    <!-- DASHBOARD / QUIZ SETUP -->
+    <section id="dashboard-view" class="view active">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="label">कुल प्रश्न (Total MCQs)</div>
+          <div class="value" id="stat-total">0</div>
         </div>
-        <div class="flex flex-wrap items-center gap-2.5 flex-shrink-0">
-          <button onclick="app.downloadSampleJson()" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-amber-100 text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
-            <span>📄 सैंपल JSON</span>
-          </button>
-          <button onclick="app.exportMergedJson()" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-vedic-deep text-xs sm:text-sm font-bold shadow-md transition flex items-center gap-1.5">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-            <span id="btn-export-label">Download kundali_milan_mcqs.json (440)</span>
-          </button>
-          <button id="btn-admin-logout" onclick="app.logoutAdmin()" class="hidden px-3.5 py-2.5 rounded-xl bg-rose-500/20 hover:bg-rose-500/30 border border-rose-300/40 text-rose-100 text-xs sm:text-sm font-bold transition">
-            🔒 Logout
-          </button>
+        <div class="stat-card">
+          <div class="label">अभ्यास किए गए (Attempted)</div>
+          <div class="value" id="stat-attempted">0</div>
         </div>
-      </div>
-
-      <!-- Admin Authentication Gate Card (Shown when not logged in) -->
-      <div id="admin-login-panel" class="bg-white rounded-2xl shadow-sm border border-amber-200/80 p-6 max-w-xl mx-auto space-y-4">
-        <div class="text-center space-y-1">
-          <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 mx-auto flex items-center justify-center text-xl font-bold">🔐</div>
-          <h3 class="text-lg font-extrabold text-vedic-indigo">एडमिन लॉगिन आवश्यक है (Admin Authentication)</h3>
-          <p class="text-xs text-slate-500">
-            JSON अपलोड करने, नया अध्याय/प्रश्न जोड़ने, किसी प्रश्न को सुधारने (Edit) या हटाने (Delete) के लिए यूज़रनेम और पासवर्ड दर्ज करें।
-          </p>
+        <div class="stat-card">
+          <div class="label">सटीकता (Accuracy)</div>
+          <div class="value" id="stat-accuracy">0%</div>
         </div>
-
-        <form id="admin-login-form" onsubmit="app.handleAdminLogin(event)" class="space-y-3.5">
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1">Admin Username</label>
-            <input type="text" id="admin-username-input" required placeholder="Enter admin username" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none text-sm" />
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1">Admin Password</label>
-            <input type="password" id="admin-password-input" required placeholder="Enter admin password" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none text-sm" />
-          </div>
-          <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-vedic-indigo to-vedic-royal hover:opacity-95 text-white font-bold text-sm shadow transition">
-            लॉगिन करें और प्रबंधक खोलें
-          </button>
-        </form>
-        <p class="text-[11px] text-slate-400 text-center">
-          डिफ़ॉल्ट क्रेडेंशियल्स: <code class="text-slate-600">admin</code> / <code class="text-slate-600">kundali@2026</code> (Netlify Environment Variables <code class="text-slate-600">ADMIN_USERNAME</code>, <code class="text-slate-600">ADMIN_PASSWORD</code> से बदल सकते हैं)।
-        </p>
-      </div>
-
-      <!-- Protected Admin Workspace (Shown once authenticated) -->
-      <div id="admin-protected-workspace" class="hidden space-y-6">
-
-      <!-- Inline Notification Banner for Manage View -->
-      <div id="manage-alert-banner" class="hidden p-4 rounded-xl border text-sm font-medium flex items-center justify-between gap-3">
-<!-- ... existing code ... -->
-      <!-- Custom Added Questions Manager List -->
-      <div class="bg-white rounded-2xl shadow-sm border border-amber-200/80 p-5 sm:p-6 space-y-4">
-        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
-          <div>
-            <h3 class="text-lg font-bold text-vedic-indigo flex items-center gap-2">
-              <span class="w-2 h-6 bg-emerald-500 rounded-full inline-block"></span>
-              कस्टम जोड़े गए प्रश्न (<span id="custom-list-header-count">0</span>)
-            </h3>
-            <p class="text-xs text-slate-500 mt-0.5">यहाँ से कस्टम प्रश्न हटाएँ या सभी कस्टम डेटा साफ़ करें; किसी भी प्रश्न को सुधारने/हटाने के लिए नीचे "सभी प्रश्न संपादित करें" का उपयोग करें।</p>
-          </div>
-          <button id="btn-clear-all-custom" onclick="app.confirmClearAllCustom()" class="hidden px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-bold transition">
-            🗑️ सभी कस्टम प्रश्न हटाएँ
-          </button>
-        </div>
-
-        <div id="custom-questions-list" class="space-y-3 max-h-[340px] overflow-y-auto pr-1">
-          <!-- Populated dynamically -->
+        <div class="stat-card">
+          <div class="label">अध्याय (Chapters)</div>
+          <div class="value" id="stat-chapters">0</div>
         </div>
       </div>
 
-      <!-- Full Dataset Editor & Remover (Edit / Delete Any Question in JSON) -->
-      <div class="bg-white rounded-2xl shadow-sm border border-amber-200/80 p-5 sm:p-6 space-y-4">
-        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b border-slate-100 pb-4">
-          <div>
-            <h3 class="text-lg font-bold text-vedic-indigo flex items-center gap-2">
-              <span class="w-2 h-6 bg-indigo-600 rounded-full inline-block"></span>
-              सम्पूर्ण प्रश्न सुधारें या हटाएँ (Edit / Delete Any Question)
-            </h3>
-            <p class="text-xs text-slate-500 mt-0.5">किसी भी प्रश्न का पाठ, अध्याय, विकल्प A-D या सही उत्तर सुधारें अथवा हटाएँ</p>
+      <div class="card">
+        <h2>क्विज़ सेटअप (Quiz Configuration)</h2>
+        <div class="form-grid">
+          <div class="field">
+            <label for="setup-chapter">अध्याय चुनें (Chapter)</label>
+            <select id="setup-chapter"></select>
           </div>
-          <div class="flex flex-col sm:flex-row gap-2 w-full md:w-auto">
-            <input type="text" id="admin-q-search" oninput="app.renderAdminQuestionsList()" placeholder="प्रश्न या ID खोजें..." class="px-3 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm outline-none focus:border-amber-500" />
-            <select id="admin-q-chapter-filter" onchange="app.renderAdminQuestionsList()" class="px-3 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm bg-white outline-none focus:border-amber-500">
-              <option value="ALL">सभी अध्याय</option>
+          <div class="field">
+            <label for="setup-mode">मोड (Mode)</label>
+            <select id="setup-mode">
+              <option value="practice">अभ्यास मोड (Instant Answer)</option>
+              <option value="exam">परीक्षा मोड (End Score)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="setup-count">प्रश्नों की संख्या (Question Count)</label>
+            <select id="setup-count">
+              <option value="10">10 प्रश्न</option>
+              <option value="25" selected>25 प्रश्न</option>
+              <option value="50">50 प्रश्न</option>
+              <option value="all">सभी उपलब्ध प्रश्न</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="setup-shuffle">क्रम (Order)</label>
+            <select id="setup-shuffle">
+              <option value="yes">शफ़ल करें (Shuffle)</option>
+              <option value="no">क्रम अनुसार (Sequential)</option>
             </select>
           </div>
         </div>
+        <div class="btn-row">
+          <button class="btn btn-primary" id="start-quiz-btn" type="button">क्विज़ शुरू करें (Start Quiz)</button>
+          <button class="btn btn-outline" id="reset-progress-btn" type="button">प्रगति रीसेट करें</button>
+        </div>
+      </div>
+    </section>
 
-        <!-- Edit Question Modal / Inline Form -->
-        <div id="admin-edit-question-box" class="hidden p-4 sm:p-5 rounded-2xl bg-amber-50/70 border-2 border-amber-400 space-y-3.5">
-          <div class="flex items-center justify-between">
-            <h4 class="text-sm sm:text-base font-extrabold text-vedic-indigo" id="edit-q-heading">प्रश्न सुधारें (#ID)</h4>
-            <button type="button" onclick="app.cancelEditQuestion()" class="text-xs font-bold text-slate-600 hover:text-rose-600">✕ रद्द करें</button>
+    <!-- QUIZ VIEW -->
+    <section id="quiz-view" class="view">
+      <div class="card" id="quiz-active-card">
+        <div class="quiz-header">
+          <span class="pill" id="q-chapter-pill">अध्याय</span>
+          <span id="q-counter">प्रश्न 0 / 0</span>
+        </div>
+        <div class="progress-bar"><div class="progress-fill" id="q-progress-fill"></div></div>
+        <div class="question-text" id="q-text"></div>
+        <div class="options-list" id="q-options"></div>
+        <div class="feedback-box" id="q-feedback"></div>
+        <div class="btn-row">
+          <button class="btn btn-outline" id="q-prev-btn" type="button">← पिछला</button>
+          <button class="btn btn-secondary" id="q-next-btn" type="button">अगला →</button>
+          <button class="btn btn-primary" id="q-finish-btn" type="button">क्विज़ समाप्त करें</button>
+        </div>
+      </div>
+
+      <div class="card hidden" id="quiz-result-card">
+        <h2>परिणाम (Quiz Result)</h2>
+        <p id="result-summary" style="margin-bottom: 14px; font-size: 1rem;"></p>
+        <div class="btn-row" style="margin-bottom: 18px;">
+          <button class="btn btn-primary" id="retry-wrong-btn" type="button">गलत प्रश्नों का पुनः अभ्यास करें</button>
+          <button class="btn btn-outline" id="back-setup-btn" type="button">नया क्विज़ सेटअप</button>
+        </div>
+        <div id="result-review-list"></div>
+      </div>
+    </section>
+
+    <!-- QUESTION BANK BROWSER -->
+    <section id="bank-view" class="view">
+      <div class="card">
+        <h2>प्रश्न बैंक खोजें (Search Question Bank)</h2>
+        <div class="form-grid">
+          <div class="field">
+            <label for="bank-chapter-filter">अध्याय फ़िल्टर</label>
+            <select id="bank-chapter-filter"></select>
           </div>
-          <input type="hidden" id="edit-q-id" />
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1">अध्याय (Chapter)</label>
-            <input type="text" id="edit-q-chapter" list="existing-chapters-datalist" class="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm outline-none focus:border-amber-500" />
+          <div class="field">
+            <label for="bank-search">खोजें (Keyword)</label>
+            <input type="text" id="bank-search" placeholder="प्रश्न या उत्तर में खोजें..." />
           </div>
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1">प्रश्न (Question)</label>
-            <textarea id="edit-q-text" rows="2" class="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm outline-none focus:border-amber-500"></textarea>
+        </div>
+        <div id="bank-count-label" style="font-size: 0.88rem; color: var(--muted); margin-bottom: 12px;"></div>
+        <div id="bank-list"></div>
+      </div>
+    </section>
+
+    <!-- ADMIN MANAGE / JSON UPLOAD -->
+    <section id="manage-view" class="view">
+      <div class="card">
+        <h2>
+          <span>एडमिन लॉगिन (Admin Authentication)</span>
+          <span id="admin-status-badge" class="admin-badge locked">लॉक (Locked)</span>
+        </h2>
+        <p style="font-size: 0.9rem; color: var(--muted); margin-bottom: 14px;">
+          प्रश्न जोड़ने, संपादित करने (Correct), हटाने या JSON अपलोड करने के लिए एडमिन यूज़रनेम और पासवर्ड दर्ज करें। Netlify पर यह सर्वरलेस फ़ंक्शन (<code>/.netlify/functions/questions</code>) के माध्यम से <code>kundali_milan_mcqs.json</code> को अपडेट करता है।
+        </p>
+        <div class="form-grid">
+          <div class="field">
+            <label for="admin-username">यूज़रनेम (Username)</label>
+            <input type="text" id="admin-username" autocomplete="username" placeholder="Enter admin username" />
           </div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-            <input type="text" id="edit-q-opt-a" placeholder="विकल्प A" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm outline-none focus:border-amber-500" />
-            <input type="text" id="edit-q-opt-b" placeholder="विकल्प B" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm outline-none focus:border-amber-500" />
-            <input type="text" id="edit-q-opt-c" placeholder="विकल्प C" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm outline-none focus:border-amber-500" />
-            <input type="text" id="edit-q-opt-d" placeholder="विकल्प D" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm outline-none focus:border-amber-500" />
+          <div class="field">
+            <label for="admin-password">पासवर्ड (Password)</label>
+            <input type="password" id="admin-password" autocomplete="current-password" placeholder="Enter admin password" />
           </div>
-          <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
-            <div class="flex items-center gap-2">
-              <label class="text-xs font-bold text-slate-700">सही विकल्प:</label>
-              <select id="edit-q-correct" class="px-3 py-1.5 rounded-xl border border-slate-300 bg-white text-sm font-bold text-vedic-indigo">
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-secondary" id="admin-login-btn" type="button">लॉगिन सत्यापित करें (Verify Login)</button>
+          <button class="btn btn-outline" id="admin-logout-btn" type="button">लॉगआउट (Logout)</button>
+          <button class="btn btn-outline" id="export-json-btn" type="button">वर्तमान JSON डाउनलोड करें</button>
+        </div>
+        <div id="admin-message" class="feedback-box" style="margin-top: 12px;"></div>
+      </div>
+
+      <div id="admin-tools-panel" class="hidden">
+        <div class="card">
+          <h2>JSON फ़ाइल अपलोड करें (Upload JSON Questions)</h2>
+          <div class="dropzone" id="json-dropzone">
+            <p style="font-weight: 600; margin-bottom: 4px;">यहाँ JSON फ़ाइल ड्रैग करें या चुनने के लिए क्लिक करें</p>
+            <small style="color: var(--muted);">समर्थित प्रारूप: <code>{ "questions": [...] }</code> या <code>[...]</code></small>
+            <input type="file" id="json-file-input" accept=".json,application/json" class="hidden" />
+          </div>
+          <div id="upload-preview-box" class="hidden" style="margin-top: 12px;">
+            <p id="upload-preview-summary" style="font-size: 0.92rem; font-weight: 600; margin-bottom: 10px;"></p>
+            <div class="btn-row">
+              <button class="btn btn-primary" id="confirm-upload-append-btn" type="button">मौजूदा प्रश्नों में जोड़ें (Append & Save)</button>
+              <button class="btn btn-danger" id="confirm-upload-replace-btn" type="button">पूरे JSON को बदलें (Replace All & Save)</button>
+              <button class="btn btn-outline" id="cancel-upload-btn" type="button">रद्द करें</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 id="manual-form-title">नया प्रश्न जोड़ें या संपादित करें (Add / Edit Question)</h2>
+          <datalist id="existing-chapters-datalist"></datalist>
+          <div class="form-grid">
+            <div class="field">
+              <label for="edit-chapter">अध्याय (Chapter Name)</label>
+              <input type="text" id="edit-chapter" list="existing-chapters-datalist" placeholder="मौजूदा अध्याय चुनें या नया लिखें..." />
+            </div>
+            <div class="field">
+              <label for="edit-correct-option">सही विकल्प (Correct Option)</label>
+              <select id="edit-correct-option">
                 <option value="A">A</option>
                 <option value="B">B</option>
                 <option value="C">C</option>
                 <option value="D">D</option>
               </select>
             </div>
-            <button type="button" onclick="app.saveEditedQuestion()" class="px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold shadow transition">
-              ✓ बदलाव सहेजें (Save Changes)
-            </button>
+          </div>
+          <div class="field" style="margin-bottom: 12px;">
+            <label for="edit-question-text">प्रश्न (Question)</label>
+            <textarea id="edit-question-text" rows="2" placeholder="यहाँ प्रश्न लिखें..."></textarea>
+          </div>
+          <div class="form-grid">
+            <div class="field"><label for="edit-opt-a">विकल्प A</label><input type="text" id="edit-opt-a" /></div>
+            <div class="field"><label for="edit-opt-b">विकल्प B</label><input type="text" id="edit-opt-b" /></div>
+            <div class="field"><label for="edit-opt-c">विकल्प C</label><input type="text" id="edit-opt-c" /></div>
+            <div class="field"><label for="edit-opt-d">विकल्प D</label><input type="text" id="edit-opt-d" /></div>
+          </div>
+          <div class="btn-row">
+            <button class="btn btn-primary" id="save-single-question-btn" type="button">प्रश्न सहेजें (Save to JSON)</button>
+            <button class="btn btn-outline" id="clear-edit-form-btn" type="button">फ़ॉर्म साफ़ करें</button>
           </div>
         </div>
 
-        <div id="admin-all-questions-list" class="space-y-2.5 max-h-[520px] overflow-y-auto pr-1">
-          <!-- Populated dynamically -->
+        <div class="card">
+          <h2>प्रश्न सूची प्रबंधित करें (Edit / Remove Existing Questions)</h2>
+          <div class="form-grid">
+            <div class="field">
+              <label for="manage-search">प्रश्न ID या शब्द से खोजें</label>
+              <input type="text" id="manage-search" placeholder="ID या प्रश्न लिखें..." />
+            </div>
+          </div>
+          <div id="manage-question-list"></div>
         </div>
       </div>
-
-      </div>
-      <!-- End Protected Admin Workspace -->
-
     </section>
-<!-- ... existing code ... -->
-    // Main Application Controller
-    const app = {
-      STORAGE_KEY: 'kundali_milan_quiz_progress_v1',
-      CUSTOM_STORAGE_KEY: 'kundali_custom_questions',
-      EXTERNAL_JSON_URL: './kundali_milan_mcqs.json',
-      NETLIFY_FN_URL: '/.netlify/functions/questions',
-      DEFAULT_ADMIN_USER: 'admin',
-      DEFAULT_ADMIN_PASS: 'kundali@2026',
+  </main>
 
-      // Admin Auth Session State (in-memory for current browser tab)
-      adminAuth: {
+  <script>
+    const STORAGE_PROGRESS_KEY = 'kundali_quiz_progress_v1';
+    const STORAGE_CACHE_KEY = 'kundali_quiz_json_cache_v1';
+    const FUNCTION_ENDPOINT = '/.netlify/functions/questions';
+
+    let state = {
+      metadata: {
+        title: 'कुण्डली मिलान (अष्टकूट विचार) - MCQ बैंक',
+        chapters: [],
+        total_questions: 0,
+      },
+      questions: [],
+      progress: loadProgress(),
+      admin: {
         authenticated: false,
         username: '',
-        password: ''
+        password: '',
       },
-      externalSourceStatus: 'embedded-fallback',
-      
-      // User Selection State
-      selectedChapter: 'ALL',
-      quizMode: 'practice', // 'practice' | 'exam'
-      questionCount: 25,    // 10 | 25 | 50 | 'all'
-      
-      // Active Quiz Session State
-      sessionQuestions: [],
-      currentIndex: 0,
-      userAnswers: {},      // { questionId: 'A' | 'B' | 'C' | 'D' }
-      flaggedIds: new Set(),
-      timerInterval: null,
-      secondsElapsed: 0,
-      isQuizActive: false,
-
-      // Question Bank Browser State
-      bankFilteredQuestions: [],
-      bankDisplayLimit: 40,
-
-      // Custom Questions State
-      customQuestions: [],
-
-      // Persistent Stats (Saved in localStorage)
-      savedStats: {
-        masteredIds: [],     // IDs answered correctly at least once
-        attemptedMap: {}     // { questionId: boolean (last attempt was correct) }
+      pendingUploadedQuestions: null,
+      editingQuestionId: null,
+      quiz: {
+        items: [],
+        index: 0,
+        answers: {}, // qId -> 'A'|'B'|'C'|'D'
+        mode: 'practice',
       },
+    };
 
-      async init() {
-        this.loadProgress();
-        this.loadCustomQuestions();
-        this.syncMergedDataset();
-        this.renderChapters();
-        this.populateBankChapterSelect();
-        this.updateHomeStats();
-        this.setupDragAndDrop();
-        this.bindKeyboardShortcuts();
-        await this.loadExternalJsonDataset();
-      },
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
 
-      async loadExternalJsonDataset() {
-        try {
-          const res = await fetch(this.EXTERNAL_JSON_URL, { cache: 'no-store' });
-          if (!res.ok) throw new Error(`HTTP ${res.status}`);
-          const parsed = await res.json();
-          const list = Array.isArray(parsed) ? parsed : parsed?.questions;
-          if (Array.isArray(list) && list.length > 0) {
-            BASE_QUIZ_DATA.questions = list.map((q, i) => ({
-              ...q,
-              id: q.id || i + 1,
-              chapter: String(q.chapter || 'अध्याय-अन्य: विविध प्रश्न').trim()
-            }));
-            if (parsed?.metadata?.chapters && Array.isArray(parsed.metadata.chapters)) {
-              BASE_QUIZ_DATA.metadata.chapters = parsed.metadata.chapters;
-            }
-            this.externalSourceStatus = 'external-json';
-            this.updateSourceStatusBadge('./kundali_milan_mcqs.json से लोड किया गया (Netlify/Server JSON सक्रिय)।');
-            this.syncMergedDataset();
-            this.renderChapters();
-            this.updateHomeStats();
+    function loadProgress() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_PROGRESS_KEY)) || { attempted: 0, correct: 0 };
+      } catch {
+        return { attempted: 0, correct: 0 };
+      }
+    }
+
+    function saveProgress() {
+      localStorage.setItem(STORAGE_PROGRESS_KEY, JSON.stringify(state.progress));
+    }
+
+    function normalizeClientQuestions(rawList) {
+      if (!Array.isArray(rawList)) return [];
+      return rawList
+        .filter((q) => q && typeof q.question === 'string' && q.question.trim())
+        .map((q, i) => {
+          const opts = q.options || {};
+          const normOpts = {
+            A: String(opts.A ?? ''),
+            B: String(opts.B ?? ''),
+            C: String(opts.C ?? ''),
+            D: String(opts.D ?? ''),
+          };
+          const optKey = ['A', 'B', 'C', 'D'].includes(String(q.correct_option || '').toUpperCase())
+            ? String(q.correct_option).toUpperCase()
+            : 'A';
+          return {
+            id: i + 1,
+            chapter: String(q.chapter || 'अन्य (General)').trim() || 'अन्य (General)',
+            source_file: String(q.source_file || 'kundali_milan_mcqs.json'),
+            original_q_no: Number.isFinite(Number(q.original_q_no)) ? Number(q.original_q_no) : i + 1,
+            question: String(q.question).trim(),
+            options: normOpts,
+            correct_option: optKey,
+            correct_answer: String(q.correct_answer || normOpts[optKey] || ''),
+            answer_source: String(q.answer_source || 'explicit'),
+          };
+        });
+    }
+
+    function applyDataset(rawQuestions, rawMetadata = {}, sourceLabel = '') {
+      const normalized = normalizeClientQuestions(rawQuestions);
+      const chapters = [];
+      const seen = new Set();
+      for (const q of normalized) {
+        if (!seen.has(q.chapter)) {
+          seen.add(q.chapter);
+          chapters.push(q.chapter);
+        }
+      }
+      state.questions = normalized;
+      state.metadata = {
+        ...state.metadata,
+        ...rawMetadata,
+        chapters,
+        total_questions: normalized.length,
+      };
+      if (state.metadata.title) {
+        document.getElementById('app-title').textContent = state.metadata.title;
+        document.title = state.metadata.title;
+      }
+      try {
+        localStorage.setItem(STORAGE_CACHE_KEY, JSON.stringify({
+          metadata: state.metadata,
+          questions: state.questions,
+        }));
+      } catch {}
+      setStatusBanner(sourceLabel || `कुल ${normalized.length} प्रश्न • ${chapters.length} अध्याय लोड हुए।`, false);
+      refreshAllUI();
+    }
+
+    function setStatusBanner(msg, isError = false) {
+      const banner = document.getElementById('data-status-banner');
+      const textEl = document.getElementById('data-status-text');
+      textEl.textContent = msg;
+      banner.classList.toggle('error', Boolean(isError));
+    }
+
+    async function loadQuestionsData() {
+      setStatusBanner('kundali_milan_mcqs.json लोड किया जा रहा है...', false);
+
+      // 1. Try Netlify Function first (returns latest committed JSON from GitHub if configured)
+      try {
+        const fnRes = await fetch(FUNCTION_ENDPOINT, { method: 'GET' });
+        if (fnRes.ok) {
+          const fnData = await fnRes.json();
+          if (fnData && fnData.ok && Array.isArray(fnData.questions)) {
+            applyDataset(
+              fnData.questions,
+              fnData.metadata,
+              `लाइव डेटा लोड हुआ (${fnData.questions.length} प्रश्न • ${fnData.metadata?.chapters?.length || 0} अध्याय)`
+            );
             return;
           }
-        } catch (err) {
-          // Fallback to embedded BASE_QUIZ_DATA (works when opened via file:// or before kundali_milan_mcqs.json is placed)
-          this.externalSourceStatus = 'embedded-fallback';
-          this.updateSourceStatusBadge('एम्बेडेड/स्थानीय फ़ॉलबैक डेटा सक्रिय (./kundali_milan_mcqs.json उपलब्ध न होने या file:// पर)।');
         }
-      },
+      } catch {}
 
-      updateSourceStatusBadge(msg) {
-        const el = document.getElementById('data-source-status-text');
-        if (el) el.textContent = msg;
-      },
-
-      // --- Admin Auth & Netlify Serverless Sync ---
-      handleAdminLogin(event) {
-        event.preventDefault();
-        const username = document.getElementById('admin-username-input').value.trim();
-        const password = document.getElementById('admin-password-input').value;
-
-        // Client-side check (server also verifies against ADMIN_USERNAME / ADMIN_PASSWORD on Netlify)
-        if (username === this.DEFAULT_ADMIN_USER && password === this.DEFAULT_ADMIN_PASS) {
-          this.adminAuth = { authenticated: true, username, password };
-          document.getElementById('admin-password-input').value = '';
-          this.renderManageView();
-          this.showManageAlert('success', `एडमिन (${username}) के रूप में लॉगिन सफल! अब आप प्रश्न जोड़, सुधार या हटा सकते हैं।`);
-        } else {
-          this.showManageAlert('error', 'अमान्य यूज़रनेम या पासवर्ड! (डिफ़ॉल्ट: admin / kundali@2026)');
+      // 2. Try static ./kundali_milan_mcqs.json
+      try {
+        const res = await fetch('./kundali_milan_mcqs.json', { cache: 'no-store' });
+        if (res.ok) {
+          const parsed = await res.json();
+          const list = Array.isArray(parsed) ? parsed : parsed.questions || [];
+          const meta = Array.isArray(parsed) ? {} : parsed.metadata || {};
+          applyDataset(
+            list,
+            meta,
+            `kundali_milan_mcqs.json लोड हुआ (${list.length} प्रश्न)`
+          );
+          return;
         }
-      },
+      } catch {}
 
-      logoutAdmin() {
-        this.adminAuth = { authenticated: false, username: '', password: '' };
-        this.cancelEditQuestion();
-        this.renderManageView();
-      },
-
-      requireAdminAuth() {
-        if (!this.adminAuth.authenticated) {
-          this.showManageAlert('error', 'कृपया पहले एडमिन यूज़रनेम और पासवर्ड से लॉगिन करें।');
-          return false;
+      // 3. Try local cache
+      try {
+        const cached = JSON.parse(localStorage.getItem(STORAGE_CACHE_KEY) || 'null');
+        if (cached && Array.isArray(cached.questions) && cached.questions.length > 0) {
+          applyDataset(cached.questions, cached.metadata, `स्थानीय कैश से ${cached.questions.length} प्रश्न लोड हुए।`);
+          return;
         }
-        return true;
-      },
+      } catch {}
 
-      async syncMutationToNetlify(action, payload) {
-        if (!this.adminAuth.authenticated) return;
+      setStatusBanner('प्रश्न डेटा लोड नहीं हो सका। कृपया जांचें कि kundali_milan_mcqs.json फ़ाइल मौजूद है या Admin से JSON अपलोड करें।', true);
+      refreshAllUI();
+    }
+
+    function refreshAllUI() {
+      document.getElementById('stat-total').textContent = state.questions.length;
+      document.getElementById('stat-attempted').textContent = state.progress.attempted;
+      const acc = state.progress.attempted > 0
+        ? Math.round((state.progress.correct / state.progress.attempted) * 100)
+        : 0;
+      document.getElementById('stat-accuracy').textContent = `${acc}%`;
+      document.getElementById('stat-chapters').textContent = state.metadata.chapters.length;
+
+      const chapterSelect = document.getElementById('setup-chapter');
+      const bankChapterSelect = document.getElementById('bank-chapter-filter');
+      const datalist = document.getElementById('existing-chapters-datalist');
+
+      const prevSetupVal = chapterSelect.value;
+      const prevBankVal = bankChapterSelect.value;
+
+      chapterSelect.innerHTML = `<option value="__ALL__">सभी अध्याय (${state.questions.length})</option>` +
+        state.metadata.chapters.map((ch) => `<option value="${escapeHtml(ch)}">${escapeHtml(ch)}</option>`).join('');
+      if (prevSetupVal && [...chapterSelect.options].some((o) => o.value === prevSetupVal)) {
+        chapterSelect.value = prevSetupVal;
+      }
+
+      bankChapterSelect.innerHTML = `<option value="__ALL__">सभी अध्याय</option>` +
+        state.metadata.chapters.map((ch) => `<option value="${escapeHtml(ch)}">${escapeHtml(ch)}</option>`).join('');
+      if (prevBankVal && [...bankChapterSelect.options].some((o) => o.value === prevBankVal)) {
+        bankChapterSelect.value = prevBankVal;
+      }
+
+      datalist.innerHTML = state.metadata.chapters.map((ch) => `<option value="${escapeHtml(ch)}"></option>`).join('');
+
+      renderBankList();
+      if (state.admin.authenticated) {
+        renderManageList();
+      }
+    }
+
+    // Navigation
+    document.querySelectorAll('.nav-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const targetId = btn.dataset.view;
+        document.querySelectorAll('.nav-btn').forEach((b) => b.classList.toggle('active', b === btn));
+        document.querySelectorAll('.view').forEach((v) => v.classList.toggle('active', v.id === targetId));
+      });
+    });
+
+    function switchToView(viewId) {
+      document.querySelectorAll('.nav-btn').forEach((b) => b.classList.toggle('active', b.dataset.view === viewId));
+      document.querySelectorAll('.view').forEach((v) => v.classList.toggle('active', v.id === viewId));
+    }
+
+    // Quiz Logic
+    function startQuiz(customPool = null) {
+      let pool = customPool ? [...customPool] : [...state.questions];
+      if (!customPool) {
+        const ch = document.getElementById('setup-chapter').value;
+        if (ch && ch !== '__ALL__') {
+          pool = pool.filter((q) => q.chapter === ch);
+        }
+      }
+      if (pool.length === 0) {
+        alert('चयनित फ़िल्टर के लिए कोई प्रश्न उपलब्ध नहीं है।');
+        return;
+      }
+
+      const shuffle = document.getElementById('setup-shuffle').value === 'yes';
+      if (shuffle) {
+        for (let i = pool.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [pool[i], pool[j]] = [pool[j], pool[i]];
+        }
+      }
+
+      const countVal = document.getElementById('setup-count').value;
+      if (!customPool && countVal !== 'all') {
+        const limit = Math.min(Number(countVal), pool.length);
+        pool = pool.slice(0, limit);
+      }
+
+      state.quiz = {
+        items: pool,
+        index: 0,
+        answers: {},
+        mode: document.getElementById('setup-mode').value,
+      };
+
+      document.getElementById('quiz-result-card').classList.add('hidden');
+      document.getElementById('quiz-active-card').classList.remove('hidden');
+      switchToView('quiz-view');
+      renderQuestion();
+    }
+
+    function renderQuestion() {
+      const { items, index, answers, mode } = state.quiz;
+      const q = items[index];
+      if (!q) return;
+
+      document.getElementById('q-chapter-pill').textContent = q.chapter;
+      document.getElementById('q-counter').textContent = `प्रश्न ${index + 1} / ${items.length} (ID #${q.id})`;
+      document.getElementById('q-progress-fill').style.width = `${((index + 1) / items.length) * 100}%`;
+      document.getElementById('q-text').textContent = q.question;
+
+      const selectedOpt = answers[q.id] || null;
+      const optionsEl = document.getElementById('q-options');
+      const feedbackEl = document.getElementById('q-feedback');
+      feedbackEl.className = 'feedback-box';
+      feedbackEl.textContent = '';
+
+      optionsEl.innerHTML = ['A', 'B', 'C', 'D'].map((key) => {
+        let cls = 'option-btn';
+        let disabled = '';
+        if (selectedOpt) {
+          if (mode === 'practice') {
+            disabled = 'disabled';
+            if (key === q.correct_option) cls += ' correct';
+            else if (key === selectedOpt) cls += ' wrong';
+          } else if (key === selectedOpt) {
+            cls += ' selected';
+          }
+        }
+        return `
+          <button type="button" class="${cls}" data-opt="${key}" ${disabled}>
+            <span class="opt-key">${key}</span>
+            <span>${escapeHtml(q.options[key])}</span>
+          </button>
+        `;
+      }).join('');
+
+      if (mode === 'practice' && selectedOpt) {
+        const isRight = selectedOpt === q.correct_option;
+        feedbackEl.classList.add('show', isRight ? 'ok' : 'bad');
+        feedbackEl.textContent = isRight
+          ? `सही उत्तर! (${q.correct_option}: ${q.options[q.correct_option]})`
+          : `गलत उत्तर। सही विकल्प ${q.correct_option} है: ${q.options[q.correct_option]}`;
+      }
+
+      optionsEl.querySelectorAll('.option-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const chosen = btn.dataset.opt;
+          const prev = state.quiz.answers[q.id];
+          state.quiz.answers[q.id] = chosen;
+
+          if (mode === 'practice' && !prev) {
+            state.progress.attempted += 1;
+            if (chosen === q.correct_option) state.progress.correct += 1;
+            saveProgress();
+            refreshAllUI();
+          }
+          renderQuestion();
+        });
+      });
+
+      document.getElementById('q-prev-btn').disabled = index === 0;
+      document.getElementById('q-next-btn').disabled = index === items.length - 1;
+    }
+
+    function finishQuiz() {
+      const { items, answers, mode } = state.quiz;
+      let correctCount = 0;
+      let attemptedCount = 0;
+
+      if (mode === 'exam') {
+        for (const q of items) {
+          const chosen = answers[q.id];
+          if (chosen) {
+            attemptedCount += 1;
+            if (chosen === q.correct_option) correctCount += 1;
+          }
+        }
+        state.progress.attempted += attemptedCount;
+        state.progress.correct += correctCount;
+        saveProgress();
+        refreshAllUI();
+      } else {
+        for (const q of items) {
+          if (answers[q.id]) {
+            attemptedCount += 1;
+            if (answers[q.id] === q.correct_option) correctCount += 1;
+          }
+        }
+      }
+
+      const pct = items.length > 0 ? Math.round((correctCount / items.length) * 100) : 0;
+      document.getElementById('result-summary').textContent =
+        `आपने ${items.length} में से ${correctCount} प्रश्नों के सही उत्तर दिए (${attemptedCount} प्रयास किए गए • स्कोर: ${pct}%)।`;
+
+      const wrongItems = items.filter((q) => answers[q.id] !== q.correct_option);
+      const retryBtn = document.getElementById('retry-wrong-btn');
+      retryBtn.dataset.wrongIds = JSON.stringify(wrongItems.map((w) => w.id));
+      retryBtn.classList.toggle('hidden', wrongItems.length === 0);
+
+      document.getElementById('result-review-list').innerHTML = items.map((q, idx) => {
+        const userAns = answers[q.id] || 'उत्तर नहीं दिया';
+        const isCorrect = userAns === q.correct_option;
+        return `
+          <div class="bank-item">
+            <div class="bank-item-top">
+              <span><strong>${idx + 1}.</strong> ${escapeHtml(q.chapter)}</span>
+              <span style="font-weight:700; color:${isCorrect ? 'var(--success)' : 'var(--danger)'}">
+                ${isCorrect ? 'सही' : 'असही / छूटा'}
+              </span>
+            </div>
+            <div style="font-weight:600; margin-bottom:6px;">${escapeHtml(q.question)}</div>
+            <div style="font-size:0.88rem;">
+              आपका उत्तर: <strong>${escapeHtml(userAns)}</strong> |
+              सही उत्तर: <strong style="color:var(--success)">${escapeHtml(q.correct_option)} (${escapeHtml(q.options[q.correct_option])})</strong>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('quiz-active-card').classList.add('hidden');
+      document.getElementById('quiz-result-card').classList.remove('hidden');
+    }
+
+    document.getElementById('start-quiz-btn').addEventListener('click', () => startQuiz());
+    document.getElementById('q-prev-btn').addEventListener('click', () => {
+      if (state.quiz.index > 0) { state.quiz.index -= 1; renderQuestion(); }
+    });
+    document.getElementById('q-next-btn').addEventListener('click', () => {
+      if (state.quiz.index < state.quiz.items.length - 1) { state.quiz.index += 1; renderQuestion(); }
+    });
+    document.getElementById('q-finish-btn').addEventListener('click', finishQuiz);
+    document.getElementById('back-setup-btn').addEventListener('click', () => switchToView('dashboard-view'));
+    document.getElementById('retry-wrong-btn').addEventListener('click', (e) => {
+      try {
+        const ids = JSON.parse(e.currentTarget.dataset.wrongIds || '[]');
+        const pool = state.questions.filter((q) => ids.includes(q.id));
+        startQuiz(pool);
+      } catch {}
+    });
+
+    document.getElementById('reset-progress-btn').addEventListener('click', () => {
+      if (!confirm('क्या आप अपनी क्विज़ प्रगति रीसेट करना चाहते हैं?')) return;
+      state.progress = { attempted: 0, correct: 0 };
+      saveProgress();
+      refreshAllUI();
+    });
+
+    // Bank Browser
+    function renderBankList() {
+      const ch = document.getElementById('bank-chapter-filter').value;
+      const kw = document.getElementById('bank-search').value.trim().toLowerCase();
+
+      const filtered = state.questions.filter((q) => {
+        if (ch && ch !== '__ALL__' && q.chapter !== ch) return false;
+        if (!kw) return true;
+        const hay = `${q.question} ${q.chapter} ${q.options.A} ${q.options.B} ${q.options.C} ${q.options.D}`.toLowerCase();
+        return hay.includes(kw);
+      });
+
+      document.getElementById('bank-count-label').textContent = `${filtered.length} प्रश्न दिखाए जा रहे हैं`;
+      const slice = filtered.slice(0, 100);
+      document.getElementById('bank-list').innerHTML = slice.map((q) => `
+        <div class="bank-item">
+          <div class="bank-item-top">
+            <span><strong>#${q.id}</strong> • ${escapeHtml(q.chapter)}</span>
+            <span>सही उत्तर: <strong>${escapeHtml(q.correct_option)}</strong></span>
+          </div>
+          <div style="font-weight:600;">${escapeHtml(q.question)}</div>
+          <div class="bank-opts">
+            <div class="${q.correct_option === 'A' ? 'is-correct' : ''}">A: ${escapeHtml(q.options.A)}</div>
+            <div class="${q.correct_option === 'B' ? 'is-correct' : ''}">B: ${escapeHtml(q.options.B)}</div>
+            <div class="${q.correct_option === 'C' ? 'is-correct' : ''}">C: ${escapeHtml(q.options.C)}</div>
+            <div class="${q.correct_option === 'D' ? 'is-correct' : ''}">D: ${escapeHtml(q.options.D)}</div>
+          </div>
+        </div>
+      `).join('') + (filtered.length > 100 ? `<p style="font-size:0.86rem; color:var(--muted);">पहली 100 प्रविष्टियाँ दिखाई गई हैं। खोज फ़िल्टर का उपयोग करें।</p>` : '');
+    }
+
+    document.getElementById('bank-chapter-filter').addEventListener('change', renderBankList);
+    document.getElementById('bank-search').addEventListener('input', renderBankList);
+
+    // Admin Auth & JSON Persistence via Netlify Function
+    function showAdminMessage(msg, isError = false) {
+      const el = document.getElementById('admin-message');
+      el.className = `feedback-box show ${isError ? 'bad' : 'ok'}`;
+      el.textContent = msg;
+    }
+
+    function setAdminUnlocked(unlocked, username = '', password = '') {
+      state.admin.authenticated = unlocked;
+      state.admin.username = unlocked ? username : '';
+      state.admin.password = unlocked ? password : '';
+
+      const badge = document.getElementById('admin-status-badge');
+      badge.textContent = unlocked ? `अनलॉक (${username})` : 'लॉक (Locked)';
+      badge.className = `admin-badge ${unlocked ? 'unlocked' : 'locked'}`;
+      document.getElementById('admin-tools-panel').classList.toggle('hidden', !unlocked);
+      if (unlocked) {
+        renderManageList();
+      }
+    }
+
+    async function callQuestionsFunction(payload) {
+      const res = await fetch(FUNCTION_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          username: state.admin.username,
+          password: state.admin.password,
+          ...payload,
+        }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.ok) {
+        throw new Error(data.error || `Server error (${res.status})`);
+      }
+      return data;
+    }
+
+    document.getElementById('admin-login-btn').addEventListener('click', async () => {
+      const u = document.getElementById('admin-username').value.trim();
+      const p = document.getElementById('admin-password').value;
+      if (!u || !p) {
+        showAdminMessage('कृपया यूज़रनेम और पासवर्ड दोनों दर्ज करें।', true);
+        return;
+      }
+      try {
+        const res = await fetch(FUNCTION_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ username: u, password: p, action: 'verify' }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || !data.ok) {
+          showAdminMessage(data.error || 'लॉगिन विफल रहा।', true);
+          return;
+        }
+        setAdminUnlocked(true, u, p);
+        showAdminMessage('एडमिन लॉगिन सफल! अब आप प्रश्न जोड़, संपादित या हटा सकते हैं।', false);
+      } catch (err) {
+        showAdminMessage(`सर्वर से संपर्क नहीं हो सका: ${err.message}`, true);
+      }
+    });
+
+    document.getElementById('admin-logout-btn').addEventListener('click', () => {
+      document.getElementById('admin-password').value = '';
+      setAdminUnlocked(false);
+      showAdminMessage('लॉगआउट हो गया।', false);
+    });
+
+    // File Upload
+    const dropzone = document.getElementById('json-dropzone');
+    const fileInput = document.getElementById('json-file-input');
+    dropzone.addEventListener('click', () => fileInput.click());
+    dropzone.addEventListener('dragover', (e) => { e.preventDefault(); dropzone.classList.add('dragover'); });
+    dropzone.addEventListener('dragleave', () => dropzone.classList.remove('dragover'));
+    dropzone.addEventListener('drop', (e) => {
+      e.preventDefault();
+      dropzone.classList.remove('dragover');
+      if (e.dataTransfer.files?.[0]) handleJsonFile(e.dataTransfer.files[0]);
+    });
+    fileInput.addEventListener('change', (e) => {
+      if (e.target.files?.[0]) handleJsonFile(e.target.files[0]);
+    });
+
+    function handleJsonFile(file) {
+      const reader = new FileReader();
+      reader.onload = (ev) => {
         try {
-          const res = await fetch(this.NETLIFY_FN_URL, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              username: this.adminAuth.username,
-              password: this.adminAuth.password,
-              action,
-              payload,
-              dataset: {
-                metadata: QUIZ_DATA.metadata,
-                questions: QUIZ_DATA.questions.map(({ isCustom, ...q }) => q)
-              }
-            })
-          });
-
-          if (!res.ok) {
-            const errData = await res.json().catch(() => ({}));
-            throw new Error(errData.error || `Netlify function status ${res.status}`);
+          const parsed = JSON.parse(ev.target.result);
+          const list = Array.isArray(parsed) ? parsed : parsed.questions;
+          const clean = normalizeClientQuestions(list);
+          if (clean.length === 0) {
+            throw new Error('JSON में कोई वैध प्रश्न नहीं मिला।');
           }
-
-          const result = await res.json();
-          if (result.persisted && result.data?.questions) {
-            BASE_QUIZ_DATA.questions = result.data.questions;
-            BASE_QUIZ_DATA.metadata.chapters = result.data.metadata?.chapters || BASE_QUIZ_DATA.metadata.chapters;
-            this.customQuestions = [];
-            this.saveCustomQuestions();
-            this.syncMergedDataset();
-            this.renderChapters();
-            this.updateHomeStats();
-            this.renderManageView();
-            this.showManageAlert('success', `Netlify + GitHub पर kundali_milan_mcqs.json अपडेट हो गया (${result.target})!`);
-          } else {
-            this.showManageAlert(
-              'success',
-              'बदलाव लाइव स्टेट में सहेजे गए। Netlify पर kundali_milan_mcqs.json में स्थायी कमिट के लिए GITHUB_TOKEN व GITHUB_REPO सेट करें या JSON डाउनलोड करें।'
-            );
-          }
+          state.pendingUploadedQuestions = clean;
+          document.getElementById('upload-preview-summary').textContent =
+            `फ़ाइल "${file.name}" से ${clean.length} वैध प्रश्न तैयार हैं।`;
+          document.getElementById('upload-preview-box').classList.remove('hidden');
         } catch (err) {
-          // Local/file:// or Netlify without GitHub env vars still keeps live working state + downloadable JSON
-          this.updateSourceStatusBadge('लाइव लोकल/ब्राउज़र स्टेट सक्रिय • किसी भी समय updated kundali_milan_mcqs.json डाउनलोड करें।');
+          showAdminMessage(`JSON फ़ाइल पढ़ने में त्रुटि: ${err.message}`, true);
         }
-      },
-// ... existing code ...
-      // --- Upload & Manage View Logic ---
-      renderManageView() {
-        const loginPanel = document.getElementById('admin-login-panel');
-        const workspace = document.getElementById('admin-protected-workspace');
-        const logoutBtn = document.getElementById('btn-admin-logout');
+      };
+      reader.readAsText(file);
+    }
 
-        if (!this.adminAuth.authenticated) {
-          loginPanel.classList.remove('hidden');
-          workspace.classList.add('hidden');
-          logoutBtn.classList.add('hidden');
-          return;
-        }
+    document.getElementById('cancel-upload-btn').addEventListener('click', () => {
+      state.pendingUploadedQuestions = null;
+      fileInput.value = '';
+      document.getElementById('upload-preview-box').classList.add('hidden');
+    });
 
-        loginPanel.classList.add('hidden');
-        workspace.classList.remove('hidden');
-        logoutBtn.classList.remove('hidden');
+    async function commitUploadedQuestions(modeAction) {
+      if (!state.pendingUploadedQuestions || state.pendingUploadedQuestions.length === 0) return;
+      try {
+        const payload = modeAction === 'replace_all'
+          ? { action: 'replace_all', questions: state.pendingUploadedQuestions }
+          : { action: 'add', questions: state.pendingUploadedQuestions };
+        const data = await callQuestionsFunction(payload);
+        applyDataset(data.questions, data.metadata, data.message);
+        state.pendingUploadedQuestions = null;
+        fileInput.value = '';
+        document.getElementById('upload-preview-box').classList.add('hidden');
+        showAdminMessage(data.message || 'JSON सफलतापूर्वक अपडेट हो गया।', false);
+      } catch (err) {
+        showAdminMessage(err.message, true);
+      }
+    }
 
-        this.populateChapterDatalist();
-        this.populateAdminChapterFilter();
-        const baseCount = BASE_QUIZ_DATA.questions.length;
-        const customCount = this.customQuestions.length;
-        const totalCount = baseCount + customCount;
+    document.getElementById('confirm-upload-append-btn').addEventListener('click', () => commitUploadedQuestions('add'));
+    document.getElementById('confirm-upload-replace-btn').addEventListener('click', () => {
+      if (!confirm('क्या आप सभी पुराने प्रश्नों को इस नई JSON फ़ाइल के प्रश्नों से बदलना चाहते हैं?')) return;
+      commitUploadedQuestions('replace_all');
+    });
 
-        document.getElementById('manage-base-count').textContent = baseCount;
-        document.getElementById('manage-custom-count').textContent = customCount;
-        document.getElementById('custom-list-header-count').textContent = customCount;
-        document.getElementById('btn-export-label').textContent = `Download kundali_milan_mcqs.json (${totalCount})`;
-// ... existing code ...
-          listContainer.appendChild(item);
-        });
+    // Add / Edit Single Question
+    function resetEditForm() {
+      state.editingQuestionId = null;
+      document.getElementById('manual-form-title').textContent = 'नया प्रश्न जोड़ें या संपादित करें (Add / Edit Question)';
+      document.getElementById('edit-chapter').value = '';
+      document.getElementById('edit-question-text').value = '';
+      document.getElementById('edit-opt-a').value = '';
+      document.getElementById('edit-opt-b').value = '';
+      document.getElementById('edit-opt-c').value = '';
+      document.getElementById('edit-opt-d').value = '';
+      document.getElementById('edit-correct-option').value = 'A';
+    }
 
-        this.renderAdminQuestionsList();
-      },
+    document.getElementById('clear-edit-form-btn').addEventListener('click', resetEditForm);
 
-      populateAdminChapterFilter() {
-        const sel = document.getElementById('admin-q-chapter-filter');
-        if (!sel) return;
-        const cur = sel.value || 'ALL';
-        sel.innerHTML = '<option value="ALL">सभी अध्याय</option>';
-        QUIZ_DATA.metadata.chapters.forEach(ch => {
-          const opt = document.createElement('option');
-          opt.value = ch;
-          opt.textContent = ch;
-          sel.appendChild(opt);
-        });
-        if ([...sel.options].some(o => o.value === cur)) sel.value = cur;
-      },
+    document.getElementById('save-single-question-btn').addEventListener('click', async () => {
+      const chapter = document.getElementById('edit-chapter').value.trim() || 'अन्य (General)';
+      const question = document.getElementById('edit-question-text').value.trim();
+      const optA = document.getElementById('edit-opt-a').value.trim();
+      const optB = document.getElementById('edit-opt-b').value.trim();
+      const optC = document.getElementById('edit-opt-c').value.trim();
+      const optD = document.getElementById('edit-opt-d').value.trim();
+      const correctOption = document.getElementById('edit-correct-option').value;
 
-      renderAdminQuestionsList() {
-        const container = document.getElementById('admin-all-questions-list');
-        if (!container) return;
-        const kw = (document.getElementById('admin-q-search')?.value || '').trim().toLowerCase();
-        const ch = document.getElementById('admin-q-chapter-filter')?.value || 'ALL';
+      if (!question || !optA || !optB || !optC || !optD) {
+        showAdminMessage('कृपया प्रश्न और चारों विकल्प (A, B, C, D) भरें।', true);
+        return;
+      }
 
-        const matches = QUIZ_DATA.questions.filter(q => {
-          if (ch !== 'ALL' && q.chapter !== ch) return false;
-          if (!kw) return true;
-          return String(q.id) === kw || q.question.toLowerCase().includes(kw) || q.chapter.toLowerCase().includes(kw);
-        }).slice(0, 60);
+      const options = { A: optA, B: optB, C: optC, D: optD };
+      const qPayload = {
+        chapter,
+        question,
+        options,
+        correct_option: correctOption,
+        correct_answer: options[correctOption],
+        answer_source: 'explicit',
+      };
 
-        container.innerHTML = '';
-        if (matches.length === 0) {
-          container.innerHTML = '<div class="p-6 text-center text-xs text-slate-500">कोई मेल खाता प्रश्न नहीं मिला।</div>';
-          return;
-        }
+      try {
+        const isEditing = Number.isFinite(Number(state.editingQuestionId));
+        const requestBody = isEditing
+          ? { action: 'update', id: Number(state.editingQuestionId), question: qPayload }
+          : { action: 'add', questions: [qPayload] };
 
-        matches.forEach(q => {
-          const row = document.createElement('div');
-          row.className = 'p-3.5 rounded-xl bg-white border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3';
-          row.innerHTML = `
-            <div class="min-w-0 space-y-1">
-              <div class="flex flex-wrap items-center gap-2">
-                <span class="px-2 py-0.5 rounded bg-indigo-50 text-vedic-indigo text-xs font-bold">#${q.id}</span>
-                <span class="px-2 py-0.5 rounded bg-amber-50 text-amber-900 text-xs font-semibold">${q.chapter}</span>
-              </div>
-              <p class="text-sm font-bold text-slate-800">${q.question}</p>
-              <p class="text-xs text-emerald-700 font-semibold">✓ (${q.correct_option}) ${q.options[q.correct_option]}</p>
+        const data = await callQuestionsFunction(requestBody);
+        applyDataset(data.questions, data.metadata, data.message);
+        resetEditForm();
+        showAdminMessage(data.message || 'प्रश्न सहेजा गया।', false);
+      } catch (err) {
+        showAdminMessage(err.message, true);
+      }
+    });
+
+    function renderManageList() {
+      const kw = document.getElementById('manage-search').value.trim().toLowerCase();
+      const matches = state.questions.filter((q) => {
+        if (!kw) return true;
+        return String(q.id).includes(kw) ||
+          q.question.toLowerCase().includes(kw) ||
+          q.chapter.toLowerCase().includes(kw);
+      }).slice(0, 60);
+
+      document.getElementById('manage-question-list').innerHTML = matches.map((q) => `
+        <div class="bank-item">
+          <div class="bank-item-top">
+            <span><strong>#${q.id}</strong> • ${escapeHtml(q.chapter)}</span>
+            <div class="btn-row">
+              <button type="button" class="btn btn-outline btn-sm edit-q-btn" data-id="${q.id}">संपादित करें (Edit)</button>
+              <button type="button" class="btn btn-danger btn-sm del-q-btn" data-id="${q.id}">हटाएँ (Delete)</button>
             </div>
-            <div class="flex items-center gap-2 flex-shrink-0 self-end sm:self-center">
-              <button type="button" onclick="app.startEditQuestion(${q.id})" class="px-3 py-1.5 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-vedic-indigo border border-indigo-200 text-xs font-bold transition">
-                ✏️ सुधारें (Edit)
-              </button>
-              <button type="button" onclick="app.deleteAnyQuestion(${q.id})" class="px-3 py-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-bold transition">
-                🗑️ हटाएँ (Delete)
-              </button>
-            </div>
-          `;
-          container.appendChild(row);
+          </div>
+          <div style="font-weight:600;">${escapeHtml(q.question)}</div>
+          <div style="font-size:0.85rem; color:var(--muted); margin-top:4px;">
+            A: ${escapeHtml(q.options.A)} | B: ${escapeHtml(q.options.B)} | C: ${escapeHtml(q.options.C)} | D: ${escapeHtml(q.options.D)} |
+            <strong>उत्तर: ${escapeHtml(q.correct_option)}</strong>
+          </div>
+        </div>
+      `).join('');
+
+      document.querySelectorAll('.edit-q-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = state.questions.find((item) => Number(item.id) === Number(btn.dataset.id));
+          if (!target) return;
+          state.editingQuestionId = target.id;
+          document.getElementById('manual-form-title').textContent = `प्रश्न #${target.id} संपादित करें (Editing Question #${target.id})`;
+          document.getElementById('edit-chapter').value = target.chapter;
+          document.getElementById('edit-question-text').value = target.question;
+          document.getElementById('edit-opt-a').value = target.options.A;
+          document.getElementById('edit-opt-b').value = target.options.B;
+          document.getElementById('edit-opt-c').value = target.options.C;
+          document.getElementById('edit-opt-d').value = target.options.D;
+          document.getElementById('edit-correct-option').value = target.correct_option;
+          document.getElementById('manual-form-title').scrollIntoView({ behavior: 'smooth' });
         });
-      },
+      });
 
-      startEditQuestion(qId) {
-        if (!this.requireAdminAuth()) return;
-        const q = QUIZ_DATA.questions.find(item => Number(item.id) === Number(qId));
-        if (!q) return;
-
-        document.getElementById('admin-edit-question-box').classList.remove('hidden');
-        document.getElementById('edit-q-heading').textContent = `प्रश्न सुधारें (#${q.id})`;
-        document.getElementById('edit-q-id').value = q.id;
-        document.getElementById('edit-q-chapter').value = q.chapter;
-        document.getElementById('edit-q-text').value = q.question;
-        document.getElementById('edit-q-opt-a').value = q.options.A;
-        document.getElementById('edit-q-opt-b').value = q.options.B;
-        document.getElementById('edit-q-opt-c').value = q.options.C;
-        document.getElementById('edit-q-opt-d').value = q.options.D;
-        document.getElementById('edit-q-correct').value = q.correct_option;
-        document.getElementById('admin-edit-question-box').scrollIntoView({ behavior: 'smooth', block: 'center' });
-      },
-
-      cancelEditQuestion() {
-        const box = document.getElementById('admin-edit-question-box');
-        if (box) box.classList.add('hidden');
-      },
-
-      async saveEditedQuestion() {
-        if (!this.requireAdminAuth()) return;
-        const qId = Number(document.getElementById('edit-q-id').value);
-        const chapter = document.getElementById('edit-q-chapter').value.trim();
-        const question = document.getElementById('edit-q-text').value.trim();
-        const opts = {
-          A: document.getElementById('edit-q-opt-a').value.trim(),
-          B: document.getElementById('edit-q-opt-b').value.trim(),
-          C: document.getElementById('edit-q-opt-c').value.trim(),
-          D: document.getElementById('edit-q-opt-d').value.trim()
-        };
-        const correctOpt = document.getElementById('edit-q-correct').value;
-
-        if (!chapter || !question || !opts.A || !opts.B || !opts.C || !opts.D) {
-          this.showManageAlert('error', 'कृपया अध्याय, प्रश्न और सभी चारों विकल्प भरें।');
-          return;
-        }
-
-        const updatedFields = {
-          chapter,
-          question,
-          options: opts,
-          correct_option: correctOpt,
-          correct_answer: opts[correctOpt]
-        };
-
-        // Update in either customQuestions or BASE_QUIZ_DATA.questions
-        const customIdx = this.customQuestions.findIndex(item => Number(item.id) === qId);
-        if (customIdx !== -1) {
-          this.customQuestions[customIdx] = { ...this.customQuestions[customIdx], ...updatedFields };
-          this.saveCustomQuestions();
-        } else {
-          const baseIdx = BASE_QUIZ_DATA.questions.findIndex(item => Number(item.id) === qId);
-          if (baseIdx !== -1) {
-            BASE_QUIZ_DATA.questions[baseIdx] = { ...BASE_QUIZ_DATA.questions[baseIdx], ...updatedFields };
+      document.querySelectorAll('.del-q-btn').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const idNum = Number(btn.dataset.id);
+          if (!confirm(`क्या आप प्रश्न #${idNum} को स्थायी रूप से हटाना चाहते हैं?`)) return;
+          try {
+            const data = await callQuestionsFunction({ action: 'delete', id: idNum });
+            applyDataset(data.questions, data.metadata, data.message);
+            showAdminMessage(data.message || `प्रश्न #${idNum} हटाया गया।`, false);
+          } catch (err) {
+            showAdminMessage(err.message, true);
           }
-        }
+        });
+      });
+    }
 
-        this.syncMergedDataset();
-        this.renderChapters();
-        this.updateHomeStats();
-        this.renderManageView();
-        this.cancelEditQuestion();
-        this.showManageAlert('success', `प्रश्न #${qId} सफलतापूर्वक अपडेट कर दिया गया है।`);
+    document.getElementById('manage-search').addEventListener('input', renderManageList);
 
-        await this.syncMutationToNetlify('update', { id: qId, questionData: updatedFields });
-      },
+    document.getElementById('export-json-btn').addEventListener('click', () => {
+      const exportObj = {
+        metadata: state.metadata,
+        questions: state.questions,
+      };
+      const blob = new Blob([JSON.stringify(exportObj, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'kundali_milan_mcqs.json';
+      a.click();
+      URL.revokeObjectURL(url);
+    });
 
-      async deleteAnyQuestion(qId) {
-        if (!this.requireAdminAuth()) return;
-        this.showDialog(
-          `प्रश्न #${qId} हटाएँ?`,
-          'क्या आप वाकई इस प्रश्न को प्रश्न बैंक से हटाना चाहते हैं?',
-          async () => {
-            this.closeDialog();
-            const customIdx = this.customQuestions.findIndex(item => Number(item.id) === Number(qId));
-            if (customIdx !== -1) {
-              this.customQuestions.splice(customIdx, 1);
-              this.saveCustomQuestions();
-            } else {
-              BASE_QUIZ_DATA.questions = BASE_QUIZ_DATA.questions.filter(item => Number(item.id) !== Number(qId));
-            }
+    document.getElementById('reload-data-btn').addEventListener('click', loadQuestionsData);
 
-            this.syncMergedDataset();
-            this.renderChapters();
-            this.updateHomeStats();
-            this.renderManageView();
-            this.showManageAlert('success', `प्रश्न #${qId} हटा दिया गया है।`);
-
-            await this.syncMutationToNetlify('delete', { id: qId });
-          }
-        );
-      },
-// ... existing code ...
-      processJsonFile(file) {
-        if (!this.requireAdminAuth()) return;
-        if (!file.name.toLowerCase().endsWith('.json') && file.type !== 'application/json') {
-// ... existing code ...
-            if (addedCount > 0) {
-              const newlyAddedBatch = this.customQuestions.slice(-addedCount);
-              this.saveCustomQuestions();
-              this.syncMergedDataset();
-              this.renderChapters();
-              this.updateHomeStats();
-              this.renderManageView();
-
-              let msg = `सफलतापूर्वक ${addedCount} नए प्रश्न जोड़े गए!`;
-              if (duplicateCount > 0) msg += ` (${duplicateCount} डुप्लिकेट छोड़े गए)`;
-              if (invalidCount > 0) msg += ` (${invalidCount} अमान्य छोड़े गए)`;
-              this.showManageAlert('success', msg);
-              this.syncMutationToNetlify('upload', { questions: newlyAddedBatch });
-            } else {
-// ... existing code ...
-      handleManualQuestionSubmit(event) {
-        event.preventDefault();
-        if (!this.requireAdminAuth()) return;
-
-        const chapter = document.getElementById('manual-chapter-input').value.trim();
-// ... existing code ...
-        const options = { A: optA, B: optB, C: optC, D: optD };
-        const newQObj = {
-          chapter,
-          question,
-          options,
-          correct_option: correctOpt,
-          correct_answer: options[correctOpt]
-        };
-        this.customQuestions.push(newQObj);
-
-        this.saveCustomQuestions();
-        this.syncMergedDataset();
-        this.renderChapters();
-        this.updateHomeStats();
-        this.renderManageView();
-
-        // Clear question & option inputs while keeping chapter name for rapid entry
-        document.getElementById('manual-question-input').value = '';
-        document.getElementById('manual-opt-a').value = '';
-        document.getElementById('manual-opt-b').value = '';
-        document.getElementById('manual-opt-c').value = '';
-        document.getElementById('manual-opt-d').value = '';
-        document.getElementById('manual-correct-opt').value = 'A';
-
-        this.showManageAlert('success', `अध्याय "${chapter}" में नया प्रश्न सफलतापूर्वक जोड़ दिया गया है!`);
-        this.syncMutationToNetlify('add', newQObj);
-      },
-
-      deleteCustomQuestion(customIndex) {
-        if (!this.requireAdminAuth()) return;
-        const removed = this.customQuestions[customIndex];
-        this.customQuestions.splice(customIndex, 1);
-        this.saveCustomQuestions();
-        this.syncMergedDataset();
-        this.renderChapters();
-        this.updateHomeStats();
-        this.renderManageView();
-        this.showManageAlert('success', 'चयनित कस्टम प्रश्न हटा दिया गया है।');
-        if (removed) this.syncMutationToNetlify('delete', { id: removed.id });
-      },
-// ... existing code ...
-        const a = document.createElement('a');
-        a.href = url;
-        a.download = `kundali_milan_mcqs.json`;
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
-        URL.revokeObjectURL(url);
-      },
-// ... existing code ...
+    // Initialize
+    loadQuestionsData();
+  </script>
+</body>
+</html>
